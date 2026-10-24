@@ -25,5 +25,6 @@
   "no_matches": "No matching projects",
   "no_matches_hint": "Try a shorter search, or clear a filter.",
   "reset_all": "Reset all filters",
-  "projects_suffix": "projects"
+  "projects_suffix": "projects",
+  "export_csv": "Export CSV"
 }

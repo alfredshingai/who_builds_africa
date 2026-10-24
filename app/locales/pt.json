@@ -26,5 +26,6 @@
   "no_matches_hint": "Tente uma pesquisa mais curta ou limpe um filtro.",
   "reset_all": "Reiniciar todos os filtros",
   "projects_suffix": "projectos",
+  "export_csv": "Exportar CSV",
   "_note": "Chaves adicionadas com assistencia de maquina em 2026-10 - revisao humana bem-vinda."
 }

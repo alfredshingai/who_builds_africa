@@ -89,6 +89,7 @@ nav button[data-view].active{background:var(--accent);color:#fff;border-color:va
       <button id="reset" class="pill" style="width:100%" data-i18n="reset">Reset filters</button>
       <button id="tableToggle" class="pill" style="width:100%" data-i18n="table_view">Table view</button>
       <button id="zoomResults" class="pill" style="width:100%" data-i18n="zoom_results">Zoom to results</button>
+      <button id="exportCsv" class="pill" style="width:100%" data-i18n="export_csv">Export CSV</button>
     </div>
     <div class="card">
       <b data-i18n="legend">Legend - location precision</b><br>
@@ -207,6 +208,14 @@ function initControls(){
     }
     if(has) window._map.fitBounds([[minX,minY],[maxX,maxY]],{padding:60,maxZoom:9,duration:800})
   }
+  $('exportCsv').onclick=()=>{
+    const blob=new Blob([buildFilteredCsv()],{type:'text/csv'})
+    const a=document.createElement('a')
+    a.href=URL.createObjectURL(blob)
+    a.download='who_builds_africa_filtered_'+filtered.length+'.csv'
+    document.body.appendChild(a); a.click(); a.remove()
+    URL.revokeObjectURL(a.href)
+  }
   document.addEventListener('keydown',e=>{if(e.key==='/'){e.preventDefault();$('q').focus()} if(e.key==='Escape'){closeProject(); const sb=document.getElementById('sidebar'); if(sb.classList.contains('open')){sb.classList.remove('open');$('filterToggle').textContent='☰ Filters'}}})
   $('filterToggle').onclick=()=>{
     const sb=document.getElementById('sidebar')
@@ -273,6 +282,11 @@ function writeHash(push){
   if(push){location.hash=h}else{history.replaceState(null,'',location.pathname+location.search+h)}
 }
 function closeProject(){openProjectId=null;document.getElementById('projectDetail').style.display='none';writeHash(true)}
+function buildFilteredCsv(){
+  const cols=['id','canonical_name','country_iso3','sectors','status','location_precision','lat','lon']
+  const esc=v=>{v=(v==null?'':String(v)); return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}
+  return [cols.join(',')].concat(filtered.map(p=>cols.map(c=>esc(p[c])).join(','))).join('\n')
+}
 function applyHash(initial){
   if(!DATA) return
   const sp=new URLSearchParams(location.hash.slice(1))
