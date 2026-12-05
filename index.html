@@ -101,7 +101,7 @@ nav button[data-view].active{background:var(--accent);color:#fff;border-color:va
       <small><b data-i18n="shading_hint">Country shading = number of projects (follows your filters)</b></small>
       <div style="height:10px;border-radius:5px;background:linear-gradient(90deg,#eef2ef,#cfe3d0,#a9cfae,#7fb98a,#4f9e63,#0b6b3a);border:1px solid var(--line);margin:4px 0 2px"></div>
       <div style="display:flex;justify-content:space-between"><small>0</small><small>15+</small></div>
-      <small>Never fake coords. Map symbology reflects uncertainty. © OpenStreetMap contributors, ODbL.</small>
+      <small>Never fake coords. Map symbology reflects uncertainty. Country boundaries © Natural Earth (public domain).</small>
     </div>
     <div id="list" role="region" aria-live="polite"><div class="card"><b data-i18n="loading">Loading projects…</b><br><small>Fetching the source-tracked database.</small></div></div>
     <div class="card"><b data-i18n="downloads">Downloads</b><br>
@@ -129,8 +129,8 @@ nav button[data-view].active{background:var(--accent);color:#fff;border-color:va
 <div id="analyticsView" style="display:none;padding:14px"></div>
 
 <footer>
-  <span>© OpenStreetMap contributors, ODbL - <a href="https://www.openstreetmap.org/copyright">copyright</a></span>
-  <span>Built with MapLibre GL JS (BSD-3) · No proprietary tiles · Self-hostable</span>
+  <span>Country boundaries © Natural Earth (public domain)</span>
+  <span>Built with MapLibre GL JS (BSD-3) · No external tiles · Self-hostable</span>
   <span>Keyboard: <kbd>Tab</kbd> navigate, <kbd>Enter</kbd> open, <kbd>/</kbd> search</span>
   <span><a href="/DATA_METHODOLOGY.md">Methodology</a> · <a href="/DATA_DICTIONARY.md">Dictionary</a> · <a href="/SOURCING_GUIDE.md">Sourcing</a></span>
 </footer>
@@ -346,22 +346,21 @@ function openProject(id,push=true){
 
 // --- map
 let map
+const AFRICA_BOUNDS=[[-28,-38],[60,41]]
 function initMap(){
   const style={
     version:8,
-    sources:{osm:{type:'raster',tiles:['https://a.tile.openstreetmap.org/{z}/{x}/{y}.png','https://b.tile.openstreetmap.org/{z}/{x}/{y}.png'],tileSize:256,attribution:'© OpenStreetMap contributors, ODbL'}},
-    layers:[
-      {id:'bg',type:'background',paint:{'background-color':'#dce6ec'}},
-      {id:'osm',type:'raster',source:'osm',paint:{'raster-opacity':['interpolate',['linear'],['zoom'],4.5,0,6.5,0.5]}}
-    ]
+    sources:{},
+    layers:[{id:'bg',type:'background',paint:{'background-color':'#dce6ec'}}]
   }
-  map=new maplibregl.Map({container:'map',style:style,center:[30,2],zoom:3.2,attributionControl:true})
+  map=new maplibregl.Map({container:'map',style:style,bounds:AFRICA_BOUNDS,fitBoundsOptions:{padding:14},attributionControl:false})
   window._map=map
   map.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-right')
+  map.addControl(new maplibregl.AttributionControl({compact:true,customAttribution:'Country boundaries © Natural Earth (public domain)'}),'bottom-right')
   map.on('load',()=>{window._mapReady=true; updateMap(); addCountriesLayer(); registerPointEvents()})
 }
 // --- country hover: name + project count (boundaries: Natural Earth 50m, public domain)
-let hoveredCountry=null, countryPopup=null
+let hoveredCountry=null, hoveredPoint=null, countryPopup=null
 async function addCountriesLayer(){
   try{
     const r=await fetch('/data/geo/africa_countries.geojson')
@@ -369,12 +368,13 @@ async function addCountriesLayer(){
     const geo=await r.json()
     if(map.getSource('countries')) return
     map.addSource('countries',{type:'geojson',data:geo,promoteId:'iso3'})
+    for(const f of geo.features){ map.setFeatureState({source:'countries',id:f.properties.iso3},{count:0}) }
     map.addLayer({id:'countries-fill',type:'fill',source:'countries',paint:{
       'fill-color':['case',['boolean',['feature-state','hover'],false],'#f59e0b',
         ['interpolate',['linear'],['feature-state','count'],0,'#eef2ef',1,'#cfe3d0',3,'#a9cfae',6,'#7fb98a',10,'#4f9e63',15,'#0b6b3a']],
-      'fill-opacity':['interpolate',['linear'],['zoom'],0,0.95,6,0.6,8,0.5]
-    }}, map.getLayer('pts')?'pts':undefined)
-    map.addLayer({id:'countries-outline',type:'line',source:'countries',paint:{'line-color':'#ffffff','line-width':1}}, map.getLayer('pts')?'pts':undefined)
+      'fill-opacity':0.97
+    }}, map.getLayer('pts-halo')?'pts-halo':(map.getLayer('pts')?'pts':undefined))
+    map.addLayer({id:'countries-outline',type:'line',source:'countries',paint:{'line-color':'#ffffff','line-width':1}}, map.getLayer('pts-halo')?'pts-halo':(map.getLayer('pts')?'pts':undefined))
     updateCountriesCounts()
     map.on('mousemove','countries-fill',e=>{
       const f=e.features&&e.features[0]
@@ -404,7 +404,7 @@ async function addCountriesLayer(){
       const sel=$('country')
       if(sel.value===iso){
         sel.value=''
-        map.jumpTo({center:[30,2],zoom:3.2,duration:600})
+        map.fitBounds(AFRICA_BOUNDS,{padding:14,duration:600})
       }else{
         sel.value=iso
         map.fitBounds(bboxOfGeometry(f.geometry),{padding:40,maxZoom:7,duration:800})
@@ -431,22 +431,30 @@ function updateMap(){
   if(!map || !map.getStyle()) return
   const srcId='projects'
   // remove previous
-  if(map.getSource(srcId)){ try{map.removeLayer('pts');map.removeLayer('corridor');}catch{} map.removeSource(srcId) }
+  if(map.getSource(srcId)){ try{map.removeLayer('pts');map.removeLayer('pts-halo');map.removeLayer('corridor');}catch{} map.removeSource(srcId) }
+  hoveredPoint=null
   const geojson={type:'FeatureCollection',features:filtered.map(p=>{
     const lat=parseFloat(p.lat), lon=parseFloat(p.lon)
     const hasPoint=!isNaN(lat)&&!isNaN(lon)
-    const geom=hasPoint?{type:'Point',coordinates:[lon,lat]}: p.geom_wkt&&p.geom_wkt.startsWith('LINESTRING')?{type:'LineString',coordinates:p.geom_wkt.replace('LINESTRING(','').replace(')','').split(',').map(s=>s.trim().split(' ').map(Number).reverse())}: null
-    return {type:'Feature',geometry:geom,properties:{id:p.id,name:p.canonical_name,precision:p.location_precision,status:p.status,country:p.country_iso3,sectors:(p.sectors||'').split('|').filter(Boolean).join(' · ')}}
+    const geom=hasPoint?{type:'Point',coordinates:[lon,lat]}: p.geom_wkt&&p.geom_wkt.startsWith('LINESTRING')?{type:'LineString',coordinates:p.geom_wkt.replace('LINESTRING(','').replace(')','').split(',').map(s=>s.trim().split(/\s+/).map(Number))}: null
+    return {type:'Feature',id:p.id,geometry:geom,properties:{id:p.id,name:p.canonical_name,precision:p.location_precision,status:p.status,country:p.country_iso3,sectors:(p.sectors||'').split('|').filter(Boolean).join(' · ')}}
   }).filter(f=>f.geometry)}
-  map.addSource(srcId,{type:'geojson',data:geojson,cluster:false})
-  map.addLayer({id:'pts',type:'circle',source:srcId,filter:['==',['geometry-type'],'Point'],paint:{
-    'circle-radius':['match',['get','precision'],'exact',7,'approximate',6,'city',6,'corridor',5,'country',5,5],
-    'circle-color':'#1f2937',
-    'circle-stroke-width':['match',['get','precision'],'country',2,1],
-    'circle-stroke-color':'#fff',
-    'circle-opacity':['match',['get','precision'],'country',0.35,0.85]
+  map.addSource(srcId,{type:'geojson',data:geojson,cluster:false,promoteId:'id'})
+  for(const f of geojson.features){ map.setFeatureState({source:srcId,id:f.properties.id},{hover:false}) }
+  const radius=['match',['get','precision'],'exact',7,'approximate',6,'city',6,'corridor',5,'country',5,5]
+  map.addLayer({id:'pts-halo',type:'circle',source:srcId,filter:['==',['geometry-type'],'Point'],paint:{
+    'circle-radius':['case',['boolean',['feature-state','hover'],false],['+',radius,7],['+',radius,4]],
+    'circle-color':'#0b6b3a',
+    'circle-opacity':0.16
   }})
-  map.addLayer({id:'corridor',type:'line',source:srcId,filter:['==',['geometry-type'],'LineString'],paint:{'line-width':3,'line-color':'#b45309','line-dasharray':[2,2]}})
+  map.addLayer({id:'pts',type:'circle',source:srcId,filter:['==',['geometry-type'],'Point'],paint:{
+    'circle-radius':['case',['boolean',['feature-state','hover'],false],['+',radius,3],radius],
+    'circle-color':'#0b6b3a',
+    'circle-stroke-width':['match',['get','precision'],'country',2,1.5],
+    'circle-stroke-color':'#fff',
+    'circle-opacity':['match',['get','precision'],'country',0.4,'corridor',0.85,0.92]
+  }})
+  map.addLayer({id:'corridor',type:'line',source:srcId,filter:['==',['geometry-type'],'LineString'],paint:{'line-width':3,'line-color':'#0b6b3a','line-dasharray':[2,2],'line-opacity':0.9}})
 }
 // marker events registered once (delegated to layer id, survives filter re-renders)
 function registerPointEvents(){
@@ -455,6 +463,12 @@ function registerPointEvents(){
     const f=e.features&&e.features[0]
     if(!f) return
     map.getCanvas().style.cursor='pointer'
+    const fid=f.properties.id
+    if(hoveredPoint!==fid){
+      if(hoveredPoint!==null){ try{map.setFeatureState({source:'projects',id:hoveredPoint},{hover:false})}catch{} }
+      hoveredPoint=fid
+      try{map.setFeatureState({source:'projects',id:fid},{hover:true})}catch{}
+    }
     const p=f.properties
     const html=`<b>${p.name}</b><br><small>${p.country} · ${p.status}</small>${p.sectors?`<br><small>${p.sectors}</small>`:''}`
     if(!countryPopup) countryPopup=new maplibregl.Popup({closeButton:false,closeOnClick:false,offset:8})
@@ -462,6 +476,7 @@ function registerPointEvents(){
   })
   map.on('mouseleave','pts',()=>{
     map.getCanvas().style.cursor=''
+    if(hoveredPoint!==null){ try{map.setFeatureState({source:'projects',id:hoveredPoint},{hover:false})}catch{}; hoveredPoint=null }
     if(countryPopup) countryPopup.remove()
   })
 }

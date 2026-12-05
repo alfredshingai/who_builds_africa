@@ -3,6 +3,8 @@
 All notable changes - follow Keep a Changelog + SemVer for schema, CalVer for data releases.
 
 ## [Unreleased]
+### Changed
+- UI: flat self-hosted Natural Earth country map with hover name/project-count tooltips, click-to-filter shading, green project markers/corridors, and no external tile requests; added `scripts/build_countries_geojson.py` and refreshed `data/geo/africa_countries.geojson`.
 
 ## [v0.9.19] - 2026-10-20
 ### Fixed

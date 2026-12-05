@@ -4,4 +4,4 @@ Will host methodology, dictionary, sourcing guide via GitHub Pages. For MVP, doc
 
 Deploy: `mkdocs gh-deploy` or Astro static copy to `docs/` for Pages.
 
-Required map attribution page: OSM © + license link.
+Required map attribution page: Natural Earth (public domain) boundaries; no external tiles.

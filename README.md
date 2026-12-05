@@ -45,7 +45,8 @@ data/curated/    validated CSVs (source of truth, PR-reviewed)
 data/releases/   versioned exports (GeoJSON, GPKG, SQLite)
 samples/         synthetic sample records (clearly labelled SYNTHETIC)
 scripts/         validate.py, build.py (pydantic + Frictionless)
-app/             static site (Astro + Svelte + MapLibre GL JS + OSM)
+data/geo/        Africa country boundaries (Natural Earth 50m, public domain)
+app/             static site (Astro + Svelte + MapLibre GL JS, self-hosted boundaries)
 docs/            methodology, dictionary, sourcing guide (MkDocs)
 ```
 
@@ -73,7 +74,7 @@ cd app && npm install && npm run dev
 - **Database** → ODbL-1.0 (`LICENSE-DATA`) - attribution + share-alike
 - **Docs** → CC BY 4.0 (`LICENSE-DOCS`)
 - **Source quotes** → remain © publishers (short quotations for evidence)
-- **Map** → © OpenStreetMap contributors, ODbL - see `NOTICE.md`
+- **Map boundaries** → Natural Earth, public domain - see `NOTICE.md`
 
 ### Attribution
 

@@ -10,11 +10,11 @@
 ## Map & Geographic Data
 
 - Map rendering: **MapLibre GL JS** (BSD-3-Clause)
-- Tiles: default uses OpenStreetMap via Carto or self-hosted OpenMapTiles. 
-  © OpenStreetMap contributors, **ODbL-1.0** - https://www.openstreetmap.org/copyright
-- Boundaries: **Natural Earth** (public domain) for MVP country shapes; any OSM boundary extracts are ODbL.
+- Boundaries: **Natural Earth** 50m admin-0 countries (public domain), self-hosted at
+  `data/geo/africa_countries.geojson`; rebuild with `scripts/build_countries_geojson.py`.
+- Tiles: none. The map makes no external tile requests and needs no OSM tile attribution.
 - Geocoding: **Nominatim** (if self-hosted, GPL-2.0; hosted courtesy limits apply)
-- Always display on map: `© OpenStreetMap contributors`
+- Display on map: `Country boundaries © Natural Earth (public domain)`
 
 ## Third-Party Data
 
