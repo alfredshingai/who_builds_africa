@@ -4,7 +4,7 @@ Static site: Astro + Svelte + MapLibre GL JS + OpenStreetMap. Reads built artifa
 
 ## Phase plan
 
-- **Phase 3:** interactive Africa map → project markers (sized by `location_precision`) + filters (country/foreign origin/sector/role/status/year) + project page (timeline + sources + evidence labels). No backend - `fetch('../data/releases/v0.1.0-synthetic/data.json')` static. Deployed on **Vercel** via `vercel.json:1` (static, `cleanUrls`, rewrites `/` → `/app/index.html`).
+- **Phase 3:** interactive Africa map → project markers (sized by `location_precision`) + filters (country/foreign origin/sector/role/status/year) + project page (timeline + sources + evidence labels). No backend - `fetch('../data/releases/v0.1.0-synthetic/data.json')` static. Deployed on **Cloudflare Pages** at https://whobuildsafrica.pages.dev (static, auto-deployed from `main` on every push).
 - **Later:** optional read-only API (`Datasette`/`FastAPI` + `PostGIS`) consuming same CSVs - no schema break.
 
 ## FOSS only
@@ -16,7 +16,7 @@ MapLibre BSD-3, OSM tiles ODbL (attribution `© OpenStreetMap contributors` alwa
 ```bash
 # static - no build required (app/index.html is pure HTML + MapLibre CDN)
 python3 -m http.server 8000  # then open http://localhost:8000/app/index.html
-# or Vercel: vercel --prod (framework: Other, output: ./, install: none)
+# production deploys automatically on push to main (Cloudflare Pages)
 ```
 
 Current status: scaffold placeholder - Phase 1 data is source of truth.
