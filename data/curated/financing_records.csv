@@ -69,3 +69,11 @@ wba_fin_01HREAL070,wba_prj_01HREAL325,wba_org_01HREAL111,loan,1900000000,USD,,CT
 wba_fin_01HREAL071,wba_prj_01HREAL327,wba_org_01HREAL040,loan,38000000000,JPY,,JICA ODA loan
 wba_fin_01HREAL072,wba_prj_01HREAL328,wba_org_01HREAL024,grant,50000000,USD,,Chinese government grants and interest-free loans
 wba_fin_01HREAL073,wba_prj_01HREAL332,wba_org_01HREAL024,grant,220000000,CNY,,Government of China grant aid
+wba_fin_01HREAL074,wba_prj_01HREAL340,wba_org_01HREAL551,grant,200000000,USD,,Chinese government gift; AUCC reported cost US$200m
+wba_fin_01HREAL075,wba_prj_01HREAL343,wba_org_01HREAL452,loan,,,,World Bank financing for EEHP; amount undisclosed
+wba_fin_01HREAL076,wba_prj_01HREAL343,wba_org_01HREAL038,loan,,,,AfDB financing for EEHP; amount undisclosed
+wba_fin_01HREAL077,wba_prj_01HREAL344,wba_org_01HREAL408,loan,75000000,EUR,,EIB financing agreement for MADIBA
+wba_fin_01HREAL078,wba_prj_01HREAL344,wba_org_01HREAL426,loan,40000000,USD,,IFC loan; up to US$60m syndicated
+wba_fin_01HREAL079,wba_prj_01HREAL346,wba_org_01HREAL565,grant,,,,Gates Foundation; part of US$30m joint funding with Cummings
+wba_fin_01HREAL080,wba_prj_01HREAL346,wba_org_01HREAL566,grant,,,,Cummings Foundation; part of US$30m joint funding with Gates
+wba_fin_01HREAL081,wba_prj_01HREAL346,wba_org_01HREAL491,grant,50000000,USD,,Government of Rwanda commitment of over US$50m

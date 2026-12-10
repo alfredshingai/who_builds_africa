@@ -5,17 +5,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WHO BUILDS AFRICA? - Africa Contract Footprints</title>
 <meta name="description" content="Source-tracked map of foreign participation in African infrastructure - Zimbabwe, Kenya, Ethiopia (expands to all Africa).">
-<link rel="canonical" href="https://whobuildsafrica.us.ci/">
+<link rel="canonical" href="https://whobuildsafrica.pages.dev/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/favicon.svg">
 <meta name="theme-color" content="#0b6b3a">
 <meta name="google-site-verification" content="PASTE_YOUR_GOOGLE_VERIFICATION_CODE_HERE">
 <meta property="og:title" content="WHO BUILDS AFRICA? - Africa Contract Footprints">
-<meta property="og:description" content="Neutral, source-tracked database of foreign participation in African infrastructure — 300 projects across 54 countries.">
-<meta property="og:url" content="https://whobuildsafrica.us.ci/">
+<meta property="og:description" content="Neutral, source-tracked database of foreign participation in African infrastructure — 308 projects across 54 countries.">
+<meta property="og:url" content="https://whobuildsafrica.pages.dev/">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://whobuildsafrica.us.ci/favicon.svg">
+<meta property="og:image" content="https://whobuildsafrica.pages.dev/favicon.svg">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
 <style>
 :root{--c:#111;--muted:#666;--bg:#fff;--accent:#0b6b3a;--line:#e5e7eb;--card:#f9fafb}
@@ -59,8 +59,8 @@ nav button[data-view].active{background:var(--accent);color:#fff;border-color:va
     <h1><span data-i18n="title">WHO BUILDS AFRICA?</span> <span data-i18n="subtitle">- Africa Contract Footprints</span></h1>
     <p>Neutral, source-tracked. <em>“Builds” = financing · designing · constructing · supplying · consulting · operating · maintaining · JV.</em> Map is interface - database is product. Initial: <b>Zimbabwe, Kenya, Ethiopia</b>. <span id="counts"></span></p>
   </div>
-  <a class="pill" href="/data/releases/v0.9.19/data.json" download>Download JSON</a>
-  <a class="pill" href="/data/releases/v0.9.19/projects.geojson" download>GeoJSON</a>
+  <a class="pill" href="/data/releases/v0.9.20/data.json" download>Download JSON</a>
+  <a class="pill" href="/data/releases/v0.9.20/projects.geojson" download>GeoJSON</a>
   <a class="pill" href="https://github.com/alfredshingai/who_builds_africa">GitHub</a>
   <select id="lang" class="pill" aria-label="Language"><option value="en">EN</option><option value="fr">FR</option><option value="pt">PT</option><option value="ar">AR</option></select>
   <nav style="display:flex;gap:6px;flex-wrap:wrap;margin-top:6px"><button class="pill" data-view="map" onclick="showView('map')" data-i18n="map">Map</button><button class="pill" data-view="countries" onclick="showView('countries')" data-i18n="countries">Countries</button><button class="pill" data-view="orgs" onclick="showView('orgs')" data-i18n="organizations">Organizations</button><button class="pill" data-view="quality" onclick="showView('quality')" data-i18n="quality">Quality</button><button class="pill" data-view="analytics" onclick="showView('analytics')">Analytics</button></nav>
@@ -69,7 +69,7 @@ nav button[data-view].active{background:var(--accent);color:#fff;border-color:va
 <div class="layout">
   <aside id="sidebar" aria-label="Filters">
     <div class="card" style="background:#fffbe6;border-color:#fde68a">
-      <b>300 REAL PROJECTS</b><br><small>Source-tracked records for <b>54 countries</b> - every claim links to publisher + verbatim quote + evidence strength (<code>officially_reported</code> → <code>credibly_reported</code>). Synthetic demo still at <a href="/data/releases/v0.1.0-synthetic/data.json">v0.1.0-synthetic</a> and <a href="/samples/synthetic/README.md">samples/synthetic</a>. <a href="https://github.com/alfredshingai/who_builds_africa/blob/main/DATA_METHODOLOGY.md">Methodology</a></small>
+      <b>308 REAL PROJECTS</b><br><small>Source-tracked records for <b>54 countries</b> - every claim links to publisher + verbatim quote + evidence strength (<code>officially_reported</code> → <code>credibly_reported</code>). Synthetic demo still at <a href="/data/releases/v0.1.0-synthetic/data.json">v0.1.0-synthetic</a> and <a href="/samples/synthetic/README.md">samples/synthetic</a>. <a href="https://github.com/alfredshingai/who_builds_africa/blob/main/DATA_METHODOLOGY.md">Methodology</a></small>
     </div>
     <label for="q" data-i18n="search_placeholder">Search projects / orgs</label>
     <input id="q" placeholder="e.g. Harare, SinoHydro, rail" aria-label="Search">
@@ -96,7 +96,8 @@ nav button[data-view].active{background:var(--accent);color:#fff;border-color:va
       <span class="badge exact">exact</span> precise point
       <span class="badge approx">approx / city</span> area
       <span class="badge corridor">corridor / cross-border</span> line
-      <span class="badge country">country only</span> centroid hollow<br>
+      <span class="badge country">no coords</span> country-centroid hollow dot<br>
+      <small>Hollow centroid dots mark records without mappable coordinates; they are not project sites.</small><br>
       <small><b data-i18n="hover_hint">Hover a country to see its name and project count. Click it to filter.</b></small><br>
       <small><b data-i18n="shading_hint">Country shading = number of projects (follows your filters)</b></small>
       <div style="height:10px;border-radius:5px;background:linear-gradient(90deg,#eef2ef,#cfe3d0,#a9cfae,#7fb98a,#4f9e63,#0b6b3a);border:1px solid var(--line);margin:4px 0 2px"></div>
@@ -105,11 +106,11 @@ nav button[data-view].active{background:var(--accent);color:#fff;border-color:va
     </div>
     <div id="list" role="region" aria-live="polite"><div class="card"><b data-i18n="loading">Loading projects…</b><br><small>Fetching the source-tracked database.</small></div></div>
     <div class="card"><b data-i18n="downloads">Downloads</b><br>
-      <a href="/data/releases/v0.9.19/projects.csv">projects.csv</a> ·
-      <a href="/data/releases/v0.9.19/organizations.csv">organizations.csv</a> ·
-      <a href="/data/releases/v0.9.19/claims.csv">claims.csv</a> ·
-      <a href="/data/releases/v0.9.19/sources.csv">sources.csv</a> ·
-      <a href="/data/releases/v0.9.19/footprints.sqlite">SQLite</a><br>
+      <a href="/data/releases/v0.9.20/projects.csv">projects.csv</a> ·
+      <a href="/data/releases/v0.9.20/organizations.csv">organizations.csv</a> ·
+      <a href="/data/releases/v0.9.20/claims.csv">claims.csv</a> ·
+      <a href="/data/releases/v0.9.20/sources.csv">sources.csv</a> ·
+      <a href="/data/releases/v0.9.20/footprints.sqlite">SQLite</a><br>
       <small>Licenses: Code MIT, Data ODbL-1.0, Docs CC BY 4.0 - see <a href="/NOTICE.md">NOTICE</a>.</small>
     </div>
   </aside>
@@ -151,10 +152,10 @@ const cname = iso => {
 }
 const els={q:document.getElementById('q'),country:document.getElementById('country'),sector:document.getElementById('sector'),role:document.getElementById('role'),status:document.getElementById('status'),origin:document.getElementById('origin'),precision:document.getElementById('precision'),list:document.getElementById('list'),counts:document.getElementById('counts'),detail:document.getElementById('projectDetail'),tbl:document.querySelector('#tbl tbody')}
 async function load(){
-  const r=await fetch('/data/releases/v0.9.19/data.json')
+  const r=await fetch('/data/releases/v0.9.20/data.json')
   DATA=await r.json()
   try{
-    const rc=await fetch('/data/releases/v0.9.19/countries.csv')
+    const rc=await fetch('/data/releases/v0.9.20/countries.csv')
     if(rc.ok){ DATA._cName={}; for(const line of rc.text ? (await rc.text()).trim().split('\n').slice(1) : []){ const c=line.split(','); if(c[0]&&c[1]) DATA._cName[c[0]]={name_en:c[1],name_fr:c[2],name_pt:c[3]} } }
   }catch(e){}
   // also build lookup
@@ -346,7 +347,75 @@ function openProject(id,push=true){
 
 // --- map
 let map
+let countryCentroids={}
+let countryDotsReady=false
 const AFRICA_BOUNDS=[[-28,-38],[60,41]]
+function projectGeometry(p){
+  const lat=parseFloat(p.lat), lon=parseFloat(p.lon)
+  if(!isNaN(lat)&&!isNaN(lon)) return {type:'Point',coordinates:[lon,lat]}
+  if(!p.geom_wkt) return null
+  const wkt=p.geom_wkt.trim()
+  if(wkt.startsWith('POINT')){
+    const m=wkt.match(/POINT\s*\(\s*(-?[\d.]+)\s+(-?[\d.]+)\s*\)/)
+    if(m){const x=Number(m[1]),y=Number(m[2]); if(Number.isFinite(x)&&Number.isFinite(y)) return {type:'Point',coordinates:[x,y]}}
+  }
+  if(wkt.startsWith('LINESTRING')){
+    const coords=wkt.replace('LINESTRING','').replace('(','').replace(')','').split(',').map(s=>s.trim().split(/\s+/).map(Number))
+    if(coords.length&&coords.every(c=>c.length===2&&c.every(Number.isFinite))) return {type:'LineString',coordinates:coords}
+  }
+  return null
+}
+function pointInRing(pt,ring){
+  let inside=false
+  for(let i=0,j=ring.length-1;i<ring.length;j=i++){
+    const xi=ring[i][0],yi=ring[i][1],xj=ring[j][0],yj=ring[j][1]
+    if(((yi>pt[1])!==(yj>pt[1]))&&(pt[0]<(xj-xi)*(pt[1]-yi)/(yj-yi)+xi)) inside=!inside
+  }
+  return inside
+}
+function pointInPolygon(pt,poly){
+  if(!pointInRing(pt,poly[0])) return false
+  for(let i=1;i<poly.length;i++) if(pointInRing(pt,poly[i])) return false
+  return true
+}
+function ringArea(ring){
+  let s=0
+  for(let i=0,j=ring.length-1;i<ring.length;j=i++) s+=ring[j][0]*ring[i][1]-ring[i][0]*ring[j][1]
+  return Math.abs(s)/2
+}
+function ringCentroid(ring){
+  let a=0,x=0,y=0
+  for(let i=0,j=ring.length-1;i<ring.length;j=i++){
+    const f=ring[j][0]*ring[i][1]-ring[i][0]*ring[j][1]
+    a+=f; x+=(ring[j][0]+ring[i][0])*f; y+=(ring[j][1]+ring[i][1])*f
+  }
+  if(!a) return [ring[0][0],ring[0][1]]
+  return [x/(3*a),y/(3*a)]
+}
+function pointOnSurface(poly){
+  const c=ringCentroid(poly[0])
+  if(pointInPolygon(c,poly)) return c
+  const outer=poly[0]
+  let minX=Infinity,minY=Infinity,maxX=-Infinity,maxY=-Infinity
+  for(const p of outer){minX=Math.min(minX,p[0]);maxX=Math.max(maxX,p[0]);minY=Math.min(minY,p[1]);maxY=Math.max(maxY,p[1])}
+  for(let n=12;n<=48;n+=12){
+    for(let iy=1;iy<n;iy++) for(let ix=1;ix<n;ix++){
+      const p=[minX+(maxX-minX)*ix/n,minY+(maxY-minY)*iy/n]
+      if(pointInPolygon(p,poly)) return p
+    }
+  }
+  return [outer[0][0],outer[0][1]]
+}
+function countryCentroid(geometry){
+  const polys=geometry.type==='Polygon'?[geometry.coordinates]:geometry.type==='MultiPolygon'?geometry.coordinates:[]
+  let best=null,bestArea=-1
+  for(const poly of polys){
+    if(!poly.length) continue
+    const a=ringArea(poly[0])
+    if(a>bestArea){bestArea=a;best=poly}
+  }
+  return best?pointOnSurface(best):null
+}
 function initMap(){
   const style={
     version:8,
@@ -360,13 +429,17 @@ function initMap(){
   map.on('load',()=>{window._mapReady=true; updateMap(); addCountriesLayer(); registerPointEvents()})
 }
 // --- country hover: name + project count (boundaries: Natural Earth 50m, public domain)
-let hoveredCountry=null, hoveredPoint=null, countryPopup=null
+let hoveredCountry=null, hoveredPoint=null, hoveredDot=null, countryPopup=null, countryClickPopup=null
 async function addCountriesLayer(){
   try{
     const r=await fetch('/data/geo/africa_countries.geojson')
     if(!r.ok) return
     const geo=await r.json()
     if(map.getSource('countries')) return
+    for(const f of geo.features){
+      const p=countryCentroid(f.geometry)
+      if(p) countryCentroids[f.properties.iso3]={lngLat:p,name:f.properties.name||f.properties.iso3}
+    }
     map.addSource('countries',{type:'geojson',data:geo,promoteId:'iso3'})
     for(const f of geo.features){ map.setFeatureState({source:'countries',id:f.properties.iso3},{count:0}) }
     map.addLayer({id:'countries-fill',type:'fill',source:'countries',paint:{
@@ -376,10 +449,11 @@ async function addCountriesLayer(){
     }}, map.getLayer('pts-halo')?'pts-halo':(map.getLayer('pts')?'pts':undefined))
     map.addLayer({id:'countries-outline',type:'line',source:'countries',paint:{'line-color':'#ffffff','line-width':1}}, map.getLayer('pts-halo')?'pts-halo':(map.getLayer('pts')?'pts':undefined))
     updateCountriesCounts()
+    updateCountryDots()
     map.on('mousemove','countries-fill',e=>{
       const f=e.features&&e.features[0]
       if(!f) return
-      if(map.getLayer('pts') && map.queryRenderedFeatures(e.point,{layers:['pts']}).length) return
+      if(map.queryRenderedFeatures(e.point,{layers:['pts','country-dots'].filter(id=>map.getLayer(id))}).length) return
       if(hoveredCountry!==f.id){
         if(hoveredCountry!==null) map.setFeatureState({source:'countries',id:hoveredCountry},{hover:false})
         hoveredCountry=f.id
@@ -399,7 +473,7 @@ async function addCountriesLayer(){
     map.on('click','countries-fill',e=>{
       const f=e.features&&e.features[0]
       if(!f) return
-      if(map.getLayer('pts') && map.queryRenderedFeatures(e.point,{layers:['pts']}).length) return
+      if(map.queryRenderedFeatures(e.point,{layers:['pts','country-dots'].filter(id=>map.getLayer(id))}).length) return
       const iso=f.properties.iso3
       const sel=$('country')
       if(sel.value===iso){
@@ -427,6 +501,69 @@ function bboxOfGeometry(g){
   walk(g.coordinates)
   return [[minX,minY],[maxX,maxY]]
 }
+function updateCountryDots(){
+  if(!map||!map.getSource('countries')) return
+  const groups={}
+  for(const p of filtered){
+    if(projectGeometry(p)) continue
+    if(!countryCentroids[p.country_iso3]) continue
+    ;(groups[p.country_iso3]??=[]).push(p)
+  }
+  const features=Object.entries(groups).map(([iso,ps])=>{
+    const c=countryCentroids[iso]
+    return {type:'Feature',id:iso,geometry:{type:'Point',coordinates:c.lngLat},properties:{iso3:iso,name:c.name,count:ps.length,project_ids:ps.map(p=>p.id)}}
+  })
+  const data={type:'FeatureCollection',features}
+  if(!map.getSource('country-dots')){
+    map.addSource('country-dots',{type:'geojson',data:data,promoteId:'iso3'})
+    map.addLayer({id:'country-dots',type:'circle',source:'country-dots',paint:{
+      'circle-radius':['case',['boolean',['feature-state','hover'],false],8,6],
+      'circle-color':'#ffffff',
+      'circle-stroke-color':'#0b6b3a',
+      'circle-stroke-width':2,
+      'circle-opacity':0.95
+    }}, map.getLayer('pts-halo')?'pts-halo':undefined)
+    if(!countryDotsReady){
+      countryDotsReady=true
+      map.on('mousemove','country-dots',e=>{
+        const f=e.features&&e.features[0]
+        if(!f) return
+        map.getCanvas().style.cursor='pointer'
+        if(hoveredDot!==f.properties.iso3){
+          if(hoveredDot) try{map.setFeatureState({source:'country-dots',id:hoveredDot},{hover:false})}catch{}
+          hoveredDot=f.properties.iso3
+          try{map.setFeatureState({source:'country-dots',id:hoveredDot},{hover:true})}catch{}
+        }
+        const n=f.properties.count
+        if(!countryPopup) countryPopup=new maplibregl.Popup({closeButton:false,closeOnClick:false,offset:8})
+        countryPopup.setLngLat(e.lngLat).setHTML(`<b>${f.properties.name}</b><br><small>${n} project${n===1?'':'s'} without mappable coordinates</small>`).addTo(map)
+      })
+      map.on('mouseleave','country-dots',()=>{
+        map.getCanvas().style.cursor=''
+        if(hoveredDot) try{map.setFeatureState({source:'country-dots',id:hoveredDot},{hover:false})}catch{}
+        hoveredDot=null
+        if(countryPopup) countryPopup.remove()
+      })
+      map.on('click','country-dots',e=>{
+        const f=e.features&&e.features[0]
+        if(!f) return
+        let ids=f.properties.project_ids||[]
+        if(typeof ids==='string'){try{ids=JSON.parse(ids)}catch{ids=[]}}
+        const ps=ids.map(id=>DATA.projects.find(p=>p.id===id)).filter(Boolean)
+        if(ps.length===1){ if(countryPopup) countryPopup.remove(); if(countryClickPopup) countryClickPopup.remove(); openProject(ps[0].id); return }
+        const html=`<b>${f.properties.name}</b><br><small>${ps.length} projects without mappable coordinates</small><br>`+
+          ps.slice(0,8).map(p=>`<a href="#" onclick="event.preventDefault();openProject('${p.id}');if(countryClickPopup)countryClickPopup.remove()">${p.canonical_name}</a>`).join('<br>')+
+          (ps.length>8?`<br><small>+${ps.length-8} more</small>`:'')
+        if(countryPopup) countryPopup.remove()
+        if(countryClickPopup) countryClickPopup.remove()
+        countryClickPopup=new maplibregl.Popup({closeButton:true,closeOnClick:true,offset:8,maxWidth:'320px'})
+        countryClickPopup.setLngLat(e.lngLat).setHTML(html).addTo(map)
+      })
+    }
+  }else{
+    map.getSource('country-dots').setData(data)
+  }
+}
 function updateMap(){
   if(!map || !map.getStyle()) return
   const srcId='projects'
@@ -434,10 +571,7 @@ function updateMap(){
   if(map.getSource(srcId)){ try{map.removeLayer('pts');map.removeLayer('pts-halo');map.removeLayer('corridor');}catch{} map.removeSource(srcId) }
   hoveredPoint=null
   const geojson={type:'FeatureCollection',features:filtered.map(p=>{
-    const lat=parseFloat(p.lat), lon=parseFloat(p.lon)
-    const hasPoint=!isNaN(lat)&&!isNaN(lon)
-    const geom=hasPoint?{type:'Point',coordinates:[lon,lat]}: p.geom_wkt&&p.geom_wkt.startsWith('LINESTRING')?{type:'LineString',coordinates:p.geom_wkt.replace('LINESTRING(','').replace(')','').split(',').map(s=>s.trim().split(/\s+/).map(Number))}: null
-    return {type:'Feature',id:p.id,geometry:geom,properties:{id:p.id,name:p.canonical_name,precision:p.location_precision,status:p.status,country:p.country_iso3,sectors:(p.sectors||'').split('|').filter(Boolean).join(' · ')}}
+    return {type:'Feature',id:p.id,geometry:projectGeometry(p),properties:{id:p.id,name:p.canonical_name,precision:p.location_precision,status:p.status,country:p.country_iso3,sectors:(p.sectors||'').split('|').filter(Boolean).join(' · ')}}
   }).filter(f=>f.geometry)}
   map.addSource(srcId,{type:'geojson',data:geojson,cluster:false,promoteId:'id'})
   for(const f of geojson.features){ map.setFeatureState({source:srcId,id:f.properties.id},{hover:false}) }
@@ -455,6 +589,7 @@ function updateMap(){
     'circle-opacity':['match',['get','precision'],'country',0.4,'corridor',0.85,0.92]
   }})
   map.addLayer({id:'corridor',type:'line',source:srcId,filter:['==',['geometry-type'],'LineString'],paint:{'line-width':3,'line-color':'#0b6b3a','line-dasharray':[2,2],'line-opacity':0.9}})
+  updateCountryDots()
 }
 // marker events registered once (delegated to layer id, survives filter re-renders)
 function registerPointEvents(){
@@ -557,7 +692,7 @@ function renderQuality(){
     <div class="card"><b>Evidence</b>: ${Object.entries(claimsByStrength).map(([k,v])=>k+` (${v})`).join(', ')} - <em>see evidence cards per project</em></div>
     <div class="card"><b>Sectors</b>: ${Object.entries(bySector).map(([k,v])=>k+` (${v})`).join(', ')}</div>
     <div class="card" style="background:#fffbe6;border-color:#fde68a"><b>Analytical warnings</b> (DATA_METHODOLOGY.md): reporting bias (English/Chinese sources over-represented), survivorship (cancelled/abandoned under-reported), disclosure bias (values missing ≠ zero), changing definitions over time. Counts are descriptive only - no causal claims from map.</div>
-    <div class="card"><b>API & downloads</b>: <a href="/data/releases/v0.9.19/data.json">data.json</a> · <a href="/data/releases/v0.9.19/projects.geojson">GeoJSON</a> · <a href="/data/releases/v0.9.19/projects.csv">CSV</a> · <a href="/data/releases/v0.9.19/footprints.sqlite">SQLite</a> - stable IDs <code>wba_prj_*</code> etc., versioned releases, CITATION.cff</div>`;
+    <div class="card"><b>API & downloads</b>: <a href="/data/releases/v0.9.20/data.json">data.json</a> · <a href="/data/releases/v0.9.20/projects.geojson">GeoJSON</a> · <a href="/data/releases/v0.9.20/projects.csv">CSV</a> · <a href="/data/releases/v0.9.20/footprints.sqlite">SQLite</a> - stable IDs <code>wba_prj_*</code> etc., versioned releases, CITATION.cff</div>`;
 }
 async function loadLocale(lang){ try{ const r=await fetch(`/app/locales/${lang}.json`); if(!r.ok) return; const tr=await r.json(); window.__tr=tr; document.querySelectorAll('[data-i18n]').forEach(el=>{ const k=el.getAttribute('data-i18n'); if(tr[k]) el.textContent=tr[k]; }); const q=$('q'); if(q && tr.search_placeholder) q.placeholder=tr.search_placeholder; }catch(e){} }
 $('lang').addEventListener('change', e=>{ LANG=e.target.value; loadLocale(e.target.value); localStorage.setItem('wba_lang', e.target.value); document.documentElement.lang=e.target.value; if(e.target.value==='ar') document.documentElement.dir='rtl'; else document.documentElement.dir='ltr'; if(typeof DATA!=='undefined'&&DATA){ buildCountryOptions(); render(); if(currentView!=='map') showView(currentView) } });

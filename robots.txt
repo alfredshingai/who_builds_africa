@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://whobuildsafrica.us.ci/sitemap.xml
+Sitemap: https://whobuildsafrica.pages.dev/sitemap.xml

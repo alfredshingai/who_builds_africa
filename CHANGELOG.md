@@ -3,8 +3,17 @@
 All notable changes - follow Keep a Changelog + SemVer for schema, CalVer for data releases.
 
 ## [Unreleased]
+
+## [v0.9.20] - 2026-12-05
+### Added
+- Data: 300 to 308 projects (+8), all with page-read verbatim claims: AUCC Addis Ababa, Kigali Convention Centre, Equiano Nigeria landing, Ethiopia–Kenya Eastern Electricity Highway, MADIBA vaccine facility, Nyarugenge District Hospital Phase 1, UGHE Butaro campus, Tatu City infrastructure. Added 18 organisations, 19 sources, 36 claims, 7 contracts, 35 participation records, 8 financing records, 12 events and 19 dates; all 54 countries retain at least five projects. Validate/duplicate checks: 0 errors, 0 warnings.
+- App: banner 308 REAL PROJECTS, fetches `/data/releases/v0.9.20/...`
+- Releases: v0.9.20 snapshot (308 projects, 488 organisations, 459 sources, 679 claims).
 ### Changed
 - UI: flat self-hosted Natural Earth country map with hover name/project-count tooltips, click-to-filter shading, green project markers/corridors, and no external tile requests; added `scripts/build_countries_geojson.py` and refreshed `data/geo/africa_countries.geojson`.
+### Fixed
+- Data integrity: repaired 113 legacy country-only project rows whose summaries had shifted into `geom_wkt`, leaving summaries blank and dates in `notes`; restored `summary`, cleared `geom_wkt`/`notes`, and restored `updated_at`.
+- Map: country-centroid hollow dots now use separate hover and click popups; hover tracks the dot under the cursor so `mouseleave` no longer dereferences an undefined feature; multi-project click lists parse MapLibre's serialized `project_ids`, persist, and links close them; single-project clicks clear the hover popup before opening details.
 
 ## [v0.9.19] - 2026-10-20
 ### Fixed

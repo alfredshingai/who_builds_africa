@@ -511,3 +511,38 @@ wba_par_01HREAL528,wba_prj_01HREAL338,wba_ctr_01HREAL316,wba_org_01HREAL428,spon
 wba_par_01HREAL529,wba_prj_01HREAL338,wba_ctr_01HREAL316,wba_org_01HREAL003,financier,,,,China Eximbank preferential buyer's credit
 wba_par_01HREAL530,wba_prj_01HREAL339,wba_ctr_01HREAL320,wba_org_01HREAL548,contractor,,,,CEEC Guangxi general contractor Contador rehabilitation
 wba_par_01HREAL531,wba_prj_01HREAL339,,wba_org_01HREAL452,financier,,,,World Bank Power Sector Recovery Project
+wba_par_01HREAL532,wba_prj_01HREAL340,wba_ctr_01HREAL321,wba_org_01HREAL088,contractor,wba_date_01HREAL710,wba_date_01HREAL709,,CSCEC built the AUCC from January 2009 to the 2012 inauguration
+wba_par_01HREAL533,wba_prj_01HREAL340,,wba_org_01HREAL551,sponsor,,,,Chinese government gift financing
+wba_par_01HREAL534,wba_prj_01HREAL340,,wba_org_01HREAL550,manager,,,,African Union Commission owner and contracting authority
+wba_par_01HREAL535,wba_prj_01HREAL341,wba_ctr_01HREAL322,wba_org_01HREAL091,contractor,wba_date_01HREAL722,wba_date_01HREAL723,,Summa completed the convention centre and hotel
+wba_par_01HREAL536,wba_prj_01HREAL341,,wba_org_01HREAL552,contractor,,wba_date_01HREAL722,,"BCEG original contractor, replaced April 2015"
+wba_par_01HREAL537,wba_prj_01HREAL341,,wba_org_01HREAL491,manager,,,,Rwandan Government signed the replacement contract
+wba_par_01HREAL538,wba_prj_01HREAL342,,wba_org_01HREAL553,developer,,,,Google is the Equiano developer and landing-party client
+wba_par_01HREAL539,wba_prj_01HREAL342,wba_ctr_01HREAL323,wba_org_01HREAL554,contractor,,wba_date_01HREAL712,,WIOCC landing partner for Nigeria
+wba_par_01HREAL540,wba_prj_01HREAL343,wba_ctr_01HREAL324,wba_org_01HREAL556,contractor,wba_date_01HREAL714,wba_date_01HREAL715,,Siemens/Isolux consortium for HVDC link
+wba_par_01HREAL541,wba_prj_01HREAL343,wba_ctr_01HREAL324,wba_org_01HREAL337,consortium_member,wba_date_01HREAL714,wba_date_01HREAL715,,Siemens consortium lead
+wba_par_01HREAL542,wba_prj_01HREAL343,wba_ctr_01HREAL324,wba_org_01HREAL264,consortium_member,wba_date_01HREAL714,wba_date_01HREAL715,,Isolux Corsan consortium member
+wba_par_01HREAL543,wba_prj_01HREAL343,,wba_org_01HREAL557,contractor,,,,KEC International listed by KETRACO
+wba_par_01HREAL544,wba_prj_01HREAL343,,wba_org_01HREAL273,contractor,,,,Larsen & Toubro listed by KETRACO
+wba_par_01HREAL545,wba_prj_01HREAL343,,wba_org_01HREAL393,contractor,,,,Kalpataru listed by KETRACO
+wba_par_01HREAL546,wba_prj_01HREAL343,,wba_org_01HREAL452,financier,,,,World Bank financing for EEHP; amount undisclosed
+wba_par_01HREAL547,wba_prj_01HREAL343,,wba_org_01HREAL038,financier,,,,AfDB financing for EEHP; amount undisclosed
+wba_par_01HREAL548,wba_prj_01HREAL343,,wba_org_01HREAL555,manager,,,,KETRACO Kenyan transmission authority
+wba_par_01HREAL549,wba_prj_01HREAL343,,wba_org_01HREAL021,manager,,,,Ethiopian Electric Power co-placed the HVDC order
+wba_par_01HREAL550,wba_prj_01HREAL344,,wba_org_01HREAL558,developer,,,,Institut Pasteur de Dakar MADIBA developer
+wba_par_01HREAL551,wba_prj_01HREAL344,,wba_org_01HREAL408,financier,,,,EIB €75m financing agreement
+wba_par_01HREAL552,wba_prj_01HREAL344,,wba_org_01HREAL426,financier,,,,IFC US$40m loan plus up to US$60m syndicated
+wba_par_01HREAL553,wba_prj_01HREAL345,wba_ctr_01HREAL325,wba_org_01HREAL019,contractor,,wba_date_01HREAL720,,CCECC main contractor
+wba_par_01HREAL554,wba_prj_01HREAL345,wba_ctr_01HREAL325,wba_org_01HREAL559,jv,,wba_date_01HREAL720,,Horizon joint-venture partner with CCECC
+wba_par_01HREAL555,wba_prj_01HREAL345,,wba_org_01HREAL560,architect,,,,MASS design standards and hospital design
+wba_par_01HREAL556,wba_prj_01HREAL345,,wba_org_01HREAL561,manager,,,,Rwanda Ministry of Health hospital authority
+wba_par_01HREAL557,wba_prj_01HREAL346,,wba_org_01HREAL563,developer,,,,Partners In Health parent and developer
+wba_par_01HREAL558,wba_prj_01HREAL346,,wba_org_01HREAL562,operator,,,,UGHE university operator
+wba_par_01HREAL559,wba_prj_01HREAL346,,wba_org_01HREAL560,architect,,,,MASS student housing and landscape design
+wba_par_01HREAL560,wba_prj_01HREAL346,,wba_org_01HREAL564,designer,,,,Shepley Bulfinch academic classroom design
+wba_par_01HREAL561,wba_prj_01HREAL346,,wba_org_01HREAL491,sponsor,,,,Rwanda public infrastructure commitment over US$50m
+wba_par_01HREAL562,wba_prj_01HREAL346,,wba_org_01HREAL565,financier,,,,Gates Foundation joint US$30m funding
+wba_par_01HREAL563,wba_prj_01HREAL346,,wba_org_01HREAL566,financier,,,,Cummings Foundation joint US$30m funding
+wba_par_01HREAL564,wba_prj_01HREAL347,wba_ctr_01HREAL326,wba_org_01HREAL567,contractor,,,,"Sinohydro Tianjin water, sewerage and temporary roads"
+wba_par_01HREAL565,wba_prj_01HREAL347,wba_ctr_01HREAL327,wba_org_01HREAL366,contractor,,,,Stecol Kijani Ridge final-phase infrastructure
+wba_par_01HREAL566,wba_prj_01HREAL347,,wba_org_01HREAL231,developer,,,,Rendeavour Tatu City developer

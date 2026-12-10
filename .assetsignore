@@ -1,0 +1,14 @@
+.git
+.github
+node_modules
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+scripts
+schema
+samples
+pyproject.toml
+requirements.txt
+vercel.json
+.assetsignore
