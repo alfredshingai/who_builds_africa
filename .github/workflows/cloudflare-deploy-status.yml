@@ -1,0 +1,78 @@
+name: Cloudflare Pages deployment status
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  checks: read
+  deployments: write
+
+concurrency:
+  group: cloudflare-deployment-status
+  cancel-in-progress: true
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    env:
+      SITE_URL: https://whobuildsafrica.pages.dev
+      ENVIRONMENT: Cloudflare Pages
+    steps:
+      - name: Wait for Cloudflare Pages check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in $(seq 1 30); do
+            conclusion=$(gh api \
+              "repos/${GITHUB_REPOSITORY}/commits/${GITHUB_SHA}/check-runs?per_page=100" \
+              --jq '[.check_runs[] | select(.name == "Cloudflare Pages")] | sort_by(.started_at) | last | .conclusion // "pending"')
+            echo "Cloudflare Pages check: ${conclusion} (attempt ${attempt}/30)"
+            case "${conclusion}" in
+              success) exit 0 ;;
+              failure|cancelled|timed_out|action_required)
+                echo "Cloudflare Pages deployment did not succeed"
+                exit 1
+                ;;
+            esac
+            sleep 20
+          done
+          echo "Timed out waiting for the Cloudflare Pages check"
+          exit 1
+
+      - name: Record deployment
+        id: record
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          payload=$(jq -n \
+            --arg ref "${GITHUB_SHA}" \
+            --arg environment "${ENVIRONMENT}" \
+            '{ref: $ref, environment: $environment, description: "Cloudflare Pages production deployment", auto_merge: false, required_contexts: [], production_environment: true}')
+          id=$(printf '%s' "${payload}" | gh api -X POST \
+            "repos/${GITHUB_REPOSITORY}/deployments" --input - --jq '.id')
+          echo "deployment_id=${id}" >> "${GITHUB_OUTPUT}"
+          status=$(jq -n \
+            --arg url "${SITE_URL}" \
+            '{state: "success", environment_url: $url, description: "Deployed to Cloudflare Pages"}')
+          printf '%s' "${status}" | gh api -X POST \
+            "repos/${GITHUB_REPOSITORY}/deployments/${id}/statuses" --input - >/dev/null
+          echo "Recorded deployment ${id} for ${GITHUB_SHA}"
+
+      - name: Remove previous Cloudflare Pages deployments
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          keep="${{ steps.record.outputs.deployment_id }}"
+          for id in $(gh api --paginate \
+            "repos/${GITHUB_REPOSITORY}/deployments?environment=Cloudflare%20Pages&per_page=100" \
+            --jq '.[].id'); do
+            if [ "${id}" = "${keep}" ]; then
+              continue
+            fi
+            gh api -X POST "repos/${GITHUB_REPOSITORY}/deployments/${id}/statuses" \
+              -f state=inactive >/dev/null 2>&1 || true
+            gh api -X DELETE "repos/${GITHUB_REPOSITORY}/deployments/${id}" >/dev/null 2>&1 || true
+          done
