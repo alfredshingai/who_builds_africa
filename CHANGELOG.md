@@ -3,6 +3,10 @@
 All notable changes - follow Keep a Changelog + SemVer for schema, CalVer for data releases.
 
 ## [Unreleased]
+### Added
+- UI: country zoom-in on every selection path (map click, dropdown, labels, Countries view, Analytics chart, `#country=` deep links) via a shared `zoomToCountry()`, with persistent selected-country outline, on-map country/filter chips, "Copy link" sharing, and country fallback for "Zoom to results"/no-coords projects. DOM country-name labels (toggleable, persisted; no tiles/glyphs added). Floating collapsible legend, paginated sidebar results (50 + "Show more"), and list↔map hover sync — patterns adapted from the OpenAerialMap browser (paginated sidebar, shared hover state, filter bar over map, item detail panel).
+### Changed
+- UI: compact sticky header (downloads moved to the sidebar Downloads card); project details are a slide-over panel on desktop (bottom sheet retained on mobile) with sticky Prev/Next, Zoom, and Copy-link toolbar and a metadata table; search is debounced and matches country names; Organizations view links show project names; Analytics charts labelled dataset-wide (they ignore Map filters).
 
 ## [v0.9.20] - 2026-12-05
 ### Added
