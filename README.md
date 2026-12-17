@@ -44,7 +44,7 @@ schema/          JSON Schema + vocabularies + ER diagram
 data/curated/    validated CSVs (source of truth, PR-reviewed)
 data/releases/   versioned exports (GeoJSON, GPKG, SQLite)
 samples/         synthetic sample records (clearly labelled SYNTHETIC)
-scripts/         validate.py, build.py (pydantic + Frictionless)
+scripts/         validate.py, build.py, firecrawl_ingest.py (pydantic + Frictionless)
 data/geo/        Africa country boundaries (Natural Earth 50m, public domain)
 app/             static site (Astro + Svelte + MapLibre GL JS, self-hosted boundaries)
 docs/            methodology, dictionary, sourcing guide (MkDocs)
@@ -67,6 +67,21 @@ python scripts/build.py --out data/releases/v0.1.0
 # run static site (after Phase 3)
 cd app && npm install && npm run dev
 ```
+
+### Firecrawl source intake
+
+The public evidence workflow uses Firecrawl to capture a source, then checks every proposed quotation against the captured markdown before it enters `data/curated/`.
+
+```bash
+# offline quote-gate test; no API key or network needed
+python scripts/firecrawl_ingest.py --self-test
+
+# capture a page and verify all curated quotes for one source
+python scripts/firecrawl_ingest.py "https://example.com/source" \
+  --source-id wba_src_01HREAL487
+```
+
+Set `FIRECRAWL_API_KEY` in the environment or in the gitignored `.env` for normal use. See [`docs/FIRECRAWL.md`](docs/FIRECRAWL.md) and the public write-up, [Verifying infrastructure claims with Firecrawl](blog/verifying-infrastructure-claims-with-firecrawl/index.html). Raw captures stay local because full page text may not be ours to redistribute.
 
 ### Licenses
 
@@ -92,4 +107,4 @@ See `GOVERNANCE.md` - maintainer: @alfredshingai, open to co-maintainers, transp
 
 ---
 
-Built with free and open-source tools only. No proprietary map/API required.
+The site runs on free and open-source tools with no proprietary map or runtime API. Firecrawl is an optional source-intake tool and is not required to read or reuse the data.

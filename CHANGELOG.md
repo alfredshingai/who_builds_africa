@@ -8,6 +8,15 @@ All notable changes - follow Keep a Changelog + SemVer for schema, CalVer for da
 ### Changed
 - UI: compact sticky header (downloads moved to the sidebar Downloads card); project details are a slide-over panel on desktop (bottom sheet retained on mobile) with sticky Prev/Next, Zoom, and Copy-link toolbar and a metadata table; search is debounced and matches country names; Organizations view links show project names; Analytics charts labelled dataset-wide (they ignore Map filters).
 
+## [v0.9.21] - 2026-12-16
+### Added
+- Data: 308 to 324 projects (+16) with exact-quote verified Zimbabwe entries: PPC Harare cement, Huaxin Mount Hampden grinding, Kamativi Phase II, Sabi Star flotation, Dinson Manhize steel and 50MW power, Zhongxin chrome smelter, Zimplats smelter and solar, Arcadia and Bikita lithium sulphate, Mapanzure solar, PowerChina mini-grids, Insukamini–Lupane line, National Defence College, and China-aided boreholes. Added 24 organisations, 18 sources, 49 claims, 7 contracts, 30 participation records, 3 financing records, 18 events, 16 locations, 35 dates and 16 history rows; Arcadia/Bikita allowlisted as separate plants. Validate and duplicate checks: 0 errors, 0 warnings.
+- Firecrawl: added the public `scripts/firecrawl_ingest.py` source-intake tool, exact-quote verification against Firecrawl-captured markdown, offline `--self-test`, `docs/FIRECRAWL.md`, raw evidence policy, and the public write-up “Verifying infrastructure claims with Firecrawl”.
+- App: banner 324 REAL PROJECTS; fetches `/data/releases/v0.9.21/...`
+- Releases: v0.9.21 snapshot (324 projects, 512 organisations, 477 sources, 728 claims).
+### Fixed
+- Data integrity: removed the unsupported Zhongxin event `wba_evt_01HREAL319`; kept 22 single-source claims `uncorroborated`; annotated events dated by article publication rather than an explicit event date.
+
 ## [v0.9.20] - 2026-12-05
 ### Added
 - Data: 300 to 308 projects (+8), all with page-read verbatim claims: AUCC Addis Ababa, Kigali Convention Centre, Equiano Nigeria landing, Ethiopia–Kenya Eastern Electricity Highway, MADIBA vaccine facility, Nyarugenge District Hospital Phase 1, UGHE Butaro campus, Tatu City infrastructure. Added 18 organisations, 19 sources, 36 claims, 7 contracts, 35 participation records, 8 financing records, 12 events and 19 dates; all 54 countries retain at least five projects. Validate/duplicate checks: 0 errors, 0 warnings.

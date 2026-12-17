@@ -23,6 +23,10 @@ app/.astro/
 # OS
 .DS_Store
 .env
+
+# Firecrawl raw captures (full page text is not redistributed)
+data/raw/firecrawl/*
+!data/raw/firecrawl/README.md
 !data/releases/v0.2.0/
 !data/releases/v0.2.0/**
 !data/releases/v0.3.0/

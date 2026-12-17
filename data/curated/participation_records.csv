@@ -546,3 +546,33 @@ wba_par_01HREAL563,wba_prj_01HREAL346,,wba_org_01HREAL566,financier,,,,Cummings 
 wba_par_01HREAL564,wba_prj_01HREAL347,wba_ctr_01HREAL326,wba_org_01HREAL567,contractor,,,,"Sinohydro Tianjin water, sewerage and temporary roads"
 wba_par_01HREAL565,wba_prj_01HREAL347,wba_ctr_01HREAL327,wba_org_01HREAL366,contractor,,,,Stecol Kijani Ridge final-phase infrastructure
 wba_par_01HREAL566,wba_prj_01HREAL347,,wba_org_01HREAL231,developer,,,,Rendeavour Tatu City developer
+wba_par_01HREAL567,wba_prj_01HREAL348,,wba_org_01HREAL568,developer,,,,PPC Zimbabwe owns and developed the Harare plant.
+wba_par_01HREAL568,wba_prj_01HREAL348,wba_ctr_01HREAL328,wba_org_01HREAL569,contractor,,,,Sinoma International Engineering designed and built the plant.
+wba_par_01HREAL569,wba_prj_01HREAL349,,wba_org_01HREAL570,sponsor,,,,Huaxin Cement parent company.
+wba_par_01HREAL570,wba_prj_01HREAL349,,wba_org_01HREAL571,developer,,,,Huaxin Zimbabwe Industrial owns and operates the grinding station.
+wba_par_01HREAL571,wba_prj_01HREAL350,,wba_org_01HREAL574,developer,,,,Kamativi Mining Company owns the Kamativi mine.
+wba_par_01HREAL572,wba_prj_01HREAL350,,wba_org_01HREAL575,sponsor,,,,Yahua Group is the project partner named by China Nerin.
+wba_par_01HREAL573,wba_prj_01HREAL350,wba_ctr_01HREAL329,wba_org_01HREAL572,contractor,,,,"China Nerin designed, supervised and supplied equipment."
+wba_par_01HREAL574,wba_prj_01HREAL350,wba_ctr_01HREAL330,wba_org_01HREAL573,contractor,,,,China Railway No.9 Group Dalian branch constructed Phase II.
+wba_par_01HREAL575,wba_prj_01HREAL351,,wba_org_01HREAL576,developer,,,,Max Mind operates the Sabi Star mine and flotation plant.
+wba_par_01HREAL576,wba_prj_01HREAL352,,wba_org_01HREAL577,developer,,,,Dinson Iron and Steel developed the Manhize steel plant.
+wba_par_01HREAL577,wba_prj_01HREAL352,,wba_org_01HREAL578,sponsor,,,,Tsingshan Holdings is the parent company.
+wba_par_01HREAL578,wba_prj_01HREAL353,,wba_org_01HREAL577,operator,,,,Dinson operates the captive power plant.
+wba_par_01HREAL579,wba_prj_01HREAL354,,wba_org_01HREAL579,operator,,,,Zimbabwe Zhongxin operates the Mashava smelter.
+wba_par_01HREAL580,wba_prj_01HREAL355,,wba_org_01HREAL580,operator,,,,Zimplats owns and operates the Selous smelter.
+wba_par_01HREAL581,wba_prj_01HREAL355,wba_ctr_01HREAL331,wba_org_01HREAL582,manager,,,,Hatch delivered EPCM and commissioning services.
+wba_par_01HREAL582,wba_prj_01HREAL356,,wba_org_01HREAL580,developer,,,,Zimplats developed the Selous solar programme.
+wba_par_01HREAL583,wba_prj_01HREAL357,,wba_org_01HREAL583,sponsor,,,,Zhejiang Huayou Cobalt is the parent company.
+wba_par_01HREAL584,wba_prj_01HREAL357,,wba_org_01HREAL584,operator,,,,Prospect Lithium Zimbabwe owns and operates Arcadia.
+wba_par_01HREAL585,wba_prj_01HREAL358,,wba_org_01HREAL585,sponsor,,,,Sinomine Resource Group is the parent company.
+wba_par_01HREAL586,wba_prj_01HREAL358,,wba_org_01HREAL586,developer,,,,Bikita Minerals is developing the lithium sulphate plant.
+wba_par_01HREAL587,wba_prj_01HREAL360,,wba_org_01HREAL587,sponsor,,,,REF is the client for the mini-grid programme.
+wba_par_01HREAL588,wba_prj_01HREAL360,wba_ctr_01HREAL332,wba_org_01HREAL002,contractor,,,,PowerChina is the EPC contractor for the three phases.
+wba_par_01HREAL589,wba_prj_01HREAL361,,wba_org_01HREAL003,financier,,,,China Eximbank provided the concessional loan.
+wba_par_01HREAL590,wba_prj_01HREAL361,wba_ctr_01HREAL333,wba_org_01HREAL246,contractor,,,,TBEA is the contractor under the 2017 commercial contract.
+wba_par_01HREAL591,wba_prj_01HREAL361,,wba_org_01HREAL589,operator,,,,ZETDC is party to the transmission project contract.
+wba_par_01HREAL592,wba_prj_01HREAL362,wba_ctr_01HREAL334,wba_org_01HREAL363,contractor,,,,AFECC constructed the National Defence College.
+wba_par_01HREAL593,wba_prj_01HREAL362,,wba_org_01HREAL003,financier,,,,China Eximbank provided the loan.
+wba_par_01HREAL594,wba_prj_01HREAL362,,wba_org_01HREAL591,sponsor,,,,Government of Zimbabwe counterpart.
+wba_par_01HREAL595,wba_prj_01HREAL363,,wba_org_01HREAL590,financier,,,,Government of China financed the borehole project.
+wba_par_01HREAL596,wba_prj_01HREAL363,,wba_org_01HREAL591,sponsor,,,,Government of Zimbabwe recipient.
