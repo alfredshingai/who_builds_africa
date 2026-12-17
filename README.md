@@ -79,9 +79,14 @@ python scripts/firecrawl_ingest.py --self-test
 # capture a page and verify all curated quotes for one source
 python scripts/firecrawl_ingest.py "https://example.com/source" \
   --source-id wba_src_01HREAL487
+
+# replay markdown already returned by Firecrawl (for example through MCP)
+python scripts/firecrawl_ingest.py "https://example.com/source" \
+  --source-id wba_src_01HREAL487 \
+  --markdown-file captured.md --metadata-json captured.json
 ```
 
-Set `FIRECRAWL_API_KEY` in the environment or in the gitignored `.env` for normal use. See [`docs/FIRECRAWL.md`](docs/FIRECRAWL.md) and the public write-up, [Verifying infrastructure claims with Firecrawl](blog/verifying-infrastructure-claims-with-firecrawl/index.html). Raw captures stay local because full page text may not be ours to redistribute.
+Set `FIRECRAWL_API_KEY` in the environment or in the gitignored `.env` for normal use. See [`docs/FIRECRAWL.md`](docs/FIRECRAWL.md), the [recorded PPC capture](docs/FIRECRAWL_DEMO.md) (`2 verified, 0 missing`) and the public write-up, [Verifying infrastructure claims with Firecrawl](blog/verifying-infrastructure-claims-with-firecrawl/index.html). Raw captures stay local because full page text may not be ours to redistribute.
 
 ### Licenses
 

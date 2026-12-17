@@ -33,6 +33,23 @@ A missing quote exits with code `2` and prints the unmet text. The default is st
 
 Matching collapses whitespace, but it does not fuzzy-match. Punctuation, spelling, numbers and names have to survive. If a page says "about US$82 million" and a proposed claim says "US$82 million contract", the gate can confirm the figure appears but the reviewer still has to decide whether "contract" is supported. That is a human judgement, not a string comparison.
 
+## A real capture
+
+This is not a fixture. Firecrawl captured the [PPC Harare commissioning press release](https://ppc.africa/media-center/ppc-news/harare-commissioning-press-release) (`wba_src_01HREAL487`): HTTP 200, a cached page from 16 December 2026, captured for review the next day. The same release states both claims:
+
+> The new PPC Harare plant, officially commissioned by His Excellency, President Mugabe, is an $82 million, world-class facility that boasts the latest technology in the construction industry.
+
+> PPC Harare plant was built to international standards, with technology and expertise from Sinoma International Engineering from China.
+
+Replayed through the quote gate, the capture reported:
+
+```text
+evidence: data/raw/firecrawl/wba_src_01HREAL487-ppc-africa-media-center-ppc-news-harare-commissioning-press-release-...-20261217T132654Z.json
+quotes: 2 verified, 0 missing
+```
+
+The full markdown stays in the ignored local evidence file. The public record is the URL, the two quotations and the claim rows that point to them. The exact run is documented in [`docs/FIRECRAWL_DEMO.md`](https://github.com/alfredshingai/who_builds_africa/blob/main/docs/FIRECRAWL_DEMO.md).
+
 ## What the capture contains
 
 Each capture writes a JSON file under `data/raw/firecrawl/` with the URL, Firecrawl metadata, capture time, the markdown and one result per quote. The file is ignored by git. Full page text may not be ours to redistribute, and the durable public evidence is the short quotation and URL in `data/curated/claims.csv`.

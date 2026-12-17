@@ -94,6 +94,14 @@ python scripts/firecrawl_ingest.py &quot;https://example.com/source&quot; \
 quotes: 2 verified, 0 missing</code></pre>
 <p>A missing quote exits with code <code>2</code> and prints the unmet text. The default is strict because the useful failure is the one that stops a paraphrase from being presented as evidence.</p>
 <p>Matching collapses whitespace, but it does not fuzzy-match. Punctuation, spelling, numbers and names have to survive. If a page says &quot;about US$82 million&quot; and a proposed claim says &quot;US$82 million contract&quot;, the gate can confirm the figure appears but the reviewer still has to decide whether &quot;contract&quot; is supported. That is a human judgement, not a string comparison.</p>
+<h2>A real capture</h2>
+<p>This is not a fixture. Firecrawl captured the <a href="https://ppc.africa/media-center/ppc-news/harare-commissioning-press-release">PPC Harare commissioning press release</a> (<code>wba_src_01HREAL487</code>): HTTP 200, a cached page from 16 December 2026, captured for review the next day. The same release states both claims:</p>
+<blockquote><p>The new PPC Harare plant, officially commissioned by His Excellency, President Mugabe, is an $82 million, world-class facility that boasts the latest technology in the construction industry.</p></blockquote>
+<blockquote><p>PPC Harare plant was built to international standards, with technology and expertise from Sinoma International Engineering from China.</p></blockquote>
+<p>Replayed through the quote gate, the capture reported:</p>
+<pre><code>evidence: data/raw/firecrawl/wba_src_01HREAL487-ppc-africa-media-center-ppc-news-harare-commissioning-press-release-...-20261217T132654Z.json
+quotes: 2 verified, 0 missing</code></pre>
+<p>The full markdown stays in the ignored local evidence file. The public record is the URL, the two quotations and the claim rows that point to them. The exact run is documented in [<code>docs/FIRECRAWL_DEMO.md</code>](https://github.com/alfredshingai/who_builds_africa/blob/main/docs/FIRECRAWL_DEMO.md).</p>
 <h2>What the capture contains</h2>
 <p>Each capture writes a JSON file under <code>data/raw/firecrawl/</code> with the URL, Firecrawl metadata, capture time, the markdown and one result per quote. The file is ignored by git. Full page text may not be ours to redistribute, and the durable public evidence is the short quotation and URL in <code>data/curated/claims.csv</code>.</p>
 <p>The tool needs no third-party Python package. Set <code>FIRECRAWL_API_KEY</code> in the environment or in the repository&#x27;s gitignored <code>.env</code> for normal use. Keyless requests work at lower limits, but can be refused from VPN or proxy addresses, which is why the documentation recommends a free key.</p>

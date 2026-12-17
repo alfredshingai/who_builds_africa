@@ -11,6 +11,8 @@ Usage:
     python scripts/firecrawl_ingest.py URL --quote "exact words from the page"
     python scripts/firecrawl_ingest.py URL --source-id wba_src_01HREAL487
     python scripts/firecrawl_ingest.py URL --source-id wba_src_01HREAL487 --allow-miss
+    python scripts/firecrawl_ingest.py URL --source-id wba_src_01HREAL487 \
+        --markdown-file captured.md --metadata-json captured.json
 
 Set FIRECRAWL_API_KEY in the environment or in .env for higher rate limits.
 The v2 scrape endpoint also works keyless at lower limits.
@@ -178,6 +180,8 @@ def main():
     parser.add_argument("--max-age", type=int, help="accept Firecrawl cache up to this many milliseconds")
     parser.add_argument("--only-main-content", action="store_true")
     parser.add_argument("--allow-miss", action="store_true", help="exit 0 even when a quote is missing")
+    parser.add_argument("--markdown-file", help="verify a previously captured markdown file instead of calling Firecrawl")
+    parser.add_argument("--metadata-json", help="Firecrawl response or metadata JSON for --markdown-file")
     parser.add_argument("--self-test", action="store_true", help="run offline quote-gate checks")
     args = parser.parse_args()
 
@@ -186,6 +190,8 @@ def main():
         return
     if not args.url:
         parser.error("URL is required unless --self-test is used")
+    if args.metadata_json and not args.markdown_file:
+        parser.error("--metadata-json requires --markdown-file")
 
     claims = claims_for_source(args.source_id)
     quotes = [row.get("verbatim_quote", "") for row in claims if row.get("verbatim_quote")]
@@ -193,15 +199,27 @@ def main():
     if args.source_id and not claims:
         raise SystemExit(f"No curated claims found for source_id={args.source_id}")
 
-    api_key = load_api_key()
-    status, doc, markdown = scrape(
-        args.url,
-        api_key,
-        args.endpoint,
-        args.only_main_content,
-        args.max_age,
-        args.timeout,
-    )
+    if args.markdown_file:
+        markdown = Path(args.markdown_file).read_text(encoding="utf-8")
+        if not markdown.strip():
+            raise SystemExit(f"markdown file is empty: {args.markdown_file}")
+        doc = {}
+        if args.metadata_json:
+            payload = json.loads(Path(args.metadata_json).read_text(encoding="utf-8"))
+            doc = payload.get("data", payload)
+            if isinstance(doc, dict) and "metadata" not in doc:
+                doc = {"metadata": doc}
+        status = int((doc.get("metadata") or {}).get("statusCode", 200))
+    else:
+        api_key = load_api_key()
+        status, doc, markdown = scrape(
+            args.url,
+            api_key,
+            args.endpoint,
+            args.only_main_content,
+            args.max_age,
+            args.timeout,
+        )
     path, verified, missing = save_evidence(
         args.url,
         args.source_id,

@@ -56,6 +56,26 @@ spelling, numbers and names must match the captured page. A paraphrase is not a
 verbatim quote. This is the point: the gate should fail when the evidence does
 not say what the claim says.
 
+## Replay a capture without another API call
+
+If Firecrawl already returned the markdown, for example through a connected MCP
+tool, pass it to the same gate instead of scraping again:
+
+```bash
+python scripts/firecrawl_ingest.py "https://example.com/source" \
+  --source-id wba_src_01HREAL487 \
+  --markdown-file captured.md \
+  --metadata-json captured.json
+```
+
+`--markdown-file` holds the captured markdown. The optional
+`--metadata-json` can be the whole Firecrawl response or its `metadata` object;
+it is stored with the evidence. The command still exits `2` when a curated
+quote is missing.
+
+For a recorded example against a live source, see
+[`FIRECRAWL_DEMO.md`](FIRECRAWL_DEMO.md).
+
 ## What gets stored
 
 Every capture writes one ignored JSON file under `data/raw/firecrawl/` with:
