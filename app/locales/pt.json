@@ -19,7 +19,7 @@
   "downloads": "Downloads",
   "all": "Todos",
   "zoom_results": "Zoom aos resultados",
-  "hover_hint": "Passe o cursor sobre um pais para ver o nome e o numero de projectos. Clique para filtrar.",
+  "hover_hint": "Passe o cursor ou toque num pais para ver o nome e o numero de projectos. Clique ou toque para filtrar.",
   "shading_hint": "Sombreamento do pais = numero de projectos (segue os filtros)",
   "loading": "A carregar projectos…",
   "no_matches": "Nenhum projecto correspondente",

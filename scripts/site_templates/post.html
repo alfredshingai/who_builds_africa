@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>__TITLE__ — Africa Contract Footprints</title>
 <meta name="description" content="__EXCERPT_ESCAPED__">
 <link rel="canonical" href="https://whobuildsafrica.pages.dev/blog/__SLUG__/">
@@ -53,6 +53,19 @@ footer.site{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);f
 footer.site a{color:var(--muted);text-decoration:none}
 footer.site a:hover{color:var(--accent)}
 @media(max-width:820px){nav.main{margin-left:0}article.post{padding-top:32px}}
+@media(max-width:640px){
+  .wrap{padding:0 14px}
+  .header-in{gap:8px;padding:8px 0}
+  .brand{font-size:15px}
+  .brand svg{width:28px;height:28px}
+  nav.main{width:100%;flex-wrap:nowrap;overflow-x:auto;gap:2px;padding-bottom:2px;scrollbar-width:none}
+  nav.main::-webkit-scrollbar{display:none}
+  nav.main a{white-space:nowrap;padding:6px 9px;font-size:13px}
+  nav.main a.btn{padding:6px 10px!important}
+  article.post{padding:26px 16px 44px;font-size:16px}
+  .post-body h2{font-size:23px}
+  .post-body pre{margin-left:-4px;margin-right:-4px;padding:14px}
+}
 </style>
 </head>
 <body>

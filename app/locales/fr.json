@@ -19,7 +19,7 @@
   "downloads": "Telechargements",
   "all": "Tous",
   "zoom_results": "Zoom sur les resultats",
-  "hover_hint": "Survolez un pays pour voir son nom et son nombre de projets. Cliquez pour filtrer.",
+  "hover_hint": "Survolez ou touchez un pays pour voir son nom et son nombre de projets. Cliquez ou touchez pour filtrer.",
   "shading_hint": "Nuance du pays = nombre de projets (selon vos filtres)",
   "loading": "Chargement des projets…",
   "no_matches": "Aucun projet correspondant",

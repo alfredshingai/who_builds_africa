@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Africa Contract Footprints — Who builds Africa, source by source</title>
 <meta name="description" content="Neutral, source-tracked database of foreign participation in African infrastructure: who finances, designs, constructs, supplies, consults on, operates and maintains projects across 54 African countries — every claim linked to its source.">
 <link rel="canonical" href="https://whobuildsafrica.pages.dev/">
@@ -81,6 +81,20 @@ footer.site a:hover{color:var(--accent);text-decoration:underline}
   .footer-grid{grid-template-columns:1fr}
   .hero{padding:36px 0 28px}
   nav.main{margin-left:0}
+}
+@media(max-width:640px){
+  .wrap{padding:0 14px}
+  .header-in{gap:8px;padding:8px 0}
+  .brand{font-size:15px}
+  .brand svg{width:28px;height:28px}
+  nav.main{width:100%;flex-wrap:nowrap;overflow-x:auto;gap:2px;padding-bottom:2px;scrollbar-width:none}
+  nav.main::-webkit-scrollbar{display:none}
+  nav.main a{white-space:nowrap;padding:6px 9px;font-size:13px}
+  nav.main a.btn{padding:6px 10px!important}
+  .hero{padding:28px 0 22px}
+  .hero p.lede{font-size:17px}
+  section{padding:40px 0}
+  .card{padding:16px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
