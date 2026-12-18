@@ -36,6 +36,7 @@ h1{font-size:clamp(30px,4.4vw,44px);line-height:1.15;margin:0 0 12px}
 .tags{margin:0 0 28px}
 .tag{font-family:system-ui,sans-serif;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--muted);margin-right:6px}
 hr.rule{border:0;border-top:1px solid var(--line);margin:0 0 30px}
+.post-body{overflow-wrap:anywhere}
 .post-body p{margin:0 0 1.2em}
 .post-body h2{font-size:26px;margin:1.6em 0 .5em;line-height:1.25}
 .post-body h3{font-size:20px;margin:1.4em 0 .4em}
@@ -95,7 +96,7 @@ footer.site a:hover{color:var(--accent)}
   <div class="post-body">
 <p>A database about who builds African infrastructure is only useful if you can check it. Press releases paraphrase. Procurement notices omit values. News articles compress a project&#x27;s history into a sentence. A model-generated summary can sound precise while quietly changing a date or a role.</p>
 <p>Africa Contract Footprints handles that problem with a narrow rule: every claim carries a publisher, a URL and a <strong>verbatim quote</strong> from the page. The quote is not decoration. It is the part a reader can search for, read in context and disagree with.</p>
-<p>The new public source-intake tool, [<code>scripts/firecrawl_ingest.py</code>](https://github.com/alfredshingai/who_builds_africa/blob/main/scripts/firecrawl_ingest.py), makes that rule executable. It uses <a href="https://firecrawl.dev">Firecrawl</a> to capture a page as markdown, then tests proposed quotations against the captured text before anything is curated.</p>
+<p>The new public source-intake tool, <a href="https://github.com/alfredshingai/who_builds_africa/blob/main/scripts/firecrawl_ingest.py"><code>scripts/firecrawl_ingest.py</code></a>, makes that rule executable. It uses <a href="https://firecrawl.dev">Firecrawl</a> to capture a page as markdown, then tests proposed quotations against the captured text before anything is curated.</p>
 <h2>Capture, then verify</h2>
 <p>The workflow is intentionally small:</p>
 <pre><code>python scripts/firecrawl_ingest.py --self-test
@@ -114,7 +115,7 @@ quotes: 2 verified, 0 missing</code></pre>
 <p>Replayed through the quote gate, the capture reported:</p>
 <pre><code>evidence: data/raw/firecrawl/wba_src_01HREAL487-ppc-africa-media-center-ppc-news-harare-commissioning-press-release-...-20261217T132654Z.json
 quotes: 2 verified, 0 missing</code></pre>
-<p>The full markdown stays in the ignored local evidence file. The public record is the URL, the two quotations and the claim rows that point to them. The exact run is documented in [<code>docs/FIRECRAWL_DEMO.md</code>](https://github.com/alfredshingai/who_builds_africa/blob/main/docs/FIRECRAWL_DEMO.md).</p>
+<p>The full markdown stays in the ignored local evidence file. The public record is the URL, the two quotations and the claim rows that point to them. The exact run is documented in <a href="https://github.com/alfredshingai/who_builds_africa/blob/main/docs/FIRECRAWL_DEMO.md"><code>docs/FIRECRAWL_DEMO.md</code></a>.</p>
 <h2>What the capture contains</h2>
 <p>Each capture writes a JSON file under <code>data/raw/firecrawl/</code> with the URL, Firecrawl metadata, capture time, the markdown and one result per quote. The file is ignored by git. Full page text may not be ours to redistribute, and the durable public evidence is the short quotation and URL in <code>data/curated/claims.csv</code>.</p>
 <p>The tool needs no third-party Python package. Set <code>FIRECRAWL_API_KEY</code> in the environment or in the repository&#x27;s gitignored <code>.env</code> for normal use. Keyless requests work at lower limits, but can be refused from VPN or proxy addresses, which is why the documentation recommends a free key.</p>
@@ -124,7 +125,7 @@ quotes: 2 verified, 0 missing</code></pre>
 <p>That is the standard the Firecrawl tool is built to protect: capture the page, quote it exactly, and let the absence of evidence remain visible.</p>
 <h2>A reproducible public build</h2>
 <p>The repository is meant to be a working example, not a claim about a private pipeline. It includes the capture tool, an offline self-test, a documented evidence schema and the same validation commands used for the published release. Firecrawl supplies the capture; the review and the data model remain open to inspection.</p>
-<p>Read the full guide at [<code>docs/FIRECRAWL.md</code>](https://github.com/alfredshingai/who_builds_africa/blob/main/docs/FIRECRAWL.md), explore the <a href="/app/">map</a>, or <a href="https://github.com/alfredshingai/who_builds_africa/issues">suggest a correction</a> with the evidence attached.</p>
+<p>Read the full guide at <a href="https://github.com/alfredshingai/who_builds_africa/blob/main/docs/FIRECRAWL.md"><code>docs/FIRECRAWL.md</code></a>, explore the <a href="/app/">map</a>, or <a href="https://github.com/alfredshingai/who_builds_africa/issues">suggest a correction</a> with the evidence attached.</p>
   </div>
   <div class="post-nav">
     <a href="/blog/">← All writing</a>

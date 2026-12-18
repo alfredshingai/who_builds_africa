@@ -37,19 +37,38 @@ SKIP_SRC = {"README.md"}  # writing guide only, not a post
 def inline(text: str) -> str:
     """Escape HTML, then apply code spans, images, links, bold, italic."""
     esc = html.escape(text)
-    parts = re.split(r"`([^`]+)`", esc)
-    out = []
-    for i, part in enumerate(parts):
-        if i % 2 == 1:
-            out.append(f"<code>{part}</code>")
-            continue
-        part = re.sub(r"!\[([^\]]*)\]\(([^)\s]+)\)", r'<img alt="\1" src="\2">', part)
-        part = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", r'<a href="\2">\1</a>', part)
-        part = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", part)
-        part = re.sub(r"(?<![\w*])\*([^*\n]+)\*(?![\w*])", r"<em>\1</em>", part)
-        part = re.sub(r"(?<![\w])_([^_\n]+)_(?![\w])", r"<em>\1</em>", part)
-        out.append(part)
-    return "".join(out)
+    tokens = []
+
+    def stash(fragment: str) -> str:
+        tokens.append(fragment)
+        return f"\x00{len(tokens) - 1}\x00"
+
+    def fmt(part: str) -> str:
+        out = []
+        for i, piece in enumerate(re.split(r"`([^`]+)`", part)):
+            if i % 2 == 1:
+                out.append(f"<code>{piece}</code>")
+                continue
+            piece = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", piece)
+            piece = re.sub(r"(?<![\w*])\*([^*\n]+)\*(?![\w*])", r"<em>\1</em>", piece)
+            piece = re.sub(r"(?<![\w])_([^_\n]+)_(?![\w])", r"<em>\1</em>", piece)
+            out.append(piece)
+        return "".join(out)
+
+    esc = re.sub(
+        r"!\[([^\]]*)\]\(([^)\s]+)\)",
+        lambda m: stash(f'<img alt="{m.group(1)}" src="{m.group(2)}">'),
+        esc,
+    )
+    esc = re.sub(
+        r"\[([^\]]+)\]\(([^)\s]+)\)",
+        lambda m: stash(f'<a href="{m.group(2)}">{fmt(m.group(1))}</a>'),
+        esc,
+    )
+    result = fmt(esc)
+    for i, fragment in enumerate(tokens):
+        result = result.replace(f"\x00{i}\x00", fragment)
+    return result
 
 
 def md_to_html(md: str) -> str:
