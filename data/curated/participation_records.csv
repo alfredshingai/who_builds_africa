@@ -576,3 +576,31 @@ wba_par_01HREAL593,wba_prj_01HREAL362,,wba_org_01HREAL003,financier,,,,China Exi
 wba_par_01HREAL594,wba_prj_01HREAL362,,wba_org_01HREAL591,sponsor,,,,Government of Zimbabwe counterpart.
 wba_par_01HREAL595,wba_prj_01HREAL363,,wba_org_01HREAL590,financier,,,,Government of China financed the borehole project.
 wba_par_01HREAL596,wba_prj_01HREAL363,,wba_org_01HREAL591,sponsor,,,,Government of Zimbabwe recipient.
+wba_par_01HREAL597,wba_prj_01HREAL364,wba_ctr_01HREAL335,wba_org_01HREAL081,sponsor,,,36,"ACWA Power holds a 36% share in Redstone, according to its project page."
+wba_par_01HREAL598,wba_prj_01HREAL364,wba_ctr_01HREAL335,wba_org_01HREAL610,sponsor,,,,ACWA Power lists this special-purpose company as Redstone’s project company.
+wba_par_01HREAL599,wba_prj_01HREAL364,,wba_org_01HREAL592,contractor,,,,"Account owner under ACWA Power’s Redstone project page as engineering, procurement and construction contractor."
+wba_par_01HREAL600,wba_prj_01HREAL365,,wba_org_01HREAL501,sponsor,,,,Eskom is the public utility owner and sponsor of the BESS programme.
+wba_par_01HREAL601,wba_prj_01HREAL365,wba_ctr_01HREAL336,wba_org_01HREAL593,contractor,,,,"Eskom awarded Hyosung Heavy Industries a BESS design, supply, installation and five-year O&M contract."
+wba_par_01HREAL602,wba_prj_01HREAL365,wba_ctr_01HREAL337,wba_org_01HREAL594,contractor,,,,"Eskom awarded Pinggao Group a BESS design, supply, installation and five-year O&M contract."
+wba_par_01HREAL603,wba_prj_01HREAL366,,wba_org_01HREAL470,sponsor,,,64,Ivanhoe Mines owns 64% of Platreef according to its project page.
+wba_par_01HREAL604,wba_prj_01HREAL366,,wba_org_01HREAL595,consortium_member,,,,ITOCHU leads the Japanese consortium that holds 10% of Platreef; ITOCHU’s direct share within the consortium is not disclosed.
+wba_par_01HREAL605,wba_prj_01HREAL367,wba_ctr_01HREAL338,wba_org_01HREAL600,sponsor,,,,PRASA is the South African passenger-rail agency and client for the 600-train contract.
+wba_par_01HREAL606,wba_prj_01HREAL367,wba_ctr_01HREAL338,wba_org_01HREAL602,contractor,,,,Gibela Rail Transport Consortium supplies and maintains the X’Trapolis Mega trainsets under the PRASA contract.
+wba_par_01HREAL607,wba_prj_01HREAL367,wba_ctr_01HREAL338,wba_org_01HREAL125,consortium_member,,,,Alstom is a member of the Gibela Rail Transport Consortium; the source does not state consortium equity shares.
+wba_par_01HREAL608,wba_prj_01HREAL367,wba_ctr_01HREAL338,wba_org_01HREAL603,consortium_member,,,,Ubumbano Rail is a member of the Gibela Rail Transport Consortium; the source does not state consortium equity shares.
+wba_par_01HREAL609,wba_prj_01HREAL368,,wba_org_01HREAL597,sponsor,,,,"Gamsberg Phase II is an expansion by Vedanta Zinc International, the Southern African zinc business of Vedanta Limited."
+wba_par_01HREAL610,wba_prj_01HREAL369,,wba_org_01HREAL598,sponsor,,,,Mainstream is part of the 60:40 Actis–Mainstream joint venture behind the Lekela platform; its direct share in Noupoort is not stated.
+wba_par_01HREAL611,wba_prj_01HREAL370,,wba_org_01HREAL599,sponsor,,,,Transnet is the contracting authority and holds a majority shareholding in the Newco for DCT Pier 2.
+wba_par_01HREAL612,wba_prj_01HREAL370,wba_ctr_01HREAL339,wba_org_01HREAL596,operator,,,,ICTSI is responsible for operation of DCT Pier 2 under the 25-year partnership; ICTSI’s 9M2026 results say DGT took over operations in January 2026.
+wba_par_01HREAL613,wba_prj_01HREAL371,wba_ctr_01HREAL340,wba_org_01HREAL601,sponsor,,,,SANRAL is the client and contracting authority for the Msikaba Bridge.
+wba_par_01HREAL614,wba_prj_01HREAL371,wba_ctr_01HREAL340,wba_org_01HREAL604,contractor,,,50,MECSA was awarded the Msikaba contract in a 50/50 joint venture with Concor.
+wba_par_01HREAL615,wba_prj_01HREAL371,wba_ctr_01HREAL340,wba_org_01HREAL605,contractor,,,50,Concor is the 50% joint-venture partner with MECSA on Msikaba; SANRAL confirmed the JV continues after Concor entered business rescue in October 2026.
+wba_par_01HREAL616,wba_prj_01HREAL371,,wba_org_01HREAL446,consultant,,,,"SMEC is part of the HVA JV with CH2M, listed as Msikaba bridge consultants."
+wba_par_01HREAL617,wba_prj_01HREAL372,wba_ctr_01HREAL341,wba_org_01HREAL601,sponsor,,,,SANRAL is the client and contracting authority for the Mtentu Bridge.
+wba_par_01HREAL618,wba_prj_01HREAL372,wba_ctr_01HREAL341,wba_org_01HREAL604,contractor,,,,MECSA is named in the CCCC–MECSA joint venture for Mtentu; its 40/60 description does not assign which partner holds which share.
+wba_par_01HREAL619,wba_prj_01HREAL372,wba_ctr_01HREAL341,wba_org_01HREAL008,contractor,,,,"China Communications Construction Company (CCCC, existing organization 008) is named in the CCCC–MECSA joint venture for Mtentu; the 40/60 description does not assign individual shares."
+wba_par_01HREAL620,wba_prj_01HREAL372,,wba_org_01HREAL446,consultant,,,,"SMEC is part of the HVA JV with CH2M, listed as Msikaba and Mtentu bridge consultants."
+wba_par_01HREAL621,wba_prj_01HREAL373,,wba_org_01HREAL501,sponsor,,,,Eskom owns the 990MW Komati power station and is the project beneficiary and implementing agency.
+wba_par_01HREAL622,wba_prj_01HREAL373,,wba_org_01HREAL452,financier,,,,World Bank provides a US$439.5m loan under the US$497m Eskom Just Energy Transition Project.
+wba_par_01HREAL623,wba_prj_01HREAL373,,wba_org_01HREAL606,financier,,,,CCEFCF provides a US$47.5m concessional loan.
+wba_par_01HREAL624,wba_prj_01HREAL373,,wba_org_01HREAL607,financier,,,,ESMAP provides a US$10m grant.

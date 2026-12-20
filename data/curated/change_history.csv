@@ -279,3 +279,15 @@ wba_ch_01HREAL331,projects,wba_prj_01HREAL360,alfredshingai,2026-12-16,id,,wba_p
 wba_ch_01HREAL332,projects,wba_prj_01HREAL361,alfredshingai,2026-12-16,id,,wba_prj_01HREAL361,wba_clm_01HREAL752,add verified Insukamini–Lupane 88kV Transmission Line
 wba_ch_01HREAL333,projects,wba_prj_01HREAL362,alfredshingai,2026-12-16,id,,wba_prj_01HREAL362,wba_clm_01HREAL756,add verified National Defence College
 wba_ch_01HREAL334,projects,wba_prj_01HREAL363,alfredshingai,2026-12-16,id,,wba_prj_01HREAL363,wba_clm_01HREAL759,add verified China-Aided Borehole Project
+wba_ch_01HREAL335,projects,wba_prj_01HREAL364,alfredshingai,2026-12-19,id,,wba_prj_01HREAL364,wba_clm_01HREAL761,add verified Redstone CSP IPP
+wba_ch_01HREAL336,projects,wba_prj_01HREAL365,alfredshingai,2026-12-19,id,,wba_prj_01HREAL365,wba_clm_01HREAL769,add verified Eskom Battery Energy Storage System Project
+wba_ch_01HREAL337,projects,wba_prj_01HREAL366,alfredshingai,2026-12-19,id,,wba_prj_01HREAL366,wba_clm_01HREAL777,add verified Platreef Mine
+wba_ch_01HREAL338,projects,wba_prj_01HREAL367,alfredshingai,2026-12-19,id,,wba_prj_01HREAL367,wba_clm_01HREAL781,add verified Gibela PRASA X’Trapolis Mega Rolling-Stock Programme
+wba_ch_01HREAL339,projects,wba_prj_01HREAL368,alfredshingai,2026-12-19,id,,wba_prj_01HREAL368,wba_clm_01HREAL791,add verified Gamsberg Phase II Expansion
+wba_ch_01HREAL340,projects,wba_prj_01HREAL369,alfredshingai,2026-12-19,id,,wba_prj_01HREAL369,wba_clm_01HREAL802,add verified Noupoort Wind Farm
+wba_ch_01HREAL341,projects,wba_prj_01HREAL370,alfredshingai,2026-12-19,id,,wba_prj_01HREAL370,wba_clm_01HREAL808,add verified DCT Pier 2 Partnership
+wba_ch_01HREAL342,projects,wba_prj_01HREAL371,alfredshingai,2026-12-19,id,,wba_prj_01HREAL371,wba_clm_01HREAL814,add verified Msikaba Bridge
+wba_ch_01HREAL343,projects,wba_prj_01HREAL372,alfredshingai,2026-12-19,id,,wba_prj_01HREAL372,wba_clm_01HREAL830,add verified Mtentu Bridge
+wba_ch_01HREAL344,projects,wba_prj_01HREAL373,alfredshingai,2026-12-19,id,,wba_prj_01HREAL373,wba_clm_01HREAL835,add verified Komati Just Energy Transition Project
+wba_ch_01HREAL345,organization_countries,wba_org_01HREAL125,alfredshingai,2026-12-19,country_iso3,TUR,FRA,wba_clm_01HREAL857,correct Alstom headquarters country from Türkiye to France
+wba_ch_01HREAL346,organizations,wba_org_01HREAL125,alfredshingai,2026-12-19,notes,"France, supplier Ajaokuta? No, for Dakar/Alstom TER, also for Abidjan? Use for Abidjan",Railway rolling-stock and systems company; its France page lists Saint-Ouen as headquarters. Alstom is a member of the Gibela consortium and supplied the first 20 X’Trapolis Mega train sets from its São Paulo plant.,wba_clm_01HREAL857,replace malformed Alstom notes with verified source-backed description

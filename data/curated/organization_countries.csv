@@ -58,7 +58,7 @@ wba_org_01HREAL140,GBR,headquarters,wba_clm_01HREAL077
 wba_org_01HREAL103,CHN,headquarters,wba_clm_01HREAL061
 wba_org_01HREAL115,CHN,headquarters,wba_clm_01HREAL069
 wba_org_01HREAL117,LSO,headquarters,wba_clm_01HREAL070
-wba_org_01HREAL125,TUR,headquarters,wba_clm_01HREAL076
+wba_org_01HREAL125,FRA,headquarters,wba_clm_01HREAL857
 wba_org_01HREAL126,BEL,headquarters,wba_clm_01HREAL077
 wba_org_01HREAL280,PRT,headquarters,wba_clm_01HREAL157
 wba_org_01HREAL159,CHN,headquarters,wba_clm_01HREAL159
@@ -262,3 +262,14 @@ wba_org_01HREAL544,CHN,headquarters,wba_clm_01HREAL659
 wba_org_01HREAL545,SGP,headquarters,wba_clm_01HREAL662
 wba_org_01HREAL548,CHN,headquarters,wba_clm_01HREAL674
 wba_org_01HREAL549,STP,headquarters,wba_clm_01HREAL673
+wba_org_01HREAL592,CHN,incorporation,wba_clm_01HREAL843
+wba_org_01HREAL593,KOR,headquarters,wba_clm_01HREAL844
+wba_org_01HREAL594,CHN,headquarters,wba_clm_01HREAL845
+wba_org_01HREAL595,JPN,headquarters,wba_clm_01HREAL846
+wba_org_01HREAL597,IND,headquarters,wba_clm_01HREAL847
+wba_org_01HREAL598,NOR,headquarters,wba_clm_01HREAL848
+wba_org_01HREAL600,ZAF,incorporation,wba_clm_01HREAL849
+wba_org_01HREAL601,ZAF,incorporation,wba_clm_01HREAL850
+wba_org_01HREAL603,ZAF,incorporation,wba_clm_01HREAL852
+wba_org_01HREAL604,ZAF,headquarters,wba_clm_01HREAL854
+wba_org_01HREAL605,ZAF,headquarters,wba_clm_01HREAL856

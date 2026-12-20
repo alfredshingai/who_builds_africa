@@ -8,6 +8,15 @@ All notable changes - follow Keep a Changelog + SemVer for schema, CalVer for da
 ### Changed
 - UI: compact sticky header (downloads moved to the sidebar Downloads card); project details are a slide-over panel on desktop (bottom sheet retained on mobile) with sticky Prev/Next, Zoom, and Copy-link toolbar and a metadata table; search is debounced and matches country names; Organizations view links show project names; Analytics charts labelled dataset-wide (they ignore Map filters).
 
+## [v0.9.22] - 2026-12-20
+### Added
+- Data: 324 to 334 projects (+10) with page-read verbatim claims: Redstone CSP IPP, Eskom Battery Energy Storage System Project, Platreef Mine, Gibela PRASA X’Trapolis Mega rolling-stock programme, Gamsberg Phase II Expansion, Noupoort Wind Farm, DCT Pier 2 Partnership, Msikaba Bridge, Mtentu Bridge and Komati Just Energy Transition Project. Added 19 organisations, 11 organisation-country links, 34 sources, 97 claims, 7 contracts, 28 participation records, 3 financing records, 17 events, 10 locations, 20 dates and 12 history rows; conflicting source values, dates and ownership wording are retained in distinct claims and notes. Validate and duplicate checks: 0 errors, 0 warnings after allowlisting the distinct Eskom BESS programme and Komati JET project as a reviewed similar-name pair.
+- App: banner 334 REAL PROJECTS; fetches `/data/releases/v0.9.22/...`
+- Docs/API: current release links and row counts updated to v0.9.22; sitemap updated.
+- Releases: v0.9.22 snapshot (334 projects, 531 organisations, 511 sources, 825 claims).
+### Fixed
+- Data integrity: corrected Alstom (`wba_org_01HREAL125`) headquarters country from Türkiye to France using `wba_clm_01HREAL857`, and replaced malformed organisation notes with a source-backed description.
+
 ## [v0.9.21] - 2026-12-16
 ### Added
 - Data: 308 to 324 projects (+16) with exact-quote verified Zimbabwe entries: PPC Harare cement, Huaxin Mount Hampden grinding, Kamativi Phase II, Sabi Star flotation, Dinson Manhize steel and 50MW power, Zhongxin chrome smelter, Zimplats smelter and solar, Arcadia and Bikita lithium sulphate, Mapanzure solar, PowerChina mini-grids, Insukamini–Lupane line, National Defence College, and China-aided boreholes. Added 24 organisations, 18 sources, 49 claims, 7 contracts, 30 participation records, 3 financing records, 18 events, 16 locations, 35 dates and 16 history rows; Arcadia/Bikita allowlisted as separate plants. Validate and duplicate checks: 0 errors, 0 warnings.

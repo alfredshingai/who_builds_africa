@@ -135,7 +135,7 @@ wba_org_01HREAL122,China National Offshore Oil Corporation,soe,"CNOOC, partner E
 wba_org_01HREAL272,Sinohydro Bureau 15,soe,"China, contractor Gouina"
 wba_org_01HREAL124,Lobito Atlantic Railway Consortium,private,"Trafigura/Mota-Engil/Vecturis, concessionaire Lobito Corridor"
 wba_org_01HREAL273,Larsen & Toubro,private,"India, contractor Metro Express"
-wba_org_01HREAL125,Alstom,private,"France, supplier Ajaokuta? No, for Dakar/Alstom TER, also for Abidjan? Use for Abidjan"
+wba_org_01HREAL125,Alstom,private,Railway rolling-stock and systems company; its France page lists Saint-Ouen as headquarters. Alstom is a member of the Gibela consortium and supplied the first 20 X’Trapolis Mega train sets from its São Paulo plant.
 wba_org_01HREAL274,FB Group,private,"Turkey, concessionaire Sao Tome Airport"
 wba_org_01HREAL127,Abidjan Metro Authority,state_agency,"Ivory Coast, owner Abidjan Metro"
 wba_org_01HREAL275,ENEZ Insaat,private,"Turkey, contractor Mogadishu roads"
@@ -511,3 +511,22 @@ wba_org_01HREAL588,Zimbabwe Electricity Supply Authority,state_agency,Zimbabwean
 wba_org_01HREAL589,Zimbabwe Electricity Transmission and Distribution Company,state_agency,Zimbabwean transmission and distribution utility; party to the Insukamini–Lupane commercial contract.
 wba_org_01HREAL590,Government of China,government_agency,Financier of the China-aided borehole project.
 wba_org_01HREAL591,Government of Zimbabwe,government_agency,Government counterpart for the National Defence College and AidData projects.
+wba_org_01HREAL592,SEPCOIII Electric Power Construction Corporation,soe,Chinese power-engineering contractor; POWERCHINA describes it as a wholly-owned A-level subsidiary. ACWA Power lists SEPCOIII as Redstone's EPC contractor.
+wba_org_01HREAL593,Hyosung Heavy Industries,private,Heavy electrical equipment and energy-storage contractor; one of two contractors awarded Eskom BESS work in July 2022.
+wba_org_01HREAL594,Pinggao Group,soe,Chinese electrical-equipment manufacturer; one of two contractors awarded Eskom BESS work in July 2022. Its profile identifies China Electric Equipment Group as parent.
+wba_org_01HREAL595,ITOCHU Corporation,private,Japanese trading and investment group; leads the Japanese consortium with a 10% Platreef interest.
+wba_org_01HREAL596,"International Container Terminal Services, Inc.",private,International terminal operator; signed a 25-year DCT Pier 2 partnership with Transnet in December 2025.
+wba_org_01HREAL597,Vedanta Limited,private,Indian resources group; Gamsberg Phase II is an expansion by its Southern African zinc business Vedanta Zinc International.
+wba_org_01HREAL598,Mainstream Renewable Holdings AS,private,"Renewable-energy developer; part of the 60:40 Actis–Mainstream joint venture behind the Lekela platform, which owns Noupoort Wind Farm."
+wba_org_01HREAL599,Transnet SOC Ltd,soe,South African state-owned transport and logistics group; holds a majority shareholding in the Newco for the DCT Pier 2 partnership.
+wba_org_01HREAL600,Passenger Rail Agency of South Africa,state_agency,South African national passenger-rail agency; PRASA is the client for the Gibela rolling-stock contract.
+wba_org_01HREAL601,South African National Roads Agency SOC Limited,state_agency,South African national roads agency; SANRAL is the client for the Msikaba and Mtentu bridges.
+wba_org_01HREAL602,Gibela Rail Transport Consortium,consortium,Consortium comprising Alstom and Ubumbano Rail; contractor for PRASA’s 600-train X’Trapolis Mega programme.
+wba_org_01HREAL603,Ubumbano Rail,consortium,Black-owned South African consortium; member of the Gibela Rail Transport Consortium.
+wba_org_01HREAL604,MECSA Construction (Pty) Ltd,private,South African construction company; 50/50 partner with Concor on Msikaba and named member of the CCCC–MECSA JV on Mtentu.
+wba_org_01HREAL605,Concor Construction (Pty) Ltd,private,South African construction company; 50/50 partner with MECSA on Msikaba; entered voluntary business rescue in October 2026.
+wba_org_01HREAL606,Canadian Clean Energy and Forest Climate Facility,government_agency,CCEFCF provides a US$47.5m concessional loan for the Eskom Just Energy Transition Project.
+wba_org_01HREAL607,Energy Sector Management Assistance Program,other,ESMAP provides a US$10m grant for the Eskom Just Energy Transition Project.
+wba_org_01HREAL608,Msikaba Bridge JV,jv,Construction joint venture of Mota-Engil Construction South Africa and Concor; contractor for SANRAL’s Msikaba Bridge.
+wba_org_01HREAL609,Mtentu Bridge JV,jv,Construction joint venture of Mota-Engil Construction South Africa and China Communications Construction Company; contractor for SANRAL’s Mtentu Bridge.
+wba_org_01HREAL610,ACWA Power Solar Reserve Redstone Solar Thermal Power Plant (RF) Proprietary Limited,private,"Project company for Redstone CSP, listed by ACWA Power; Eskom is offtaker under the 20-year PPA-BOO."

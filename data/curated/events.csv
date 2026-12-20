@@ -296,3 +296,20 @@ wba_evt_01HREAL326,wba_prj_01HREAL361,announced,wba_date_01HREAL760,wba_clm_01HR
 wba_evt_01HREAL327,wba_prj_01HREAL362,completed,wba_date_01HREAL744,wba_clm_01HREAL756,College opened 15 September 2012.
 wba_evt_01HREAL328,wba_prj_01HREAL363,construction_start,wba_date_01HREAL761,wba_clm_01HREAL760,Project launched in 2024.
 wba_evt_01HREAL329,wba_prj_01HREAL363,completed,wba_date_01HREAL746,wba_clm_01HREAL759,Boreholes handed over 12 June 2026.
+wba_evt_01HREAL330,wba_prj_01HREAL364,commissioned,wba_date_01HREAL777,wba_clm_01HREAL767,Redstone entered commercial operation on 30 May 2025 after receiving the NTCSA commercial operation certificate.
+wba_evt_01HREAL331,wba_prj_01HREAL365,awarded,wba_date_01HREAL764,wba_clm_01HREAL769,Eskom awarded BESS contracts to Hyosung Heavy Industries and Pinggao Group.
+wba_evt_01HREAL332,wba_prj_01HREAL367,awarded,wba_date_01HREAL775,wba_clm_01HREAL784,R51-billion PRASA rolling-stock contract for 600 six-car X’Trapolis Mega trainsets awarded in October 2013.
+wba_evt_01HREAL333,wba_prj_01HREAL367,partially_completed,wba_date_01HREAL634,wba_clm_01HREAL789,SAnews reported the delivery of the 300th locally manufactured train set on 28 October 2025; other 2026 reporting described 280 delivered and completion of 300 targeted for end-2025.
+wba_evt_01HREAL334,wba_prj_01HREAL366,partially_completed,wba_date_01HREAL778,wba_clm_01HREAL779,Initial production from Platreef’s 0.8-Mtpa Phase 1 concentrator began on 18 November 2025.
+wba_evt_01HREAL335,wba_prj_01HREAL368,completed,wba_date_01HREAL757,wba_clm_01HREAL798,"Engineering News reported Phase II completed in July 2026, with ore charging targeted by July in Vedanta’s earlier FY2025-26 case study."
+wba_evt_01HREAL336,wba_prj_01HREAL368,commissioned,wba_date_01HREAL779,wba_clm_01HREAL796,President Cyril Ramaphosa officially opened the Gamsberg Phase II expansion on 16 October 2026.
+wba_evt_01HREAL337,wba_prj_01HREAL369,construction_start,wba_date_01HREAL747,wba_clm_01HREAL805,Construction of the wind-turbine generator foundations started in May 2015.
+wba_evt_01HREAL338,wba_prj_01HREAL369,commissioned,wba_date_01HREAL769,wba_clm_01HREAL802,All 35 turbines were commissioned and connected to the Eskom grid on 11 July 2016.
+wba_evt_01HREAL339,wba_prj_01HREAL370,announced,wba_date_01HREAL780,wba_clm_01HREAL811,"Transnet selected ICTSI as preferred bidder for DCT Pier 2 in July 2023; this was a selection, not the final signing."
+wba_evt_01HREAL340,wba_prj_01HREAL370,signed,wba_date_01HREAL770,wba_clm_01HREAL808,Transnet and ICTSI signed the 25-year DCT Pier 2 partnership agreement on 11 December 2025.
+wba_evt_01HREAL341,wba_prj_01HREAL370,partially_completed,wba_date_01HREAL776,wba_clm_01HREAL813,The partnership took effect and Durban Gateway Terminal took over DCT Pier 2 operations in January 2026.
+wba_evt_01HREAL342,wba_prj_01HREAL372,awarded,wba_date_01HREAL464,wba_clm_01HREAL830,SANRAL awarded the Mtentu contract to the CCCC–MECSA joint venture on 1 November 2022.
+wba_evt_01HREAL343,wba_prj_01HREAL372,construction_start,wba_date_01HREAL750,wba_clm_01HREAL831,Mtentu construction started in August 2023.
+wba_evt_01HREAL344,wba_prj_01HREAL371,delayed,wba_date_01HREAL781,wba_clm_01HREAL851,SANRAL reported renewed delays on the Msikaba and Mtentu bridge projects in March 2026.
+wba_evt_01HREAL345,wba_prj_01HREAL372,delayed,wba_date_01HREAL781,wba_clm_01HREAL851,SANRAL reported renewed delays on the Msikaba and Mtentu bridge projects in March 2026.
+wba_evt_01HREAL346,wba_prj_01HREAL373,announced,wba_date_01HREAL782,wba_clm_01HREAL835,World Bank Group approved the US$497m Eskom Just Energy Transition Project in November 2022.
