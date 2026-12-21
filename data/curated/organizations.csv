@@ -530,3 +530,26 @@ wba_org_01HREAL607,Energy Sector Management Assistance Program,other,ESMAP provi
 wba_org_01HREAL608,Msikaba Bridge JV,jv,Construction joint venture of Mota-Engil Construction South Africa and Concor; contractor for SANRAL’s Msikaba Bridge.
 wba_org_01HREAL609,Mtentu Bridge JV,jv,Construction joint venture of Mota-Engil Construction South Africa and China Communications Construction Company; contractor for SANRAL’s Mtentu Bridge.
 wba_org_01HREAL610,ACWA Power Solar Reserve Redstone Solar Thermal Power Plant (RF) Proprietary Limited,private,"Project company for Redstone CSP, listed by ACWA Power; Eskom is offtaker under the 20-year PPA-BOO."
+wba_org_01HREAL611,Kenya Railways Corporation,soe,Kenyan state-owned railway corporation; counterparty to the Nairobi–Naivasha SGR Phase 2A commercial contract.
+wba_org_01HREAL612,Kenya Electricity Generating Company (KenGen),soe,"Executing agency for the Olkaria I Additional Unit 6 geothermal plant, listed by JICA as E/A."
+wba_org_01HREAL613,Fuji Electric,private,"Main equipment supplier for Olkaria I Additional Unit 6, as listed by JICA."
+wba_org_01HREAL614,H Young & Co. (EA),private,Contractor listed by JICA for Olkaria I Additional Unit 6.
+wba_org_01HREAL615,Marubeni Corporation,private,Contractor listed by JICA for Olkaria I Additional Unit 6.
+wba_org_01HREAL616,Kipeto Energy PLC,private,"Project company for the 100MW Kipeto Wind Farm in Kajiado County, Kenya."
+wba_org_01HREAL617,Craftskills,private,"Kenyan developer that secured the rights to develop the Kipeto Wind Project, according to Kipeto’s shareholder page."
+wba_org_01HREAL618,U.S. International Development Finance Corporation (DFC),dev_bank,"Provided external debt financing for Kipeto Wind Farm, according to Kipeto Energy."
+wba_org_01HREAL619,African Trade Insurance Agency (ATI),other,"Provided a liquidity facility for Kipeto Wind Farm, according to Kipeto Energy."
+wba_org_01HREAL620,The Nature Conservancy,ngo,"Contributed a nature-based loan for Kipeto biodiversity conservation, according to Kipeto Energy."
+wba_org_01HREAL621,Kenya Power and Lighting Company (KPLC),soe,"Kenyan electricity utility and Kipeto PPA offtaker, according to Kipeto Energy."
+wba_org_01HREAL622,Geothermal Development Company (GDC),state_agency,Kenyan state geothermal development company; contracting authority for Menengai PPP geothermal projects.
+wba_org_01HREAL623,Sosian Menengai Geothermal Power Ltd,private,Project company for the 35MW Sosian Menengai geothermal PPP.
+wba_org_01HREAL624,Kaishan Group,private,"Chinese listed group; EPC contractor for the Sosian, Orpower 22 and other Menengai geothermal projects, and parent of Orpower Twenty Two Limited."
+wba_org_01HREAL625,QPEA GT Menengai Ltd,private,Project company for the 35MW Quantum Menengai geothermal PPP.
+wba_org_01HREAL626,Orpower Twenty Two Limited,private,Project company for the 35MW Menengai III geothermal power plant.
+wba_org_01HREAL627,Ministry of Defence,government_agency,Kenyan government ministry; contracting authority for the Kenya Defence Forces residential accommodation PPP.
+wba_org_01HREAL628,Linda Project Co. Ltd,private,Project company for the Kenya Defence Forces residential accommodation PPP.
+wba_org_01HREAL629,China Railway Engineering Group (CREG),soe,"EPC contractor for the Kenya Defence Forces residential accommodation PPP, as listed in Kenya’s PPP report."
+wba_org_01HREAL630,Agricultural Development Corporation (ADC),state_agency,Kenyan state corporation listed with NIA as contracting authority for the Galana-Kulalu (Nafaka) Food Security Project.
+wba_org_01HREAL631,Selu Limited,private,Project company for the Galana-Kulalu (Nafaka) Food Security Project.
+wba_org_01HREAL632,"Ministry of Water, Sanitation and Irrigation",government_agency,Kenyan government ministry; contracting authority for the Lamu Water Desalination Plant.
+wba_org_01HREAL633,Rasli Bahari Kenya Ltd,private,Project proponent for the Lamu Water Desalination Plant.

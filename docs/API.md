@@ -4,7 +4,7 @@ All data is static, versioned, and FOSS. No auth, no paid gate. Fetch directly f
 
 ## Releases
 
-- **Current:** `data/releases/v0.9.22/` - 334 projects (54 countries), 531 orgs, 320 contracts, 605 participations, 511 sources, 825 claims, 84 financing records, 314 events
+- **Current:** `data/releases/v0.9.23/` - 344 projects (54 countries), 554 orgs, 327 contracts, 636 participations, 521 sources, 901 claims, 92 financing records, 342 events
 - **Previous:** `data/releases/v0.9.19/` and all earlier versions are preserved under `data/releases/`
 - **Demo synthetic:** `data/releases/v0.1.0-synthetic/` - 5 synthetic projects (schema demo)
 - **Source of truth:** `data/curated/*.csv` - PR-reviewed, `validate.py` enforced
@@ -12,7 +12,7 @@ All data is static, versioned, and FOSS. No auth, no paid gate. Fetch directly f
 ## Files per release
 
 ```
-data/releases/v0.9.22/
+data/releases/v0.9.23/
   data.json              # all tables in one JSON (for app)
   projects.json, organizations.json, contracts.json, participation_records.json,
   financing_records.json, sources.json, claims.json, events.json, dates.json, project_locations.json
@@ -30,24 +30,24 @@ data/releases/v0.9.22/
 
 ```bash
 # All projects
-curl https://whobuildsafrica.pages.dev/data/releases/v0.9.22/projects.json
+curl https://whobuildsafrica.pages.dev/data/releases/v0.9.23/projects.json
 
 # GeoJSON for map
-curl https://whobuildsafrica.pages.dev/data/releases/v0.9.22/projects.geojson
+curl https://whobuildsafrica.pages.dev/data/releases/v0.9.23/projects.geojson
 
 # One project + its participations
-curl https://whobuildsafrica.pages.dev/data/releases/v0.9.22/data.json | jq '.projects[] | select(.id=="wba_prj_01HREAL001")'
+curl https://whobuildsafrica.pages.dev/data/releases/v0.9.23/data.json | jq '.projects[] | select(.id=="wba_prj_01HREAL001")'
 
 # Organizations active in >1 country
-curl https://whobuildsafrica.pages.dev/data/releases/v0.9.22/participation_records.json | jq
+curl https://whobuildsafrica.pages.dev/data/releases/v0.9.23/participation_records.json | jq
 
 # CSV download
-curl -O https://whobuildsafrica.pages.dev/data/releases/v0.9.22/claims.csv
+curl -O https://whobuildsafrica.pages.dev/data/releases/v0.9.23/claims.csv
 ```
 
 ## Pagination, rate limit, caching
 
-No server - CDN cached (`Cache-Control: public, max-age=3600, stale-while-revalidate=86400` via `_headers`). Client loads all 334 projects at once (1.7MB data.json). For future >1k rows, add `?limit=&offset=` in API layer (planned `Datasette`/`PostgREST`).
+No server - CDN cached (`Cache-Control: public, max-age=3600, stale-while-revalidate=86400` via `_headers`). Client loads all 344 projects at once (1.7MB data.json). For future >1k rows, add `?limit=&offset=` in API layer (planned `Datasette`/`PostgREST`).
 
 ## Licenses
 
@@ -55,4 +55,4 @@ No server - CDN cached (`Cache-Control: public, max-age=3600, stale-while-revali
 - Code: MIT (`LICENSE`)
 - Docs: CC BY 4.0 (`LICENSE-DOCS`)
 
-Cite: `Africa Contract Footprints / WHO BUILDS AFRICA? v0.9.22, ODbL-1.0, https://github.com/alfredshingai/who_builds_africa`
+Cite: `Africa Contract Footprints / WHO BUILDS AFRICA? v0.9.23, ODbL-1.0, https://github.com/alfredshingai/who_builds_africa`

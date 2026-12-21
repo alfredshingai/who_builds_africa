@@ -291,3 +291,13 @@ wba_ch_01HREAL343,projects,wba_prj_01HREAL372,alfredshingai,2026-12-19,id,,wba_p
 wba_ch_01HREAL344,projects,wba_prj_01HREAL373,alfredshingai,2026-12-19,id,,wba_prj_01HREAL373,wba_clm_01HREAL835,add verified Komati Just Energy Transition Project
 wba_ch_01HREAL345,organization_countries,wba_org_01HREAL125,alfredshingai,2026-12-19,country_iso3,TUR,FRA,wba_clm_01HREAL857,correct Alstom headquarters country from Türkiye to France
 wba_ch_01HREAL346,organizations,wba_org_01HREAL125,alfredshingai,2026-12-19,notes,"France, supplier Ajaokuta? No, for Dakar/Alstom TER, also for Abidjan? Use for Abidjan",Railway rolling-stock and systems company; its France page lists Saint-Ouen as headquarters. Alstom is a member of the Gibela consortium and supplied the first 20 X’Trapolis Mega train sets from its São Paulo plant.,wba_clm_01HREAL857,replace malformed Alstom notes with verified source-backed description
+wba_ch_01HREAL347,projects,wba_prj_01HREAL374,alfredshingai,2026-12-21,id,,wba_prj_01HREAL374,wba_clm_01HREAL863,add verified Mombasa Port Area Road Development Project (Dongo Kundu Bypass)
+wba_ch_01HREAL348,projects,wba_prj_01HREAL375,alfredshingai,2026-12-21,id,,wba_prj_01HREAL375,wba_clm_01HREAL864,add verified Nairobi–Naivasha Standard Gauge Railway (SGR Phase 2A)
+wba_ch_01HREAL349,projects,wba_prj_01HREAL376,alfredshingai,2026-12-21,id,,wba_prj_01HREAL376,wba_clm_01HREAL870,add verified Olkaria I Additional Unit 6 Geothermal Power Plant
+wba_ch_01HREAL350,projects,wba_prj_01HREAL377,alfredshingai,2026-12-21,id,,wba_prj_01HREAL377,wba_clm_01HREAL874,add verified Kipeto Wind Farm
+wba_ch_01HREAL351,projects,wba_prj_01HREAL378,alfredshingai,2026-12-21,id,,wba_prj_01HREAL378,wba_clm_01HREAL887,add verified Sosian Menengai 35MW Geothermal Power Plant
+wba_ch_01HREAL352,projects,wba_prj_01HREAL379,alfredshingai,2026-12-21,id,,wba_prj_01HREAL379,wba_clm_01HREAL894,add verified Quantum Menengai 35MW Geothermal Power Plant
+wba_ch_01HREAL353,projects,wba_prj_01HREAL380,alfredshingai,2026-12-21,id,,wba_prj_01HREAL380,wba_clm_01HREAL905,add verified Orpower 22 Menengai III 35MW Geothermal Power Plant
+wba_ch_01HREAL354,projects,wba_prj_01HREAL381,alfredshingai,2026-12-21,id,,wba_prj_01HREAL381,wba_clm_01HREAL909,add verified Kenya Defence Forces Residential Accommodation PPP
+wba_ch_01HREAL355,projects,wba_prj_01HREAL382,alfredshingai,2026-12-21,id,,wba_prj_01HREAL382,wba_clm_01HREAL918,add verified Galana-Kulalu (Nafaka) Food Security Project
+wba_ch_01HREAL356,projects,wba_prj_01HREAL383,alfredshingai,2026-12-21,id,,wba_prj_01HREAL383,wba_clm_01HREAL927,add verified Lamu Water Desalination Plant

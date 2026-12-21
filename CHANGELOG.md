@@ -8,6 +8,14 @@ All notable changes - follow Keep a Changelog + SemVer for schema, CalVer for da
 ### Changed
 - UI: compact sticky header (downloads moved to the sidebar Downloads card); project details are a slide-over panel on desktop (bottom sheet retained on mobile) with sticky Prev/Next, Zoom, and Copy-link toolbar and a metadata table; search is debounced and matches country names; Organizations view links show project names; Analytics charts labelled dataset-wide (they ignore Map filters).
 
+## [v0.9.23] - 2026-12-21
+### Added
+- Data: 334 to 344 projects (+10) with page-read verbatim claims: Mombasa Port Area Road Development Project (Dongo Kundu Bypass), Nairobi–Naivasha Standard Gauge Railway (SGR Phase 2A), Olkaria I Additional Unit 6 Geothermal Power Plant, Kipeto Wind Farm, Sosian Menengai 35MW Geothermal Power Plant, Quantum Menengai 35MW Geothermal Power Plant, Orpower 22 Menengai III 35MW Geothermal Power Plant, Kenya Defence Forces Residential Accommodation PPP, Galana-Kulalu (Nafaka) Food Security Project and Lamu Water Desalination Plant. Added 23 organisations, 10 sources, 76 claims, 7 contracts, 31 participation records, 8 financing records, 28 events, 10 locations, 18 dates, 9 aliases and 10 history rows; conflicting source values, dates and stages are retained in distinct claims and notes. Validate and duplicate checks: 0 errors, 0 warnings after allowlisting separate railway phases and geothermal plants plus the distinct Olkaria unit record.
+- Country review: Kenya completed (25 projects) under `COUNTRY_ROADMAP.md`; next up Ethiopia.
+- App: banner 344 REAL PROJECTS; fetches `/data/releases/v0.9.23/...`
+- Docs/API: current release links and row counts updated to v0.9.23; sitemap updated.
+- Releases: v0.9.23 snapshot (344 projects, 554 organisations, 521 sources, 901 claims).
+
 ## [v0.9.22] - 2026-12-20
 ### Added
 - Data: 324 to 334 projects (+10) with page-read verbatim claims: Redstone CSP IPP, Eskom Battery Energy Storage System Project, Platreef Mine, Gibela PRASA X’Trapolis Mega rolling-stock programme, Gamsberg Phase II Expansion, Noupoort Wind Farm, DCT Pier 2 Partnership, Msikaba Bridge, Mtentu Bridge and Komati Just Energy Transition Project. Added 19 organisations, 11 organisation-country links, 34 sources, 97 claims, 7 contracts, 28 participation records, 3 financing records, 17 events, 10 locations, 20 dates and 12 history rows; conflicting source values, dates and ownership wording are retained in distinct claims and notes. Validate and duplicate checks: 0 errors, 0 warnings after allowlisting the distinct Eskom BESS programme and Komati JET project as a reviewed similar-name pair.

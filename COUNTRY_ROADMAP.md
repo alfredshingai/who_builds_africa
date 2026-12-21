@@ -2,9 +2,9 @@
 
 One country at a time, in the order below. Tick a country only when its batch meets the definition of done.
 
-- **Progress:** 2 / 54 countries complete
-- **Next up:** 03. Kenya (KEN)
-- **Current data baseline:** v0.9.22 — 334 projects, 54 countries
+- **Progress:** 3 / 54 countries complete
+- **Next up:** 04. Ethiopia (ETH)
+- **Current data baseline:** v0.9.23 — 344 projects, 54 countries
 - **Scope:** the 54 countries covered by the live site. `SUN` (Soviet Union, historical aggregate) and `ESH` (Western Sahara, currently 0 projects) are outside the country checklist unless dataset scope changes.
 
 ## Definition of done
@@ -24,12 +24,12 @@ A country can be marked complete when:
 
 - [x] **01. Zimbabwe (ZWE)** — 25 projects — complete (v0.9.21)
 - [x] **02. South Africa (ZAF)** — 15 projects — complete (v0.9.22)
+- [x] **03. Kenya (KEN)** — 25 projects — complete (v0.9.23)
 
 ### Priority queue: deepen the largest existing evidence bases
 
 Ordered by current project count, then alphabetically within ties.
 
-- [ ] **03. Kenya (KEN)** — 15 projects — next
 - [ ] **04. Ethiopia (ETH)** — 10 projects
 - [ ] **05. Nigeria (NGA)** — 9 projects
 - [ ] **06. Rwanda (RWA)** — 8 projects

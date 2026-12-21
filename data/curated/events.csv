@@ -313,3 +313,31 @@ wba_evt_01HREAL343,wba_prj_01HREAL372,construction_start,wba_date_01HREAL750,wba
 wba_evt_01HREAL344,wba_prj_01HREAL371,delayed,wba_date_01HREAL781,wba_clm_01HREAL851,SANRAL reported renewed delays on the Msikaba and Mtentu bridge projects in March 2026.
 wba_evt_01HREAL345,wba_prj_01HREAL372,delayed,wba_date_01HREAL781,wba_clm_01HREAL851,SANRAL reported renewed delays on the Msikaba and Mtentu bridge projects in March 2026.
 wba_evt_01HREAL346,wba_prj_01HREAL373,announced,wba_date_01HREAL782,wba_clm_01HREAL835,World Bank Group approved the US$497m Eskom Just Energy Transition Project in November 2022.
+wba_evt_01HREAL347,wba_prj_01HREAL374,signed,wba_date_01HREAL788,wba_clm_01HREAL858,JICA Phase 1 loan agreement signed 2 June 2012.
+wba_evt_01HREAL348,wba_prj_01HREAL374,signed,wba_date_01HREAL789,wba_clm_01HREAL859,JICA Phase 2 loan agreement signed 4 July 2017.
+wba_evt_01HREAL349,wba_prj_01HREAL374,commissioned,wba_date_01HREAL783,wba_clm_01HREAL863,Package I of the Dongo Kundu Bypass commissioned on 14 June 2018; Packages 2 and 3 are separate later sections.
+wba_evt_01HREAL350,wba_prj_01HREAL375,signed,wba_date_01HREAL790,wba_clm_01HREAL865,Commercial contract signed between Kenya Railways Corporation and CRBC.
+wba_evt_01HREAL351,wba_prj_01HREAL375,construction_start,wba_date_01HREAL791,wba_clm_01HREAL868,Construction commenced on 12 January 2018.
+wba_evt_01HREAL352,wba_prj_01HREAL375,completed,wba_date_01HREAL792,wba_clm_01HREAL868,AidData records project completion on 19 September 2019.
+wba_evt_01HREAL353,wba_prj_01HREAL375,commissioned,wba_date_01HREAL793,wba_clm_01HREAL869,Nairobi–Naivasha railway line opened to traffic.
+wba_evt_01HREAL354,wba_prj_01HREAL376,commissioned,wba_date_01HREAL785,wba_clm_01HREAL870,Olkaria I Additional Unit 6 commissioned on 26 July 2022.
+wba_evt_01HREAL355,wba_prj_01HREAL377,signed,wba_date_01HREAL077,wba_clm_01HREAL876,20-year power purchase agreement signed with KPLC in 2016.
+wba_evt_01HREAL356,wba_prj_01HREAL377,financial_close,wba_date_01HREAL040,wba_clm_01HREAL877,Financial close reached in December 2018.
+wba_evt_01HREAL357,wba_prj_01HREAL377,construction_start,wba_date_01HREAL690,wba_clm_01HREAL878,Construction commenced in early 2019.
+wba_evt_01HREAL358,wba_prj_01HREAL377,commissioned,wba_date_01HREAL794,wba_clm_01HREAL880,Wind farm fully connected to the national grid.
+wba_evt_01HREAL359,wba_prj_01HREAL378,construction_start,wba_date_01HREAL450,wba_clm_01HREAL890,Construction commenced in October 2021.
+wba_evt_01HREAL360,wba_prj_01HREAL378,completed,wba_date_01HREAL795,wba_clm_01HREAL890,Construction completed in June 2023.
+wba_evt_01HREAL361,wba_prj_01HREAL378,commissioned,wba_date_01HREAL482,wba_clm_01HREAL891,Commercial operation declared in November 2023.
+wba_evt_01HREAL362,wba_prj_01HREAL378,financial_close,wba_date_01HREAL607,wba_clm_01HREAL892,"Report records financial close in December 2023, after the commercial operation date it also reports."
+wba_evt_01HREAL363,wba_prj_01HREAL379,financial_close,wba_date_01HREAL607,wba_clm_01HREAL897,Financial close achieved in December 2023.
+wba_evt_01HREAL364,wba_prj_01HREAL379,construction_start,wba_date_01HREAL796,wba_clm_01HREAL898,Construction commenced in February 2024.
+wba_evt_01HREAL365,wba_prj_01HREAL380,signed,wba_date_01HREAL762,wba_clm_01HREAL902,Commercial close recorded in October 2024.
+wba_evt_01HREAL366,wba_prj_01HREAL380,construction_start,wba_date_01HREAL751,wba_clm_01HREAL902,Early works commissioned in November 2024.
+wba_evt_01HREAL367,wba_prj_01HREAL380,commissioned,wba_date_01HREAL797,wba_clm_01HREAL905,"Commercial operation began on 10 March 2026, per Kaishan's 9 April 2026 announcement."
+wba_evt_01HREAL368,wba_prj_01HREAL381,financial_close,wba_date_01HREAL510,wba_clm_01HREAL913,Financial close achieved in May 2024.
+wba_evt_01HREAL369,wba_prj_01HREAL381,construction_start,wba_date_01HREAL565,wba_clm_01HREAL914,Construction commenced in June 2024.
+wba_evt_01HREAL370,wba_prj_01HREAL382,signed,wba_date_01HREAL754,wba_clm_01HREAL922,Commercial close attained in December 2024.
+wba_evt_01HREAL371,wba_prj_01HREAL382,construction_start,wba_date_01HREAL798,wba_clm_01HREAL924,Planting of seed maize began in May 2025 as Phase 1 implementation advanced.
+wba_evt_01HREAL372,wba_prj_01HREAL382,financial_close,wba_date_01HREAL799,wba_clm_01HREAL926,Financial close achieved on 10 December 2025.
+wba_evt_01HREAL373,wba_prj_01HREAL383,proposed,wba_date_01HREAL607,wba_clm_01HREAL932,Project proposal approved to progress to feasibility study.
+wba_evt_01HREAL374,wba_prj_01HREAL383,announced,wba_date_01HREAL800,wba_clm_01HREAL933,Project approved to progress to contract negotiations in April 2025.

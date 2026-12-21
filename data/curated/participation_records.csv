@@ -604,3 +604,34 @@ wba_par_01HREAL621,wba_prj_01HREAL373,,wba_org_01HREAL501,sponsor,,,,Eskom owns 
 wba_par_01HREAL622,wba_prj_01HREAL373,,wba_org_01HREAL452,financier,,,,World Bank provides a US$439.5m loan under the US$497m Eskom Just Energy Transition Project.
 wba_par_01HREAL623,wba_prj_01HREAL373,,wba_org_01HREAL606,financier,,,,CCEFCF provides a US$47.5m concessional loan.
 wba_par_01HREAL624,wba_prj_01HREAL373,,wba_org_01HREAL607,financier,,,,ESMAP provides a US$10m grant.
+wba_par_01HREAL625,wba_prj_01HREAL374,,wba_org_01HREAL040,financier,wba_date_01HREAL788,,,JICA ODA loans for Phase 1 and Phase 2.
+wba_par_01HREAL626,wba_prj_01HREAL374,,wba_org_01HREAL010,manager,,,,Executing agency; responsible for supervision of operation and maintenance.
+wba_par_01HREAL627,wba_prj_01HREAL375,wba_ctr_01HREAL342,wba_org_01HREAL003,financier,,,,"Buyer's credit loan of $1,397,927,373.27 for Phase 2A."
+wba_par_01HREAL628,wba_prj_01HREAL375,wba_ctr_01HREAL342,wba_org_01HREAL611,developer,,,,Kenya Railways Corporation is the implementing agency and commercial-contract counterparty.
+wba_par_01HREAL629,wba_prj_01HREAL375,wba_ctr_01HREAL342,wba_org_01HREAL007,contractor,,,,Commercial contractor; AidData also names CRBC and CCCC as project implementers.
+wba_par_01HREAL630,wba_prj_01HREAL375,,wba_org_01HREAL008,contractor,,,,AidData names CCCC and CRBC as contractors responsible for project implementation.
+wba_par_01HREAL631,wba_prj_01HREAL376,,wba_org_01HREAL040,financier,,,,JICA concessional loan financing; amount not stated on JICA page.
+wba_par_01HREAL632,wba_prj_01HREAL376,,wba_org_01HREAL408,financier,,,,Co-financier listed by JICA; amount not stated.
+wba_par_01HREAL633,wba_prj_01HREAL376,,wba_org_01HREAL612,developer,,,,Executing agency (E/A) for the project.
+wba_par_01HREAL634,wba_prj_01HREAL376,,wba_org_01HREAL613,supplier,,,,Main equipment supplied by Fuji Electric.
+wba_par_01HREAL635,wba_prj_01HREAL376,,wba_org_01HREAL614,contractor,,,,Contractor listed by JICA.
+wba_par_01HREAL636,wba_prj_01HREAL376,,wba_org_01HREAL615,contractor,,,,Contractor listed by JICA.
+wba_par_01HREAL637,wba_prj_01HREAL377,wba_ctr_01HREAL343,wba_org_01HREAL616,developer,,,,Project company and PPA seller.
+wba_par_01HREAL638,wba_prj_01HREAL377,,wba_org_01HREAL617,developer,,,,Kenyan developer that secured rights to develop the Kipeto Wind Project.
+wba_par_01HREAL639,wba_prj_01HREAL377,,wba_org_01HREAL336,sponsor,,,,Completed majority acquisition in 2023.
+wba_par_01HREAL640,wba_prj_01HREAL377,,wba_org_01HREAL214,supplier,,,,Supplied 60 wind turbines.
+wba_par_01HREAL641,wba_prj_01HREAL377,,wba_org_01HREAL618,financier,,,,Provided external debt financing; amount undisclosed.
+wba_par_01HREAL642,wba_prj_01HREAL377,,wba_org_01HREAL619,financier,,,,Offered a liquidity facility; amount undisclosed.
+wba_par_01HREAL643,wba_prj_01HREAL377,,wba_org_01HREAL620,financier,,,,Contributed a nature-based loan for biodiversity conservation.
+wba_par_01HREAL644,wba_prj_01HREAL378,wba_ctr_01HREAL344,wba_org_01HREAL623,developer,,,,Project company under the BOO PPP.
+wba_par_01HREAL645,wba_prj_01HREAL378,wba_ctr_01HREAL344,wba_org_01HREAL624,contractor,,,,EPC contractor listed by Kenya's PPP report.
+wba_par_01HREAL646,wba_prj_01HREAL379,wba_ctr_01HREAL345,wba_org_01HREAL625,developer,,,,Project company under the BOO PPP.
+wba_par_01HREAL647,wba_prj_01HREAL379,wba_ctr_01HREAL345,wba_org_01HREAL292,contractor,,,,EPC contractor listed by Kenya's PPP report.
+wba_par_01HREAL648,wba_prj_01HREAL380,wba_ctr_01HREAL346,wba_org_01HREAL626,developer,,,,Project company under the BOO PPP and Kaishan subsidiary.
+wba_par_01HREAL649,wba_prj_01HREAL380,wba_ctr_01HREAL346,wba_org_01HREAL624,contractor,,,,EPC contractor listed by Kenya's PPP report.
+wba_par_01HREAL650,wba_prj_01HREAL381,wba_ctr_01HREAL347,wba_org_01HREAL628,developer,,,,Project company under the build-transfer PPP.
+wba_par_01HREAL651,wba_prj_01HREAL381,wba_ctr_01HREAL347,wba_org_01HREAL629,contractor,,,,EPC contractor listed by Kenya's PPP report.
+wba_par_01HREAL652,wba_prj_01HREAL382,wba_ctr_01HREAL348,wba_org_01HREAL631,developer,,,,Project company under the DFDOT PPP.
+wba_par_01HREAL653,wba_prj_01HREAL382,wba_ctr_01HREAL348,wba_org_01HREAL630,manager,,,,Listed with NIA as a contracting authority for the project.
+wba_par_01HREAL654,wba_prj_01HREAL383,,wba_org_01HREAL633,developer,,,,Project proponent for the privately initiated proposal.
+wba_par_01HREAL655,wba_prj_01HREAL383,,wba_org_01HREAL632,manager,,,,Contracting authority for the project.
