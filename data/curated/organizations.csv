@@ -553,3 +553,38 @@ wba_org_01HREAL630,Agricultural Development Corporation (ADC),state_agency,Kenya
 wba_org_01HREAL631,Selu Limited,private,Project company for the Galana-Kulalu (Nafaka) Food Security Project.
 wba_org_01HREAL632,"Ministry of Water, Sanitation and Irrigation",government_agency,Kenyan government ministry; contracting authority for the Lamu Water Desalination Plant.
 wba_org_01HREAL633,Rasli Bahari Kenya Ltd,private,Project proponent for the Lamu Water Desalination Plant.
+wba_org_01HREAL634,EEPCo (historic Ethiopian Electric Power Corporation),state_agency,"Historic Ethiopian state electricity utility and project owner for Gilgel Gibe II, Genale Dawa III, Reppie, Qality and grid works; distinct from the current Ethiopian Electric Power record."
+wba_org_01HREAL635,Ethiopian Electric Utility,state_agency,Ethiopian state distribution utility; party to the Addis Ababa power-network contract per AidData.
+wba_org_01HREAL636,Ethiopian Roads Authority,government_agency,Ethiopian federal roads authority; contracting authority for the Dire Dawa–Dewele and Modjo–Hawassa Lot 4 contracts.
+wba_org_01HREAL637,Addis Ababa City Roads Authority (AACRA),government_agency,Addis Ababa city roads authority; contracting authority for the Qality and Meskel Square–Bole road projects.
+wba_org_01HREAL638,Ethiopian Toll Roads Enterprise,state_agency,Ethiopian state enterprise established in 2014 to manage federal toll roads; operator of the Addis–Adama Expressway and recipient of the Dire Dawa–Dewele road.
+wba_org_01HREAL639,China Energy Engineering Corporation (CEEC),soe,Chinese state-owned energy engineering group; EPC party for the Genale–Hawassa transmission project.
+wba_org_01HREAL640,Xinjiang Electric Power Design Institute,soe,Chinese power-design institute named as an EPC party and implementing agency for Genale–Hawassa transmission.
+wba_org_01HREAL641,Sinohydro 1st Bureau,soe,Sinohydro engineering bureau named in the Addis Ababa power-network EPC joint venture.
+wba_org_01HREAL642,Sinohydro 4th Bureau,soe,Sinohydro engineering bureau named in the Addis Ababa power-network EPC joint venture.
+wba_org_01HREAL643,"PowerChina Hubei Engineering Co., Ltd.",soe,PowerChina engineering subsidiary named in the Addis Ababa power-network EPC joint venture.
+wba_org_01HREAL644,Sinohydro 1st Bureau–Sinohydro 4th Bureau–PowerChina Hubei Engineering Joint Venture,jv,Joint venture named by AidData as EPC contractor for the Addis Ababa electricity network project.
+wba_org_01HREAL645,MWH Global,private,International water and hydropower engineering firm; member of the Tekeze design and construction-management joint venture.
+wba_org_01HREAL646,Energoprojekt Co. Ltd.,private,Engineering firm; member of the Tekeze design and construction-management joint venture.
+wba_org_01HREAL647,ELC Electroconsult,private,Engineering consultancy providing supervision on Gilgel Gibe II and named in Genale Dawa III implementation.
+wba_org_01HREAL648,Studio Pietrangeli,private,Italian engineering design firm that designed Gilgel Gibe II.
+wba_org_01HREAL649,Stantec,private,Canadian engineering consultancy named by African Energy as a consultant on Genale Dawa III.
+wba_org_01HREAL650,Cambridge Industries Ltd,private,Renewable-energy developer and consortium member for the Reppie waste-to-energy plant.
+wba_org_01HREAL651,Ramboll,private,Danish engineering consultancy; owner's engineer for Reppie and named in construction reporting.
+wba_org_01HREAL652,Cambridge Industries–CNEEC Consortium,consortium,Turnkey consortium of Cambridge Industries Ltd and China National Electric Engineering Company for Reppie.
+wba_org_01HREAL653,Government of Denmark,government_agency,Co-financier of the Assela Wind Farm through Impact Fund Denmark.
+wba_org_01HREAL654,Impact Fund Denmark,state_agency,Danish public infrastructure finance facility that provided EUR 165 million in grants and concessional loans for Assela Wind Farm.
+wba_org_01HREAL655,Siemens Gamesa Renewable Energy,private,Wind-turbine supplier and installer for the Assela Wind Farm.
+wba_org_01HREAL656,Government of Ethiopia,government_agency,Ethiopian federal government; financier or contracting party in several infrastructure projects.
+wba_org_01HREAL657,Dongfang Electric Corporation,soe,Chinese state-owned power equipment manufacturer and project contractor for Aysha II Wind Power Plant.
+wba_org_01HREAL658,ASER Construction PLC,private,Ethiopian construction contractor; subcontractor on Qality and the River Bank Green Development Project Phase 1.
+wba_org_01HREAL659,IFH Engineering PLC,private,Wholly owned CCCC subsidiary named as general EPC contractor for Qality Ring Road Lots 1 and 2.
+wba_org_01HREAL660,Engineer Zewdie Eskinder and Company PLC,private,Engineering consultant for Qality Lot 1.
+wba_org_01HREAL661,Hake Trade & Industry Enterprise,private,Firm listed by AidData as a Qality consultant for Lot 2.
+wba_org_01HREAL662,China Export & Credit Insurance Corporation (Sinosure),state_agency,Chinese state export-credit insurer; provided credit insurance for the Qality loan.
+wba_org_01HREAL663,China Urban Construction Design & Research Institute,soe,Chinese design institute responsible for design and management of the Addis Ababa River Bank Green Development Project.
+wba_org_01HREAL664,Jiangsu Nantong Sanjian Construction Group Company,private,Chinese contractor responsible for Phase 2 of the Addis Ababa River Bank Green Development Project.
+wba_org_01HREAL665,CCCC Industrial Investment Holding Company,soe,CCCC investment subsidiary developing Arerti Industrial Park and founder of Arerti Ceramic Manufacturing PLC.
+wba_org_01HREAL666,China Tiesiju Civil Engineering Group,soe,Chinese construction contractor named for the Kilinto industrial park.
+wba_org_01HREAL667,CGC Overseas Construction Group,soe,Chinese construction contractor named for the Bole Lemi II industrial park; AidData notes its former name is CGC Overseas Construction Group.
+wba_org_01HREAL668,Arerti Ceramic Manufacturing PLC,private,Ethiopian ceramic manufacturer established by CCCC Industrial Investment Holding Company in August 2017.

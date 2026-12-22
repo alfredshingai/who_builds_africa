@@ -91,3 +91,24 @@ wba_fin_01HREAL092,wba_prj_01HREAL376,wba_org_01HREAL408,loan,,,,EIB co-financin
 wba_fin_01HREAL093,wba_prj_01HREAL377,wba_org_01HREAL618,loan,,,,External debt financing for Kipeto Wind Farm; amount undisclosed.
 wba_fin_01HREAL094,wba_prj_01HREAL377,wba_org_01HREAL619,other,,,,Liquidity facility to support project execution; amount undisclosed.
 wba_fin_01HREAL095,wba_prj_01HREAL377,wba_org_01HREAL620,loan,,,,Nature-based loan for biodiversity conservation; amount undisclosed.
+wba_fin_01HREAL096,wba_prj_01HREAL384,wba_org_01HREAL654,other,165000000,EUR,,Mix of grants and concessional loans from Denmark through Impact Fund Denmark; split not disclosed.
+wba_fin_01HREAL097,wba_prj_01HREAL386,wba_org_01HREAL656,other,350000000,USD,,Reported $350 million government-funded project cost.
+wba_fin_01HREAL098,wba_prj_01HREAL387,wba_org_01HREAL408,loan,50000000,EUR,,Loan signature 31 October 2005.
+wba_fin_01HREAL099,wba_prj_01HREAL387,wba_org_01HREAL408,loan,220000000,EUR,,Reported Italian government contribution / assistance loan; POWER reports EUR 220m from Italy and OECD lists ITA EUR 220m.
+wba_fin_01HREAL100,wba_prj_01HREAL387,wba_org_01HREAL656,other,223700000,EUR,,OECD logical-framework matrix lists EthGov EUR 223.7 million as resources.
+wba_fin_01HREAL101,wba_prj_01HREAL388,wba_org_01HREAL003,loan,295927735.98,USD,,"Buyer's credit loan signed 27 October 2010; maturity 12 years with a 3-year grace period; later rescheduled. African Energy reports 85% China Exim financing, while the loan amount is about 66% of the $451m cost; both figures are retained."
+wba_fin_01HREAL102,wba_prj_01HREAL388,wba_org_01HREAL656,other,67800000,USD,,African Energy reports the remaining 15% ($67.8m) was covered by the Ethiopian government.
+wba_fin_01HREAL103,wba_prj_01HREAL389,wba_org_01HREAL656,other,2600000000,ETB,,"ENAreports total investment of ETB 2.6 billion, fully financed by government."
+wba_fin_01HREAL104,wba_prj_01HREAL390,wba_org_01HREAL003,loan,,,57,Loan share reported by ETRE; absolute amount not stated.
+wba_fin_01HREAL105,wba_prj_01HREAL390,wba_org_01HREAL656,grant,,,43,Government grant share reported by ETRE; absolute amount not stated.
+wba_fin_01HREAL106,wba_prj_01HREAL391,wba_org_01HREAL003,loan,102736147.53,USD,50,"Buyer's credit loan signed 4 October 2016, about 50% of the commercial contract; Sinosure credit insurance; loan on-lent to AACRA."
+wba_fin_01HREAL107,wba_prj_01HREAL391,wba_org_01HREAL637,other,,,,The remainder of the commercial contract was expected to be financed directly from the Addis Ababa city administration budget.
+wba_fin_01HREAL108,wba_prj_01HREAL392,wba_org_01HREAL003,loan,411000000,CNY,,Government concessional loan signed 9 March 2011; AidData gives the USD equivalent as about $60 million.
+wba_fin_01HREAL109,wba_prj_01HREAL393,wba_org_01HREAL003,loan,187000000,USD,85,Preferential buyer's credit signed 4 May 2014; financed 85% of the EPC contract.
+wba_fin_01HREAL110,wba_prj_01HREAL393,wba_org_01HREAL636,other,32479509.829,USD,15,ERA directly funded the remaining 15% of the EPC contract.
+wba_fin_01HREAL111,wba_prj_01HREAL394,wba_org_01HREAL003,loan,171080321.74,USD,,Preferential buyer's credit signed 12 May 2017; on-lent to ERA.
+wba_fin_01HREAL112,wba_prj_01HREAL394,wba_org_01HREAL656,other,,,,Government reportedly continued financing implementation after China Eximbank suspended disbursements in August 2021.
+wba_fin_01HREAL113,wba_prj_01HREAL395,wba_org_01HREAL003,loan,1445000000,CNY,,Government concessional loan signed 28 July 2016; on-lent to EEPCo.
+wba_fin_01HREAL114,wba_prj_01HREAL395,wba_org_01HREAL452,loan,62000000,USD,,Additional World Bank loan in support of the project.
+wba_fin_01HREAL115,wba_prj_01HREAL396,wba_org_01HREAL003,loan,249323075.34,USD,,Preferential buyer's credit signed 27 December 2016; on-lent to EEPCo; $195m earmarked for line and $54m for substations.
+wba_fin_01HREAL116,wba_prj_01HREAL397,wba_org_01HREAL024,grant,3697262819,ETB,,"Grant agreement signed 24 April 2019, approximately RMB 468,073,472; 58% disbursed as of April 2024."
