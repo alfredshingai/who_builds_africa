@@ -8,6 +8,14 @@ All notable changes - follow Keep a Changelog + SemVer for schema, CalVer for da
 ### Changed
 - UI: compact sticky header (downloads moved to the sidebar Downloads card); project details are a slide-over panel on desktop (bottom sheet retained on mobile) with sticky Prev/Next, Zoom, and Copy-link toolbar and a metadata table; search is debounced and matches country names; Organizations view links show project names; Analytics charts labelled dataset-wide (they ignore Map filters).
 
+## [v0.9.26] - 2026-12-23
+### Added
+- Data: 387 to 400 projects (+13) from the Rwanda review: Nyabarongo II Hydropower Project, Huye–Kibeho–Munini Road Upgrading Project, Kigali Urban Road Expansion Project, Sonatubes–Gahanga–Akagera Road Upgrading Project, China-aided 200 Borehole Project, Kayonza–Rusumo Road Rehabilitation and Widening Project, Base–Butaro–Kidaho Road Upgrading Project, Amahoro National Stadium Renovation and Expansion, Kigali Logistics Platform, Agahozo-Shalom 8.5 MW Solar Power Plant, Shema Power Lake Kivu Methane Gas Plant, Kigali Bulk Water Supply Project and Butaro Cancer Center of Excellence. Added 18 organisations, 25 sources, 59 claims, 13 contracts, 46 participation records, 8 financing records, 21 events, 13 locations, 30 dates, 12 aliases, 12 organisation-country links, 2 organisation relations and 13 history rows; conflicting costs, capacities, dates and statuses are retained in separate claims and notes. Validate and duplicate checks: 0 errors, 0 warnings after allowlisting reviewed distinct-road pairs.
+- Country review: Rwanda completed (21 projects) under `COUNTRY_ROADMAP.md`; next up Senegal.
+- App: banner 400 REAL PROJECTS; fetches `/data/releases/v0.9.26/...`
+- Docs/API: current release links and row counts updated to v0.9.26; sitemap updated.
+- Releases: v0.9.26 snapshot (400 projects, 634 organisations, 610 sources, 1,179 claims).
+
 ## [v0.9.25] - 2026-12-23
 ### Added
 - Data: 370 to 387 projects (+17) from the Nigeria review: Lagos–Calabar Coastal Highway, Abuja Light Rail Phase 1, Lagos Rail Mass Transit Red Line, Eastern Railway Rehabilitation and Reconstruction, Kaduna–Kano Railway Modernization, Ibadan–Kaduna Railway, Lagos–Calabar Coastal Railway, Mambilla Hydropower Project, Gurara II Hydropower Project, Kashimbila Hydropower Project, Kano Solar Project, Kainji Hydropower Rehabilitation, Nigeria LNG Train 7, Egina FPSO Development, Bonny Deep Sea Port, Nigeria Four Airport Terminal Expansion and Lagos–Ibadan Expressway Reconstruction. Added 27 organisations, 31 sources, 84 claims, 19 contracts, 28 participation records, 11 financing records, 27 events, 20 locations, 38 dates and 17 history rows; conflicting lengths, capacities, dates and statuses are retained in separate claims and notes. Validate and duplicate checks: 0 errors, 0 warnings after allowlisting reviewed similar project pairs.

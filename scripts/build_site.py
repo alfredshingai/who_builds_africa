@@ -4,8 +4,8 @@
 Reads:
   scripts/site_templates/home.html, post.html, blog_index.html
   blog_src/*.md                      (blog post sources, see blog_src/README.md)
-  data/releases/v0.9.25/data.json   (stats + latest projects + hero choropleth)
-  data/releases/v0.9.25/countries.csv (country display names, if present)
+  data/releases/v0.9.26/data.json   (stats + latest projects + hero choropleth)
+  data/releases/v0.9.26/countries.csv (country display names, if present)
   data/geo/africa_countries.geojson  (hero SVG outlines)
 
 Writes (committed; deployment serves static files as-is):
@@ -27,8 +27,8 @@ ROOT = Path(__file__).resolve().parent.parent
 TPL = ROOT / "scripts" / "site_templates"
 BLOG_SRC = ROOT / "blog_src"
 BLOG_OUT = ROOT / "blog"
-DATA_JSON = ROOT / "data" / "releases" / "v0.9.25" / "data.json"
-COUNTRIES_CSV = ROOT / "data" / "releases" / "v0.9.25" / "countries.csv"
+DATA_JSON = ROOT / "data" / "releases" / "v0.9.26" / "data.json"
+COUNTRIES_CSV = ROOT / "data" / "releases" / "v0.9.26" / "countries.csv"
 GEOJSON = ROOT / "data" / "geo" / "africa_countries.geojson"
 SKIP_SRC = {"README.md"}  # writing guide only, not a post
 

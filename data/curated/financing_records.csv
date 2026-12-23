@@ -123,3 +123,11 @@ wba_fin_01HREAL1124,wba_prj_01HREAL1425,wba_org_01HREAL003,export_credit,5000000
 wba_fin_01HREAL1125,wba_prj_01HREAL1425,wba_org_01HREAL003,export_credit,208905161.50,USD,,"Incremental Project PBC signed 27 December 2019; 20-year maturity, 7-year grace, 2.75% interest; final maturity 21 September 2033; undisbursed as of 31 December 2020."
 wba_fin_01HREAL1126,wba_prj_01HREAL1425,wba_org_01HREAL003,export_credit,183621056.89,USD,,"Ancillary Project PBC signed 27 December 2019; 20-year maturity, 7-year grace, 2.75% interest; final maturity 21 September 2033; undisbursed as of 31 December 2020."
 wba_fin_01HREAL1127,wba_prj_01HREAL1425,wba_org_01HREAL1693,other,100000000,USD,,Nigerian government counterpart funding for the four airport terminal project.
+wba_fin_01HREAL1128,wba_prj_01HREAL1438,wba_org_01HREAL038,loan,18950000,USD,,AfDB 2024 results brief reports USD 18.95m. Metito 2017 reports combined EAIF/AfDB USD 40.6m without a split; separate project-page UAC figures are not converted.
+wba_fin_01HREAL1129,wba_prj_01HREAL1438,wba_org_01HREAL1711,loan,,USD,,"Mandated lead arranger; EAIF and AfDB together reported as USD 40.6m senior and junior debt, split not disclosed."
+wba_fin_01HREAL1130,wba_prj_01HREAL1438,wba_org_01HREAL1712,grant,6250000,USD,,PIDG Technical Assistance Facility grant.
+wba_fin_01HREAL1131,wba_prj_01HREAL1438,wba_org_01HREAL226,equity,,USD,,Metito equity finance for balance of USD 60.8m project financing; amount not separately stated.
+wba_fin_01HREAL1132,wba_prj_01HREAL1429,wba_org_01HREAL003,loan,488000000,CNY,,"China Eximbank government concessional loan; 20-year maturity, 7-year grace, 2% interest; USD equivalent USD 80,100,339 in AidData."
+wba_fin_01HREAL1133,wba_prj_01HREAL1427,wba_org_01HREAL003,loan,214000000,USD,,Construction Review reports USD 214m China Exim concessional loan; not corroborated by REG source.
+wba_fin_01HREAL1134,wba_prj_01HREAL1428,wba_org_01HREAL003,loan,,,,China Exim concessional loan; amount not stated in embassy source.
+wba_fin_01HREAL1135,wba_prj_01HREAL1433,wba_org_01HREAL1713,loan,66600000,USD,,MININFRA reports USD 66.60m concessional loan agreement between Governments of Rwanda and India; lender is presumed Export-Import Bank of India.

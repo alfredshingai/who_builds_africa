@@ -746,3 +746,49 @@ wba_par_01HREAL1763,wba_prj_01HREAL1424,wba_ctr_01HREAL1391,wba_org_01HREAL160,c
 wba_par_01HREAL1764,wba_prj_01HREAL1425,wba_ctr_01HREAL1392,wba_org_01HREAL160,contractor,wba_date_01HREAL1888,wba_date_01HREAL1889,,
 wba_par_01HREAL1765,wba_prj_01HREAL1426,wba_ctr_01HREAL1393,wba_org_01HREAL156,contractor,,,,
 wba_par_01HREAL1766,wba_prj_01HREAL1426,wba_ctr_01HREAL1394,wba_org_01HREAL1689,contractor,,,,
+wba_par_01HREAL1767,wba_prj_01HREAL1427,wba_ctr_01HREAL1395,wba_org_01HREAL1696,manager,,,,Project owner/utility managing the project.
+wba_par_01HREAL1768,wba_prj_01HREAL1427,wba_ctr_01HREAL1395,wba_org_01HREAL001,contractor,,,,PowerChina-Sinohydro construction company.
+wba_par_01HREAL1769,wba_prj_01HREAL1427,wba_ctr_01HREAL1395,wba_org_01HREAL002,jv,,,,PowerChina member of PowerChina-Sinohydro.
+wba_par_01HREAL1770,wba_prj_01HREAL1427,wba_ctr_01HREAL1395,wba_org_01HREAL003,financier,,,,Reported China Exim concessional lender.
+wba_par_01HREAL1771,wba_prj_01HREAL1428,wba_ctr_01HREAL1396,wba_org_01HREAL1697,sponsor,,,,RTDA contracting authority.
+wba_par_01HREAL1772,wba_prj_01HREAL1428,wba_ctr_01HREAL1396,wba_org_01HREAL001,contractor,,,,Sinohydro contractor.
+wba_par_01HREAL1773,wba_prj_01HREAL1428,wba_ctr_01HREAL1396,wba_org_01HREAL003,financier,,,,China Exim concessional lender.
+wba_par_01HREAL1774,wba_prj_01HREAL1429,wba_ctr_01HREAL1397,wba_org_01HREAL1698,sponsor,,,,City of Kigali contracting authority.
+wba_par_01HREAL1775,wba_prj_01HREAL1429,wba_ctr_01HREAL1397,wba_org_01HREAL007,contractor,,,,CRBC contractor.
+wba_par_01HREAL1776,wba_prj_01HREAL1429,wba_ctr_01HREAL1397,wba_org_01HREAL003,financier,,,,China Eximbank lender.
+wba_par_01HREAL1777,wba_prj_01HREAL1430,wba_ctr_01HREAL1398,wba_org_01HREAL007,contractor,,,,CRBC contractor.
+wba_par_01HREAL1778,wba_prj_01HREAL1431,wba_ctr_01HREAL1399,wba_org_01HREAL491,sponsor,,,,Government of Rwanda recipient.
+wba_par_01HREAL1779,wba_prj_01HREAL1431,wba_ctr_01HREAL1399,wba_org_01HREAL467,contractor,,,,China Geo-Engineering Corporation contractor.
+wba_par_01HREAL1780,wba_prj_01HREAL1432,wba_ctr_01HREAL1400,wba_org_01HREAL007,contractor,,,,CRBC joint-venture contractor.
+wba_par_01HREAL1781,wba_prj_01HREAL1432,wba_ctr_01HREAL1400,wba_org_01HREAL1701,jv,,,,NPD Ltd joint-venture partner.
+wba_par_01HREAL1782,wba_prj_01HREAL1433,wba_ctr_01HREAL1401,wba_org_01HREAL007,contractor,,,,CRBC joint-venture contractor for remaining works.
+wba_par_01HREAL1783,wba_prj_01HREAL1433,wba_ctr_01HREAL1401,wba_org_01HREAL1701,jv,,,,NPD Limited joint-venture partner.
+wba_par_01HREAL1784,wba_prj_01HREAL1433,wba_ctr_01HREAL1401,wba_org_01HREAL1713,financier,,,,Presumed Indian export-credit lender for Government of India loan.
+wba_par_01HREAL1785,wba_prj_01HREAL1434,wba_ctr_01HREAL1402,wba_org_01HREAL093,sponsor,,,,Rwanda Housing Authority procuring entity.
+wba_par_01HREAL1786,wba_prj_01HREAL1434,wba_ctr_01HREAL1402,wba_org_01HREAL051,sponsor,,,,Ministry of Sports beneficiary.
+wba_par_01HREAL1787,wba_prj_01HREAL1434,wba_ctr_01HREAL1402,wba_org_01HREAL091,contractor,,,,Summa Rwanda JV lead contractor.
+wba_par_01HREAL1788,wba_prj_01HREAL1434,wba_ctr_01HREAL1402,wba_org_01HREAL1702,subcontractor,,,,NPD Cotraco local construction partner.
+wba_par_01HREAL1789,wba_prj_01HREAL1434,wba_ctr_01HREAL1402,wba_org_01HREAL1703,subcontractor,,,,Real Contractors local construction partner.
+wba_par_01HREAL1790,wba_prj_01HREAL1434,wba_ctr_01HREAL1402,wba_org_01HREAL1704,consultant,,,,Gasabo 3D Design overall supervisor.
+wba_par_01HREAL1791,wba_prj_01HREAL1435,wba_ctr_01HREAL1403,wba_org_01HREAL491,sponsor,,,,Government of Rwanda concession grantor.
+wba_par_01HREAL1792,wba_prj_01HREAL1435,wba_ctr_01HREAL1403,wba_org_01HREAL134,developer,,,,DP World concession developer.
+wba_par_01HREAL1793,wba_prj_01HREAL1435,wba_ctr_01HREAL1403,wba_org_01HREAL134,operator,,,,DP World facility operator.
+wba_par_01HREAL1794,wba_prj_01HREAL1436,wba_ctr_01HREAL1404,wba_org_01HREAL1696,manager,,,,REG PPA counterparty/utility.
+wba_par_01HREAL1795,wba_prj_01HREAL1436,wba_ctr_01HREAL1404,wba_org_01HREAL1705,developer,,,,Gigawatt Global project developer.
+wba_par_01HREAL1796,wba_prj_01HREAL1436,wba_ctr_01HREAL1404,wba_org_01HREAL1705,operator,,,,Gigawatt Global plant operator.
+wba_par_01HREAL1797,wba_prj_01HREAL1436,wba_ctr_01HREAL1404,wba_org_01HREAL1706,sponsor,,,,Agahozo-Shalom Youth Village landowner/host.
+wba_par_01HREAL1798,wba_prj_01HREAL1437,wba_ctr_01HREAL1405,wba_org_01HREAL1696,manager,,,,REG PPA counterparty/utility.
+wba_par_01HREAL1799,wba_prj_01HREAL1437,wba_ctr_01HREAL1405,wba_org_01HREAL1707,developer,,,,SPLK project developer.
+wba_par_01HREAL1800,wba_prj_01HREAL1437,wba_ctr_01HREAL1405,wba_org_01HREAL1707,operator,,,,SPLK plant operator.
+wba_par_01HREAL1801,wba_prj_01HREAL1437,wba_ctr_01HREAL1405,wba_org_01HREAL1708,sponsor,,,,Symbion Power parent company.
+wba_par_01HREAL1802,wba_prj_01HREAL1438,wba_ctr_01HREAL1406,wba_org_01HREAL491,sponsor,,,,Government of Rwanda PPP counterparty.
+wba_par_01HREAL1803,wba_prj_01HREAL1438,wba_ctr_01HREAL1406,wba_org_01HREAL1699,developer,,,,Kigali Water Limited project company.
+wba_par_01HREAL1804,wba_prj_01HREAL1438,wba_ctr_01HREAL1406,wba_org_01HREAL1699,operator,,,,KWL operator under 27-year PPP.
+wba_par_01HREAL1805,wba_prj_01HREAL1438,wba_ctr_01HREAL1406,wba_org_01HREAL226,developer,,,,Metito project sponsor/equity investor.
+wba_par_01HREAL1806,wba_prj_01HREAL1438,wba_ctr_01HREAL1406,wba_org_01HREAL038,financier,,,,AfDB lender.
+wba_par_01HREAL1807,wba_prj_01HREAL1438,wba_ctr_01HREAL1406,wba_org_01HREAL1711,financier,,,,EAIF mandated lead arranger/lender.
+wba_par_01HREAL1808,wba_prj_01HREAL1438,wba_ctr_01HREAL1406,wba_org_01HREAL1712,financier,,,,PIDG TAF grant provider.
+wba_par_01HREAL1809,wba_prj_01HREAL1439,wba_ctr_01HREAL1407,wba_org_01HREAL561,sponsor,,,,Ministry of Health public partner.
+wba_par_01HREAL1810,wba_prj_01HREAL1439,wba_ctr_01HREAL1407,wba_org_01HREAL563,developer,,,,Partners In Health implementing partner.
+wba_par_01HREAL1811,wba_prj_01HREAL1439,wba_ctr_01HREAL1407,wba_org_01HREAL1709,consultant,,,,DFBWCC clinical partner.
+wba_par_01HREAL1812,wba_prj_01HREAL1439,wba_ctr_01HREAL1407,wba_org_01HREAL1710,consultant,,,,CHAI joint-venture partner.
