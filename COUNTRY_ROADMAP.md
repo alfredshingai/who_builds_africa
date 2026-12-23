@@ -2,9 +2,9 @@
 
 One country at a time, in the order below. Tick a country only when its batch meets the definition of done.
 
-- **Progress:** 4 / 54 countries complete
-- **Next up:** 05. Nigeria (NGA)
-- **Current data baseline:** v0.9.24 — 370 projects, 54 countries
+- **Progress:** 5 / 54 countries complete
+- **Next up:** 06. Rwanda (RWA)
+- **Current data baseline:** v0.9.25 — 387 projects, 54 countries
 - **Scope:** the 54 countries covered by the live site. `SUN` (Soviet Union, historical aggregate) and `ESH` (Western Sahara, currently 0 projects) are outside the country checklist unless dataset scope changes.
 
 ## Definition of done
@@ -26,12 +26,11 @@ A country can be marked complete when:
 - [x] **02. South Africa (ZAF)** — 15 projects — complete (v0.9.22)
 - [x] **03. Kenya (KEN)** — 25 projects — complete (v0.9.23)
 - [x] **04. Ethiopia (ETH)** — 36 projects — complete (v0.9.24)
+- [x] **05. Nigeria (NGA)** — 26 projects — complete (v0.9.25)
 
 ### Priority queue: deepen the largest existing evidence bases
 
 Ordered by current project count, then alphabetically within ties.
-
-- [ ] **05. Nigeria (NGA)** — 9 projects
 - [ ] **06. Rwanda (RWA)** — 8 projects
 - [ ] **07. Senegal (SEN)** — 8 projects
 - [ ] **08. Uganda (UGA)** — 8 projects
@@ -89,7 +88,7 @@ Alphabetical order.
 
 ## Updating progress
 
-1. Tick the completed country and add its release version, for example `complete (v0.9.24)`.
+1. Tick the completed country and add its release version, for example `complete (v0.9.25)`.
 2. Update the project count if it changed during the batch.
 3. Update **Progress** and **Next up** at the top.
 4. Keep the order stable unless deliberately reprioritizing the roadmap.

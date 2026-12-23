@@ -1,0 +1,1242 @@
+[
+  {
+    "id": "wba_fin_01HREAL001",
+    "project_id": "wba_prj_01HREAL001",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "997700000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "85% preferential buyer credit, 20yr"
+  },
+  {
+    "id": "wba_fin_01HREAL002",
+    "project_id": "wba_prj_01HREAL002",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "319450000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "20yr 5yr grace 2%"
+  },
+  {
+    "id": "wba_fin_01HREAL003",
+    "project_id": "wba_prj_01HREAL003",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "153000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "RMB1.045bn ~$153m concessional 20yr 7yr grace 2%"
+  },
+  {
+    "id": "wba_fin_01HREAL004",
+    "project_id": "wba_prj_01HREAL004",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "494000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Exim + CDB facility"
+  },
+  {
+    "id": "wba_fin_01HREAL005",
+    "project_id": "wba_prj_01HREAL005",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "3230000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "90% two loans $1.63bn each"
+  },
+  {
+    "id": "wba_fin_01HREAL006",
+    "project_id": "wba_prj_01HREAL007",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "403750000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "85% of $475m"
+  },
+  {
+    "id": "wba_fin_01HREAL007",
+    "project_id": "wba_prj_01HREAL008",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "4000000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "~$4bn segments"
+  },
+  {
+    "id": "wba_fin_01HREAL008",
+    "project_id": "wba_prj_01HREAL010",
+    "institution": "wba_org_01HREAL024",
+    "instrument": "grant",
+    "amount": "675860000",
+    "currency": "CNY",
+    "share_percent": "",
+    "notes": "RMB 675.8m grant"
+  },
+  {
+    "id": "wba_fin_01HREAL009",
+    "project_id": "wba_prj_01HREAL011",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "150000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "$150m Exim"
+  },
+  {
+    "id": "wba_fin_01HREAL010",
+    "project_id": "wba_prj_01HREAL012",
+    "institution": "wba_org_01HREAL027",
+    "instrument": "loan",
+    "amount": "94700000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "$94.7m EDCF"
+  },
+  {
+    "id": "wba_fin_01HREAL011",
+    "project_id": "wba_prj_01HREAL014",
+    "institution": "wba_org_01HREAL019",
+    "instrument": "equity",
+    "amount": "",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "$246m CCECC via IPDC budget"
+  },
+  {
+    "id": "wba_fin_01HREAL012",
+    "project_id": "wba_prj_01HREAL017",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "98600000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "$98.6m PBC"
+  },
+  {
+    "id": "wba_fin_01HREAL013",
+    "project_id": "wba_prj_01HREAL019",
+    "institution": "wba_org_01HREAL040",
+    "instrument": "loan",
+    "amount": "32000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "JICA Sh32bn ~ $300m"
+  },
+  {
+    "id": "wba_fin_01HREAL014",
+    "project_id": "wba_prj_01HREAL027",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "623500000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "$293.5m + $330m"
+  },
+  {
+    "id": "wba_fin_01HREAL015",
+    "project_id": "wba_prj_01HREAL029",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "350000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "$350m PBC 2/3"
+  },
+  {
+    "id": "wba_fin_01HREAL016",
+    "project_id": "wba_prj_01HREAL032",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "71000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "$71m NetOne"
+  },
+  {
+    "id": "wba_fin_01HREAL017",
+    "project_id": "wba_prj_01HREAL034",
+    "institution": "wba_org_01HREAL038",
+    "instrument": "loan",
+    "amount": "",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "AfDB UA77.6m"
+  },
+  {
+    "id": "wba_fin_01HREAL018",
+    "project_id": "wba_prj_01HREAL040",
+    "institution": "wba_org_01HREAL080",
+    "instrument": "loan",
+    "amount": "3825000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "ICBC 85% $4.5bn *0.85"
+  },
+  {
+    "id": "wba_fin_01HREAL019",
+    "project_id": "wba_prj_01HREAL042",
+    "institution": "wba_org_01HREAL038",
+    "instrument": "loan",
+    "amount": "200000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "AfDB $200m Walvis"
+  },
+  {
+    "id": "wba_fin_01HREAL020",
+    "project_id": "wba_prj_01HREAL050",
+    "institution": "wba_org_01HREAL097",
+    "instrument": "loan",
+    "amount": "22500000",
+    "currency": "EUR",
+    "share_percent": "",
+    "notes": "AFD 22.5m"
+  },
+  {
+    "id": "wba_fin_01HREAL022",
+    "project_id": "wba_prj_01HREAL053",
+    "institution": "wba_org_01HREAL103",
+    "instrument": "other",
+    "amount": "",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "World Bank/USA/UK 25% loans"
+  },
+  {
+    "id": "wba_fin_01HREAL023",
+    "project_id": "wba_prj_01HREAL061",
+    "institution": "wba_org_01HREAL118",
+    "instrument": "other",
+    "amount": "10000000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "$10bn 99yr lease requested"
+  },
+  {
+    "id": "wba_fin_01HREAL024",
+    "project_id": "wba_prj_01HREAL062",
+    "institution": "wba_org_01HREAL121",
+    "instrument": "other",
+    "amount": "5600000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "$5.6bn EACOP"
+  },
+  {
+    "id": "wba_fin_01HREAL027",
+    "project_id": "wba_prj_01HREAL080",
+    "institution": "wba_org_01HREAL107",
+    "instrument": "other",
+    "amount": "56500000",
+    "currency": "CNY",
+    "share_percent": "",
+    "notes": "RMB56.5m grant"
+  },
+  {
+    "id": "wba_fin_01HREAL028",
+    "project_id": "wba_prj_01HREAL246",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "736533725",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "China Eximbank oil-for-roads loan Juba-Rumbek highway"
+  },
+  {
+    "id": "wba_fin_01HREAL029",
+    "project_id": "wba_prj_01HREAL250",
+    "institution": "wba_org_01HREAL038",
+    "instrument": "loan",
+    "amount": "74000000000",
+    "currency": "XAF",
+    "share_percent": "",
+    "notes": "AfDB and EU co-financing Logone Yagoua-Bongor bridge"
+  },
+  {
+    "id": "wba_fin_01HREAL030",
+    "project_id": "wba_prj_01HREAL253",
+    "institution": "wba_org_01HREAL038",
+    "instrument": "loan",
+    "amount": "309260000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "AfDB and GoK financing Kenya-Tanzania 400kV interconnector"
+  },
+  {
+    "id": "wba_fin_01HREAL031",
+    "project_id": "wba_prj_01HREAL258",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "2130000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "China Eximbank buyers credit loan Sicomines copper-cobalt mine"
+  },
+  {
+    "id": "wba_fin_01HREAL032",
+    "project_id": "wba_prj_01HREAL257",
+    "institution": "wba_org_01HREAL038",
+    "instrument": "loan",
+    "amount": "15000000",
+    "currency": "EUR",
+    "share_percent": "",
+    "notes": "AfDB senior loan Cabeolica Phase I wind farms"
+  },
+  {
+    "id": "wba_fin_01HREAL033",
+    "project_id": "wba_prj_01HREAL260",
+    "institution": "China National Petroleum Corporation",
+    "instrument": "other",
+    "amount": "400000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "CNPC pre-financing to Niger state for share of exported oil Apr 2024"
+  },
+  {
+    "id": "wba_fin_01HREAL034",
+    "project_id": "wba_prj_01HREAL265",
+    "institution": "Ganfeng Lithium",
+    "instrument": "loan",
+    "amount": "150000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Ganfeng prepayment up to USD150m to Lithium du Mali SA to finalise Goulamina"
+  },
+  {
+    "id": "wba_fin_01HREAL035",
+    "project_id": "wba_prj_01HREAL263",
+    "institution": "Globeleq|IPS (AKFED)",
+    "instrument": "equity",
+    "amount": "",
+    "currency": "",
+    "share_percent": "",
+    "notes": "Shareholder equity financing for Azito Phase 3 expansion"
+  },
+  {
+    "id": "wba_fin_01HREAL036",
+    "project_id": "wba_prj_01HREAL270",
+    "institution": "World Bank (IDA)",
+    "instrument": "grant",
+    "amount": "350000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "IDA grant for Mpatamanga Hydropower Storage Project Malawi"
+  },
+  {
+    "id": "wba_fin_01HREAL037",
+    "project_id": "wba_prj_01HREAL270",
+    "institution": "International Finance Corporation",
+    "instrument": "loan",
+    "amount": "150000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "IFC loan up to USD150m for Mpatamanga Malawi"
+  },
+  {
+    "id": "wba_fin_01HREAL038",
+    "project_id": "wba_prj_01HREAL278",
+    "institution": "Rio Tinto",
+    "instrument": "equity",
+    "amount": "11600000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Simfer co-development capital, approx"
+  },
+  {
+    "id": "wba_fin_01HREAL039",
+    "project_id": "wba_prj_01HREAL279",
+    "institution": "Government of Libya",
+    "instrument": "other",
+    "amount": "880000000",
+    "currency": "EUR",
+    "share_percent": "",
+    "notes": "GECOL turnkey contract value, approx"
+  },
+  {
+    "id": "wba_fin_01HREAL040",
+    "project_id": "wba_prj_01HREAL280",
+    "institution": "Chevron",
+    "instrument": "equity",
+    "amount": "690000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Aseng initial project investment, approx"
+  },
+  {
+    "id": "wba_fin_01HREAL041",
+    "project_id": "wba_prj_01HREAL282",
+    "institution": "African Development Bank",
+    "instrument": "loan",
+    "amount": "18100000",
+    "currency": "EUR",
+    "share_percent": "",
+    "notes": "AfDB senior debt for Salimde solar"
+  },
+  {
+    "id": "wba_fin_01HREAL042",
+    "project_id": "wba_prj_01HREAL282",
+    "institution": "Proparco",
+    "instrument": "loan",
+    "amount": "15600000",
+    "currency": "EUR",
+    "share_percent": "",
+    "notes": "Proparco senior debt for Salimde solar"
+  },
+  {
+    "id": "wba_fin_01HREAL043",
+    "project_id": "wba_prj_01HREAL282",
+    "institution": "Sustainable Energy Fund for Africa",
+    "instrument": "grant",
+    "amount": "8000000",
+    "currency": "EUR",
+    "share_percent": "",
+    "notes": "SEFA concessional loan for Salimde solar"
+  },
+  {
+    "id": "wba_fin_01HREAL044",
+    "project_id": "wba_prj_01HREAL283",
+    "institution": "African Development Bank",
+    "instrument": "loan",
+    "amount": "13500000",
+    "currency": "EUR",
+    "share_percent": "",
+    "notes": "AfDB financing for Gassi and Lamadji"
+  },
+  {
+    "id": "wba_fin_01HREAL045",
+    "project_id": "wba_prj_01HREAL283",
+    "institution": "Green Climate Fund",
+    "instrument": "guarantee",
+    "amount": "8000000",
+    "currency": "EUR",
+    "share_percent": "",
+    "notes": "partial risk guarantee via ADF and GCF"
+  },
+  {
+    "id": "wba_fin_01HREAL046",
+    "project_id": "wba_prj_01HREAL285",
+    "institution": "European Investment Bank",
+    "instrument": "loan",
+    "amount": "65000000",
+    "currency": "EUR",
+    "share_percent": "",
+    "notes": "EIB financing for GERMP Jambur"
+  },
+  {
+    "id": "wba_fin_01HREAL047",
+    "project_id": "wba_prj_01HREAL285",
+    "institution": "European Union",
+    "instrument": "grant",
+    "amount": "40000000",
+    "currency": "EUR",
+    "share_percent": "",
+    "notes": "EU grant for GERMP Jambur"
+  },
+  {
+    "id": "wba_fin_01HREAL048",
+    "project_id": "wba_prj_01HREAL285",
+    "institution": "World Bank",
+    "instrument": "other",
+    "amount": "36000000",
+    "currency": "EUR",
+    "share_percent": "",
+    "notes": "World Bank financing for GERMP Jambur"
+  },
+  {
+    "id": "wba_fin_01HREAL049",
+    "project_id": "wba_prj_01HREAL286",
+    "institution": "wba_org_01HREAL458",
+    "instrument": "grant",
+    "amount": "28000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "ADFD grant for Port Victoria Wind Farm"
+  },
+  {
+    "id": "wba_fin_01HREAL050",
+    "project_id": "wba_prj_01HREAL287",
+    "institution": "wba_org_01HREAL462",
+    "instrument": "other",
+    "amount": "57000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Foreign-currency component of Al-Khair (2) oil berth"
+  },
+  {
+    "id": "wba_fin_01HREAL051",
+    "project_id": "wba_prj_01HREAL288",
+    "institution": "wba_org_01HREAL038",
+    "instrument": "loan",
+    "amount": "48995608",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "AfDB financing for MRU Phase III Liberia road"
+  },
+  {
+    "id": "wba_fin_01HREAL052",
+    "project_id": "wba_prj_01HREAL289",
+    "institution": "wba_org_01HREAL024",
+    "instrument": "grant",
+    "amount": "26000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "RMB159m Chinese grant for Alto Bandim Phase 2"
+  },
+  {
+    "id": "wba_fin_01HREAL053",
+    "project_id": "wba_prj_01HREAL291",
+    "institution": "wba_org_01HREAL468",
+    "instrument": "equity",
+    "amount": "500000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Planned Safebond consortium investment in Fernao Dias deepwater port"
+  },
+  {
+    "id": "wba_fin_01HREAL054",
+    "project_id": "wba_prj_01HREAL292",
+    "institution": "wba_org_01HREAL470",
+    "instrument": "equity",
+    "amount": "",
+    "currency": "",
+    "share_percent": "",
+    "notes": "Ivanhoe Mines 39.6% interest in the Kamoa-Kakula joint venture"
+  },
+  {
+    "id": "wba_fin_01HREAL055",
+    "project_id": "wba_prj_01HREAL293",
+    "institution": "wba_org_01HREAL426",
+    "instrument": "loan",
+    "amount": "",
+    "currency": "",
+    "share_percent": "",
+    "notes": "IFC project finance for the Temane CTT power plant"
+  },
+  {
+    "id": "wba_fin_01HREAL056",
+    "project_id": "wba_prj_01HREAL295",
+    "institution": "wba_org_01HREAL038",
+    "instrument": "loan",
+    "amount": "10000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "AfDB / SEFA pre-investment loan for the Hyphen green hydrogen project"
+  },
+  {
+    "id": "wba_fin_01HREAL057",
+    "project_id": "wba_prj_01HREAL296",
+    "institution": "wba_org_01HREAL097",
+    "instrument": "loan",
+    "amount": "25800000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "AFD and EU financing for the Forsun solar plant"
+  },
+  {
+    "id": "wba_fin_01HREAL058",
+    "project_id": "wba_prj_01HREAL297",
+    "institution": "wba_org_01HREAL482",
+    "instrument": "grant",
+    "amount": "8000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "SDF grant for the Burao-Berbera road rehabilitation"
+  },
+  {
+    "id": "wba_fin_01HREAL059",
+    "project_id": "wba_prj_01HREAL299",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "500000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Exim Bank US$500m loan 2013 for Soubre"
+  },
+  {
+    "id": "wba_fin_01HREAL060",
+    "project_id": "wba_prj_01HREAL298",
+    "institution": "wba_org_01HREAL485",
+    "instrument": "equity",
+    "amount": "200000000",
+    "currency": "EUR",
+    "share_percent": "",
+    "notes": "ARISE IIP EUR 200m investment in PIA"
+  },
+  {
+    "id": "wba_fin_01HREAL061",
+    "project_id": "wba_prj_01HREAL304",
+    "institution": "wba_org_01HREAL143",
+    "instrument": "equity",
+    "amount": "1000000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "US$1bn SORAZ refinery build under 2008 CNPC agreement (60/40 JV)"
+  },
+  {
+    "id": "wba_fin_01HREAL062",
+    "project_id": "wba_prj_01HREAL306",
+    "institution": "wba_org_01HREAL243",
+    "instrument": "equity",
+    "amount": "470000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Gemcorp Phase 1 Cabinda investment of more than US$470m"
+  },
+  {
+    "id": "wba_fin_01HREAL063",
+    "project_id": "wba_prj_01HREAL312",
+    "institution": "wba_org_01HREAL505",
+    "instrument": "loan",
+    "amount": "40000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "IsDB US$40m loan for Bertil Harding Phase 3"
+  },
+  {
+    "id": "wba_fin_01HREAL064",
+    "project_id": "wba_prj_01HREAL315",
+    "institution": "wba_org_01HREAL458",
+    "instrument": "loan",
+    "amount": "31200000",
+    "currency": "AED",
+    "share_percent": "",
+    "notes": "ADFD AED31.2m allocation for Romainville solar"
+  },
+  {
+    "id": "wba_fin_01HREAL065",
+    "project_id": "wba_prj_01HREAL314",
+    "institution": "wba_org_01HREAL510",
+    "instrument": "equity",
+    "amount": "25000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "CFM US$25m via Climate Investor One in Red Sea Power"
+  },
+  {
+    "id": "wba_fin_01HREAL066",
+    "project_id": "wba_prj_01HREAL316",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "700000000",
+    "currency": "CNY",
+    "share_percent": "",
+    "notes": "RMB 700m government concessional loan, 20-year maturity, 2% interest"
+  },
+  {
+    "id": "wba_fin_01HREAL067",
+    "project_id": "wba_prj_01HREAL318",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "180000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "China Exim low-interest loan, about US$180m"
+  },
+  {
+    "id": "wba_fin_01HREAL068",
+    "project_id": "wba_prj_01HREAL321",
+    "institution": "Mauritius Commercial Bank (MCB)",
+    "instrument": "loan",
+    "amount": "350000000",
+    "currency": "MUR",
+    "share_percent": "",
+    "notes": "Project debt facility, about EUR 7.2m"
+  },
+  {
+    "id": "wba_fin_01HREAL069",
+    "project_id": "wba_prj_01HREAL323",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "126650000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "85% of US$149m project cost"
+  },
+  {
+    "id": "wba_fin_01HREAL070",
+    "project_id": "wba_prj_01HREAL325",
+    "institution": "wba_org_01HREAL111",
+    "instrument": "loan",
+    "amount": "1900000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "CTG and CWE project funding"
+  },
+  {
+    "id": "wba_fin_01HREAL071",
+    "project_id": "wba_prj_01HREAL327",
+    "institution": "wba_org_01HREAL040",
+    "instrument": "loan",
+    "amount": "38000000000",
+    "currency": "JPY",
+    "share_percent": "",
+    "notes": "JICA ODA loan"
+  },
+  {
+    "id": "wba_fin_01HREAL072",
+    "project_id": "wba_prj_01HREAL328",
+    "institution": "wba_org_01HREAL024",
+    "instrument": "grant",
+    "amount": "50000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Chinese government grants and interest-free loans"
+  },
+  {
+    "id": "wba_fin_01HREAL073",
+    "project_id": "wba_prj_01HREAL332",
+    "institution": "wba_org_01HREAL024",
+    "instrument": "grant",
+    "amount": "220000000",
+    "currency": "CNY",
+    "share_percent": "",
+    "notes": "Government of China grant aid"
+  },
+  {
+    "id": "wba_fin_01HREAL074",
+    "project_id": "wba_prj_01HREAL340",
+    "institution": "wba_org_01HREAL551",
+    "instrument": "grant",
+    "amount": "200000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Chinese government gift; AUCC reported cost US$200m"
+  },
+  {
+    "id": "wba_fin_01HREAL075",
+    "project_id": "wba_prj_01HREAL343",
+    "institution": "wba_org_01HREAL452",
+    "instrument": "loan",
+    "amount": "",
+    "currency": "",
+    "share_percent": "",
+    "notes": "World Bank financing for EEHP; amount undisclosed"
+  },
+  {
+    "id": "wba_fin_01HREAL076",
+    "project_id": "wba_prj_01HREAL343",
+    "institution": "wba_org_01HREAL038",
+    "instrument": "loan",
+    "amount": "",
+    "currency": "",
+    "share_percent": "",
+    "notes": "AfDB financing for EEHP; amount undisclosed"
+  },
+  {
+    "id": "wba_fin_01HREAL077",
+    "project_id": "wba_prj_01HREAL344",
+    "institution": "wba_org_01HREAL408",
+    "instrument": "loan",
+    "amount": "75000000",
+    "currency": "EUR",
+    "share_percent": "",
+    "notes": "EIB financing agreement for MADIBA"
+  },
+  {
+    "id": "wba_fin_01HREAL078",
+    "project_id": "wba_prj_01HREAL344",
+    "institution": "wba_org_01HREAL426",
+    "instrument": "loan",
+    "amount": "40000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "IFC loan; up to US$60m syndicated"
+  },
+  {
+    "id": "wba_fin_01HREAL079",
+    "project_id": "wba_prj_01HREAL346",
+    "institution": "wba_org_01HREAL565",
+    "instrument": "grant",
+    "amount": "",
+    "currency": "",
+    "share_percent": "",
+    "notes": "Gates Foundation; part of US$30m joint funding with Cummings"
+  },
+  {
+    "id": "wba_fin_01HREAL080",
+    "project_id": "wba_prj_01HREAL346",
+    "institution": "wba_org_01HREAL566",
+    "instrument": "grant",
+    "amount": "",
+    "currency": "",
+    "share_percent": "",
+    "notes": "Cummings Foundation; part of US$30m joint funding with Gates"
+  },
+  {
+    "id": "wba_fin_01HREAL081",
+    "project_id": "wba_prj_01HREAL346",
+    "institution": "wba_org_01HREAL491",
+    "instrument": "grant",
+    "amount": "50000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Government of Rwanda commitment of over US$50m"
+  },
+  {
+    "id": "wba_fin_01HREAL082",
+    "project_id": "wba_prj_01HREAL361",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "30000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "China Eximbank concessional loan agreed in 2017."
+  },
+  {
+    "id": "wba_fin_01HREAL083",
+    "project_id": "wba_prj_01HREAL362",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "",
+    "currency": "",
+    "share_percent": "",
+    "notes": "Reported project cost US$98m; loan amount not stated."
+  },
+  {
+    "id": "wba_fin_01HREAL084",
+    "project_id": "wba_prj_01HREAL363",
+    "institution": "wba_org_01HREAL590",
+    "instrument": "grant",
+    "amount": "",
+    "currency": "",
+    "share_percent": "",
+    "notes": "China-aid borehole drilling project; grant value not stated."
+  },
+  {
+    "id": "wba_fin_01HREAL085",
+    "project_id": "wba_prj_01HREAL373",
+    "institution": "wba_org_01HREAL452",
+    "instrument": "loan",
+    "amount": "439500000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "World Bank loan under the US$497m Eskom Just Energy Transition Project."
+  },
+  {
+    "id": "wba_fin_01HREAL086",
+    "project_id": "wba_prj_01HREAL373",
+    "institution": "wba_org_01HREAL606",
+    "instrument": "loan",
+    "amount": "47500000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Concessional loan from the Canadian Clean Energy and Forest Climate Facility (CCEFCF)."
+  },
+  {
+    "id": "wba_fin_01HREAL087",
+    "project_id": "wba_prj_01HREAL373",
+    "institution": "wba_org_01HREAL607",
+    "instrument": "grant",
+    "amount": "10000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Grant from the Energy Sector Management Assistance Program (ESMAP)."
+  },
+  {
+    "id": "wba_fin_01HREAL088",
+    "project_id": "wba_prj_01HREAL374",
+    "institution": "wba_org_01HREAL040",
+    "instrument": "loan",
+    "amount": "27691000000",
+    "currency": "JPY",
+    "share_percent": "",
+    "notes": "Phase 1 ODA loan; loan agreement 2 June 2012."
+  },
+  {
+    "id": "wba_fin_01HREAL089",
+    "project_id": "wba_prj_01HREAL374",
+    "institution": "wba_org_01HREAL040",
+    "instrument": "loan",
+    "amount": "12466000000",
+    "currency": "JPY",
+    "share_percent": "",
+    "notes": "Phase 2 ODA loan; loan agreement 4 July 2017."
+  },
+  {
+    "id": "wba_fin_01HREAL090",
+    "project_id": "wba_prj_01HREAL375",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "export_credit",
+    "amount": "1397927373.27",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Buyer's credit loan (BCL) agreement signed 3 December 2015; loan agreement reference BLA201508."
+  },
+  {
+    "id": "wba_fin_01HREAL091",
+    "project_id": "wba_prj_01HREAL376",
+    "institution": "wba_org_01HREAL040",
+    "instrument": "loan",
+    "amount": "",
+    "currency": "",
+    "share_percent": "",
+    "notes": "JICA concessional loan; JICA lists the loan among agreements signed 9 March 2016 and 31 March 2010. Amount undisclosed on this page."
+  },
+  {
+    "id": "wba_fin_01HREAL092",
+    "project_id": "wba_prj_01HREAL376",
+    "institution": "wba_org_01HREAL408",
+    "instrument": "loan",
+    "amount": "",
+    "currency": "",
+    "share_percent": "",
+    "notes": "EIB co-financing listed by JICA; amount undisclosed on this page."
+  },
+  {
+    "id": "wba_fin_01HREAL093",
+    "project_id": "wba_prj_01HREAL377",
+    "institution": "wba_org_01HREAL618",
+    "instrument": "loan",
+    "amount": "",
+    "currency": "",
+    "share_percent": "",
+    "notes": "External debt financing for Kipeto Wind Farm; amount undisclosed."
+  },
+  {
+    "id": "wba_fin_01HREAL094",
+    "project_id": "wba_prj_01HREAL377",
+    "institution": "wba_org_01HREAL619",
+    "instrument": "other",
+    "amount": "",
+    "currency": "",
+    "share_percent": "",
+    "notes": "Liquidity facility to support project execution; amount undisclosed."
+  },
+  {
+    "id": "wba_fin_01HREAL095",
+    "project_id": "wba_prj_01HREAL377",
+    "institution": "wba_org_01HREAL620",
+    "instrument": "loan",
+    "amount": "",
+    "currency": "",
+    "share_percent": "",
+    "notes": "Nature-based loan for biodiversity conservation; amount undisclosed."
+  },
+  {
+    "id": "wba_fin_01HREAL096",
+    "project_id": "wba_prj_01HREAL384",
+    "institution": "wba_org_01HREAL654",
+    "instrument": "other",
+    "amount": "165000000",
+    "currency": "EUR",
+    "share_percent": "",
+    "notes": "Mix of grants and concessional loans from Denmark through Impact Fund Denmark; split not disclosed."
+  },
+  {
+    "id": "wba_fin_01HREAL097",
+    "project_id": "wba_prj_01HREAL386",
+    "institution": "wba_org_01HREAL656",
+    "instrument": "other",
+    "amount": "350000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Reported $350 million government-funded project cost."
+  },
+  {
+    "id": "wba_fin_01HREAL098",
+    "project_id": "wba_prj_01HREAL387",
+    "institution": "wba_org_01HREAL408",
+    "instrument": "loan",
+    "amount": "50000000",
+    "currency": "EUR",
+    "share_percent": "",
+    "notes": "Loan signature 31 October 2005."
+  },
+  {
+    "id": "wba_fin_01HREAL099",
+    "project_id": "wba_prj_01HREAL387",
+    "institution": "wba_org_01HREAL408",
+    "instrument": "loan",
+    "amount": "220000000",
+    "currency": "EUR",
+    "share_percent": "",
+    "notes": "Reported Italian government contribution / assistance loan; POWER reports EUR 220m from Italy and OECD lists ITA EUR 220m."
+  },
+  {
+    "id": "wba_fin_01HREAL100",
+    "project_id": "wba_prj_01HREAL387",
+    "institution": "wba_org_01HREAL656",
+    "instrument": "other",
+    "amount": "223700000",
+    "currency": "EUR",
+    "share_percent": "",
+    "notes": "OECD logical-framework matrix lists EthGov EUR 223.7 million as resources."
+  },
+  {
+    "id": "wba_fin_01HREAL101",
+    "project_id": "wba_prj_01HREAL388",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "295927735.98",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Buyer's credit loan signed 27 October 2010; maturity 12 years with a 3-year grace period; later rescheduled. African Energy reports 85% China Exim financing, while the loan amount is about 66% of the $451m cost; both figures are retained."
+  },
+  {
+    "id": "wba_fin_01HREAL102",
+    "project_id": "wba_prj_01HREAL388",
+    "institution": "wba_org_01HREAL656",
+    "instrument": "other",
+    "amount": "67800000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "African Energy reports the remaining 15% ($67.8m) was covered by the Ethiopian government."
+  },
+  {
+    "id": "wba_fin_01HREAL103",
+    "project_id": "wba_prj_01HREAL389",
+    "institution": "wba_org_01HREAL656",
+    "instrument": "other",
+    "amount": "2600000000",
+    "currency": "ETB",
+    "share_percent": "",
+    "notes": "ENAreports total investment of ETB 2.6 billion, fully financed by government."
+  },
+  {
+    "id": "wba_fin_01HREAL104",
+    "project_id": "wba_prj_01HREAL390",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "",
+    "currency": "",
+    "share_percent": "57",
+    "notes": "Loan share reported by ETRE; absolute amount not stated."
+  },
+  {
+    "id": "wba_fin_01HREAL105",
+    "project_id": "wba_prj_01HREAL390",
+    "institution": "wba_org_01HREAL656",
+    "instrument": "grant",
+    "amount": "",
+    "currency": "",
+    "share_percent": "43",
+    "notes": "Government grant share reported by ETRE; absolute amount not stated."
+  },
+  {
+    "id": "wba_fin_01HREAL106",
+    "project_id": "wba_prj_01HREAL391",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "102736147.53",
+    "currency": "USD",
+    "share_percent": "50",
+    "notes": "Buyer's credit loan signed 4 October 2016, about 50% of the commercial contract; Sinosure credit insurance; loan on-lent to AACRA."
+  },
+  {
+    "id": "wba_fin_01HREAL107",
+    "project_id": "wba_prj_01HREAL391",
+    "institution": "wba_org_01HREAL637",
+    "instrument": "other",
+    "amount": "",
+    "currency": "",
+    "share_percent": "",
+    "notes": "The remainder of the commercial contract was expected to be financed directly from the Addis Ababa city administration budget."
+  },
+  {
+    "id": "wba_fin_01HREAL108",
+    "project_id": "wba_prj_01HREAL392",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "411000000",
+    "currency": "CNY",
+    "share_percent": "",
+    "notes": "Government concessional loan signed 9 March 2011; AidData gives the USD equivalent as about $60 million."
+  },
+  {
+    "id": "wba_fin_01HREAL109",
+    "project_id": "wba_prj_01HREAL393",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "187000000",
+    "currency": "USD",
+    "share_percent": "85",
+    "notes": "Preferential buyer's credit signed 4 May 2014; financed 85% of the EPC contract."
+  },
+  {
+    "id": "wba_fin_01HREAL110",
+    "project_id": "wba_prj_01HREAL393",
+    "institution": "wba_org_01HREAL636",
+    "instrument": "other",
+    "amount": "32479509.829",
+    "currency": "USD",
+    "share_percent": "15",
+    "notes": "ERA directly funded the remaining 15% of the EPC contract."
+  },
+  {
+    "id": "wba_fin_01HREAL111",
+    "project_id": "wba_prj_01HREAL394",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "171080321.74",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Preferential buyer's credit signed 12 May 2017; on-lent to ERA."
+  },
+  {
+    "id": "wba_fin_01HREAL112",
+    "project_id": "wba_prj_01HREAL394",
+    "institution": "wba_org_01HREAL656",
+    "instrument": "other",
+    "amount": "",
+    "currency": "",
+    "share_percent": "",
+    "notes": "Government reportedly continued financing implementation after China Eximbank suspended disbursements in August 2021."
+  },
+  {
+    "id": "wba_fin_01HREAL113",
+    "project_id": "wba_prj_01HREAL395",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "1445000000",
+    "currency": "CNY",
+    "share_percent": "",
+    "notes": "Government concessional loan signed 28 July 2016; on-lent to EEPCo."
+  },
+  {
+    "id": "wba_fin_01HREAL114",
+    "project_id": "wba_prj_01HREAL395",
+    "institution": "wba_org_01HREAL452",
+    "instrument": "loan",
+    "amount": "62000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Additional World Bank loan in support of the project."
+  },
+  {
+    "id": "wba_fin_01HREAL115",
+    "project_id": "wba_prj_01HREAL396",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "loan",
+    "amount": "249323075.34",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Preferential buyer's credit signed 27 December 2016; on-lent to EEPCo; $195m earmarked for line and $54m for substations."
+  },
+  {
+    "id": "wba_fin_01HREAL116",
+    "project_id": "wba_prj_01HREAL397",
+    "institution": "wba_org_01HREAL024",
+    "instrument": "grant",
+    "amount": "3697262819",
+    "currency": "ETB",
+    "share_percent": "",
+    "notes": "Grant agreement signed 24 April 2019, approximately RMB 468,073,472; 58% disbursed as of April 2024."
+  },
+  {
+    "id": "wba_fin_01HREAL1117",
+    "project_id": "wba_prj_01HREAL1410",
+    "institution": "wba_org_01HREAL1669",
+    "instrument": "loan",
+    "amount": "747000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Deutsche Bank-led syndicated loan for Phase 1 Section 1 (Victoria Island\u2013Eleko Village 47+47km); ICIEC partial risk insurance; other lenders include FAB, Afrexim, ADEX, EBID, Nexent and Zenith."
+  },
+  {
+    "id": "wba_fin_01HREAL1118",
+    "project_id": "wba_prj_01HREAL1411",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "export_credit",
+    "amount": "500000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Preferential buyer\u2019s credit signed 7 November 2012; 20-year maturity, 7-year grace, 2.5% interest; final maturity 21 September 2032; 100% disbursed as of 31 December 2020."
+  },
+  {
+    "id": "wba_fin_01HREAL1119",
+    "project_id": "wba_prj_01HREAL1411",
+    "institution": "wba_org_01HREAL1693",
+    "instrument": "other",
+    "amount": "314000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Federal Government counterpart contribution for Phase 1 of Abuja Light Rail."
+  },
+  {
+    "id": "wba_fin_01HREAL1120",
+    "project_id": "wba_prj_01HREAL1414",
+    "institution": "wba_org_01HREAL1673",
+    "instrument": "loan",
+    "amount": "973474971.38",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Loan signed October 2023; 15-year maturity; 6-month EURIBOR + 2.7%; Sinosure credit insurance; roughly 80% of the $1.2217bn CCECC contract; first disbursement EUR 245m ($254.7m) in December 2024."
+  },
+  {
+    "id": "wba_fin_01HREAL1121",
+    "project_id": "wba_prj_01HREAL1417",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "export_credit",
+    "amount": "4920000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Planned 85% share from China Exim and other Chinese lenders in the $5.79bn project; not evidenced as finalized."
+  },
+  {
+    "id": "wba_fin_01HREAL1122",
+    "project_id": "wba_prj_01HREAL1417",
+    "institution": "wba_org_01HREAL1693",
+    "instrument": "other",
+    "amount": "868870000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Planned 15% Federal Government counterpart contribution for the $5.79bn project."
+  },
+  {
+    "id": "wba_fin_01HREAL1123",
+    "project_id": "wba_prj_01HREAL1418",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "export_credit",
+    "amount": "1000000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Pledged loan approved by FEC in May 2019; Senate and House borrowing approvals in 2021; AidData found no finalized loan agreement as of June 2022."
+  },
+  {
+    "id": "wba_fin_01HREAL1124",
+    "project_id": "wba_prj_01HREAL1425",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "export_credit",
+    "amount": "500000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Preferential buyer\u2019s credit signed 10 July 2013 for the four airport terminals; 20-year maturity, 7-year grace, 2.5% interest; final maturity 21 September 2034; 91.06% disbursed as of 31 December 2020."
+  },
+  {
+    "id": "wba_fin_01HREAL1125",
+    "project_id": "wba_prj_01HREAL1425",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "export_credit",
+    "amount": "208905161.50",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Incremental Project PBC signed 27 December 2019; 20-year maturity, 7-year grace, 2.75% interest; final maturity 21 September 2033; undisbursed as of 31 December 2020."
+  },
+  {
+    "id": "wba_fin_01HREAL1126",
+    "project_id": "wba_prj_01HREAL1425",
+    "institution": "wba_org_01HREAL003",
+    "instrument": "export_credit",
+    "amount": "183621056.89",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Ancillary Project PBC signed 27 December 2019; 20-year maturity, 7-year grace, 2.75% interest; final maturity 21 September 2033; undisbursed as of 31 December 2020."
+  },
+  {
+    "id": "wba_fin_01HREAL1127",
+    "project_id": "wba_prj_01HREAL1425",
+    "institution": "wba_org_01HREAL1693",
+    "instrument": "other",
+    "amount": "100000000",
+    "currency": "USD",
+    "share_percent": "",
+    "notes": "Nigerian government counterpart funding for the four airport terminal project."
+  }
+]

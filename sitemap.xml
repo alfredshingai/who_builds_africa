@@ -6,6 +6,6 @@
   <url><loc>https://whobuildsafrica.pages.dev/blog/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://whobuildsafrica.pages.dev/blog/welcome-to-africa-contract-footprints/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://whobuildsafrica.pages.dev/blog/verifying-infrastructure-claims-with-firecrawl/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://whobuildsafrica.pages.dev/data/releases/v0.9.24/data.json</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://whobuildsafrica.pages.dev/data/releases/v0.9.24/projects.geojson</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://whobuildsafrica.pages.dev/data/releases/v0.9.25/data.json</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://whobuildsafrica.pages.dev/data/releases/v0.9.25/projects.geojson</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
 </urlset>
