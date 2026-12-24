@@ -633,3 +633,34 @@ wba_org_01HREAL1710,Clinton Health Access Initiative,ngo,Partner in the Butaro h
 wba_org_01HREAL1711,Emerging Africa Infrastructure Fund,dev_bank,Mandated lead arranger and lender for Kigali Bulk Water.
 wba_org_01HREAL1712,PIDG Technical Assistance Facility,dev_bank,Provider of a technical-assistance grant for Kigali Bulk Water.
 wba_org_01HREAL1713,Export-Import Bank of India,export_credit,Indian export-credit lender; presumed financier of the India-Rwanda BBK loan.
+wba_org_01HREAL1714,Port Autonome de Dakar,state_agency,Senegal port authority and shareholder in DP World Dakar; concession authority for the container terminal.
+wba_org_01HREAL1715,DP World Dakar S.A.,jv,Joint venture of DP World and Port Autonome de Dakar; concessionaire and terminal operator.
+wba_org_01HREAL1716,Dakar Mobilité S.A.,private,"BRT concessionaire responsible for rolling stock, operations and maintenance."
+wba_org_01HREAL1717,Conseil Exécutif des Transports Urbains de Dakar,state_agency,Delegated BRT conceding authority and infrastructure project supervisor.
+wba_org_01HREAL1718,Société Nationale des Eaux du Sénégal,state_agency,National water utility; KMS 3 contracting authority.
+wba_org_01HREAL1719,Société Nationale d’Électricité du Sénégal,state_agency,National electricity utility; power off-taker and project partner.
+wba_org_01HREAL1720,Melec PowerGen,private,Main sponsor of the Malicounda independent power project.
+wba_org_01HREAL1721,Malicounda Power SAS,private,Project company and owner/operator of the Malicounda power plant.
+wba_org_01HREAL1722,Africa50,other,Pan-African infrastructure investment platform; Malicounda co-developer.
+wba_org_01HREAL1723,Ndar Energies,private,Project company developing the Gandon gas-fired power plant.
+wba_org_01HREAL1724,Aksa Enerji,private,Turkish energy company and majority shareholder/financier of Ndar Energies.
+wba_org_01HREAL1725,Réseau Gazier du Sénégal S.A.,state_agency,National gas transmission network company; Segment Nord project owner.
+wba_org_01HREAL1726,Consortium Sicilsaldo/Enereco/Micoperi,consortium,European consortium contracted for the Segment Nord EPC-F works.
+wba_org_01HREAL1727,Petrosen Holding,state_agency,Senegal national oil company and Sangomar joint-venture partner.
+wba_org_01HREAL1728,Woodside Energy,private,Sangomar joint-venture partner and operator; FPSO client.
+wba_org_01HREAL1729,FAR Limited,private,Sangomar joint-venture partner.
+wba_org_01HREAL1730,Cairn Energy,private,Sangomar joint-venture partner at the Phase 1 final investment decision.
+wba_org_01HREAL1731,MODEC,private,FPSO supplier and operations-and-maintenance contractor for Sangomar.
+wba_org_01HREAL1732,Senergy II,private,Project company and operator of the Bokhol solar plant.
+wba_org_01HREAL1733,GreenWish Africa REN,jv,"Investment vehicle behind Senergy II, owned 55% by French investors and 45% by Senegalese investors."
+wba_org_01HREAL1734,China Great Wall Industry Corporation,state_agency,Chinese EPC contractor for the Foundiougne toll bridge.
+wba_org_01HREAL1735,China Henan International Cooperation Group,state_agency,Chinese EPC contractor for the Foundiougne toll bridge.
+wba_org_01HREAL1736,Türk Eximbank,export_credit,Turkish export-credit bank; financier of the Dakar Arena/CICAD project.
+wba_org_01HREAL1737,Government of Senegal,government_agency,"Republic of Senegal; project owner, concession authority or financing mobiliser across projects."
+wba_org_01HREAL1738,SOGIP SA,state_agency,Senegalese public project company and Dakar Arena client.
+wba_org_01HREAL1739,Bpifrance,dev_bank,French public investment bank; phase 1 financier of Sambangalou.
+wba_org_01HREAL1740,SAMVA consortium,consortium,"Construction consortium of VINCI Construction Grands Projets, VINCI Terrassement and Andritz Hydro executing Sambangalou."
+wba_org_01HREAL1741,MP Energy,private,Developer of the Malicounda plant for Melec PowerGen following a Senelec tender.
+wba_org_01HREAL1742,SADE (Société Auxiliaire des Distributions d’Eau),private,Water contractor named alongside Eiffage and Sogea-Satom as a KMS 3 implementation partner.
+wba_org_01HREAL1743,CCCC First Highway Engineering Bureau,soe,"CCCC subsidiary named by AidData as EPC contractor for Mbour–Fatick–Kaolack, conflicting with ARCOP’s CRBC attribution."
+wba_org_01HREAL1744,Orabank Sénégal,private,Arranged the EUR 75m bridge facility for Malicounda before senior debt closed.

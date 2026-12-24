@@ -8,6 +8,14 @@ All notable changes - follow Keep a Changelog + SemVer for schema, CalVer for da
 ### Changed
 - UI: compact sticky header (downloads moved to the sidebar Downloads card); project details are a slide-over panel on desktop (bottom sheet retained on mobile) with sticky Prev/Next, Zoom, and Copy-link toolbar and a metadata table; search is debounced and matches country names; Organizations view links show project names; Analytics charts labelled dataset-wide (they ignore Map filters).
 
+## [v0.9.27] - 2026-12-24
+### Added
+- Data: 400 to 413 projects (+13) from the Senegal review: Port of Ndayane, Dakar Container Terminal Modernisation, Dakar BRT, Mbour–Fatick–Kaolack Toll Highway, Sangomar Phase 1, Réseau Gazier du Sénégal Segment Nord, Gandon 250 MW Solar Power Plant, Sambangalou Hydropower Project, Malicounda Power Plant, KMS 3 Water Supply, Bokhol Solar Power Plant, Foundiougne Toll Bridge and Dakar Arena. Added 31 organisations, 29 sources, 122 claims, 16 contracts, 63 participation records, 19 financing records, 30 events, 13 locations, 31 dates, 17 aliases, 25 organisation-country links, 4 organisation relations and 13 history rows; conflicting costs, capacities, dates, contractors, procurement and statuses are retained in separate claims and notes. Validate and duplicate checks: 0 errors, 0 warnings.
+- Country review: Senegal completed (21 projects) under `COUNTRY_ROADMAP.md`; next up Uganda.
+- App: banner 413 REAL PROJECTS; fetches `/data/releases/v0.9.27/...`
+- Docs/API: current release links and row counts updated to v0.9.27; sitemap updated.
+- Releases: v0.9.27 snapshot (413 projects, 665 organisations, 639 sources, 1,301 claims).
+
 ## [v0.9.26] - 2026-12-23
 ### Added
 - Data: 387 to 400 projects (+13) from the Rwanda review: Nyabarongo II Hydropower Project, Huye–Kibeho–Munini Road Upgrading Project, Kigali Urban Road Expansion Project, Sonatubes–Gahanga–Akagera Road Upgrading Project, China-aided 200 Borehole Project, Kayonza–Rusumo Road Rehabilitation and Widening Project, Base–Butaro–Kidaho Road Upgrading Project, Amahoro National Stadium Renovation and Expansion, Kigali Logistics Platform, Agahozo-Shalom 8.5 MW Solar Power Plant, Shema Power Lake Kivu Methane Gas Plant, Kigali Bulk Water Supply Project and Butaro Cancer Center of Excellence. Added 18 organisations, 25 sources, 59 claims, 13 contracts, 46 participation records, 8 financing records, 21 events, 13 locations, 30 dates, 12 aliases, 12 organisation-country links, 2 organisation relations and 13 history rows; conflicting costs, capacities, dates and statuses are retained in separate claims and notes. Validate and duplicate checks: 0 errors, 0 warnings after allowlisting reviewed distinct-road pairs.

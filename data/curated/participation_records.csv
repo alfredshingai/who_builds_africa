@@ -792,3 +792,66 @@ wba_par_01HREAL1809,wba_prj_01HREAL1439,wba_ctr_01HREAL1407,wba_org_01HREAL561,s
 wba_par_01HREAL1810,wba_prj_01HREAL1439,wba_ctr_01HREAL1407,wba_org_01HREAL563,developer,,,,Partners In Health implementing partner.
 wba_par_01HREAL1811,wba_prj_01HREAL1439,wba_ctr_01HREAL1407,wba_org_01HREAL1709,consultant,,,,DFBWCC clinical partner.
 wba_par_01HREAL1812,wba_prj_01HREAL1439,wba_ctr_01HREAL1407,wba_org_01HREAL1710,consultant,,,,CHAI joint-venture partner.
+wba_par_01HREAL1813,wba_prj_01HREAL1440,wba_ctr_01HREAL1408,wba_org_01HREAL134,sponsor,wba_date_01HREAL123,,,DP World sponsor through the DP World Dakar joint venture.
+wba_par_01HREAL1814,wba_prj_01HREAL1440,wba_ctr_01HREAL1408,wba_org_01HREAL1714,developer,wba_date_01HREAL123,,,Port Autonome de Dakar partner in the joint venture and port authority.
+wba_par_01HREAL1815,wba_prj_01HREAL1440,wba_ctr_01HREAL1408,wba_org_01HREAL1715,developer,wba_date_01HREAL123,,,DP World Dakar S.A. joint-venture developer and future terminal operator.
+wba_par_01HREAL1816,wba_prj_01HREAL1440,wba_ctr_01HREAL1410,wba_org_01HREAL126,contractor,wba_date_01HREAL473,,,"Access-channel dredging, turning basin, berth pocket and reclamation works."
+wba_par_01HREAL1817,wba_prj_01HREAL1440,,wba_org_01HREAL152,contractor,wba_date_01HREAL1923,,,Identified by Senegal’s Presidency as participating in construction; package boundaries not published.
+wba_par_01HREAL1818,wba_prj_01HREAL1441,wba_ctr_01HREAL1409,wba_org_01HREAL134,jv,wba_date_01HREAL1937,,60,DP World indirectly holds 60% of DP World Dakar and operational control.
+wba_par_01HREAL1819,wba_prj_01HREAL1441,wba_ctr_01HREAL1409,wba_org_01HREAL1714,jv,wba_date_01HREAL1937,,40,Port Autonome de Dakar holds 40% of DP World Dakar.
+wba_par_01HREAL1820,wba_prj_01HREAL1441,wba_ctr_01HREAL1409,wba_org_01HREAL1715,operator,wba_date_01HREAL1947,,,Concessionaire operating the container terminal; operations began in 2008.
+wba_par_01HREAL1821,wba_prj_01HREAL1441,wba_ctr_01HREAL1409,wba_org_01HREAL038,financier,wba_date_01HREAL1948,,,EUR 47.5m AfDB loan for terminal works.
+wba_par_01HREAL1822,wba_prj_01HREAL1442,wba_ctr_01HREAL1412,wba_org_01HREAL1717,manager,wba_date_01HREAL566,,,CETUD is the delegated conceding authority and infrastructure project supervisor.
+wba_par_01HREAL1823,wba_prj_01HREAL1442,wba_ctr_01HREAL1411,wba_org_01HREAL007,contractor,wba_date_01HREAL1938,,,CRBC infrastructure contractor.
+wba_par_01HREAL1824,wba_prj_01HREAL1442,wba_ctr_01HREAL1412,wba_org_01HREAL1716,operator,wba_date_01HREAL566,,,"15-year concessionaire for rolling stock, operations and maintenance."
+wba_par_01HREAL1825,wba_prj_01HREAL1442,wba_ctr_01HREAL1411,wba_org_01HREAL452,financier,wba_date_01HREAL030,,,IDA financing for BRT infrastructure.
+wba_par_01HREAL1826,wba_prj_01HREAL1442,wba_ctr_01HREAL1411,wba_org_01HREAL408,financier,wba_date_01HREAL030,,,EIB financing for BRT infrastructure.
+wba_par_01HREAL1827,wba_prj_01HREAL1443,wba_ctr_01HREAL1413,wba_org_01HREAL1737,developer,wba_date_01HREAL124,,,Government of Senegal project owner and public contribution provider.
+wba_par_01HREAL1828,wba_prj_01HREAL1443,wba_ctr_01HREAL1413,wba_org_01HREAL007,contractor,wba_date_01HREAL124,,,ARCOP attributes the EPC contract and 25-year-6-month commercial operation to CRBC.
+wba_par_01HREAL1829,wba_prj_01HREAL1443,wba_ctr_01HREAL1413,wba_org_01HREAL1743,contractor,wba_date_01HREAL124,,,"AidData names CCCC First Highway Engineering Bureau as EPC contractor, conflicting with ARCOP’s CRBC attribution."
+wba_par_01HREAL1830,wba_prj_01HREAL1443,wba_ctr_01HREAL1413,wba_org_01HREAL003,financier,wba_date_01HREAL038,,,China Eximbank preferential buyer’s credit.
+wba_par_01HREAL1831,wba_prj_01HREAL1444,wba_ctr_01HREAL1414,wba_org_01HREAL1728,jv,wba_date_01HREAL1939,,35,Woodside held 35% and was operator of the development phase.
+wba_par_01HREAL1832,wba_prj_01HREAL1444,wba_ctr_01HREAL1414,wba_org_01HREAL1730,jv,wba_date_01HREAL1939,,40,Cairn held 40% at FID.
+wba_par_01HREAL1833,wba_prj_01HREAL1444,wba_ctr_01HREAL1414,wba_org_01HREAL1729,jv,wba_date_01HREAL1939,,15,FAR held 15% at FID.
+wba_par_01HREAL1834,wba_prj_01HREAL1444,wba_ctr_01HREAL1414,wba_org_01HREAL1727,jv,wba_date_01HREAL1939,,10,Petrosen held 10% with a right to increase to 18%.
+wba_par_01HREAL1835,wba_prj_01HREAL1444,wba_ctr_01HREAL1415,wba_org_01HREAL1731,contractor,wba_date_01HREAL1939,,,FPSO purchase and operations-and-maintenance contractor; O&M 10 years plus extension options.
+wba_par_01HREAL1836,wba_prj_01HREAL1445,wba_ctr_01HREAL1416,wba_org_01HREAL1725,developer,wba_date_01HREAL1940,,,RGS project owner and network company.
+wba_par_01HREAL1837,wba_prj_01HREAL1445,wba_ctr_01HREAL1416,wba_org_01HREAL1726,contractor,wba_date_01HREAL1940,,,EPC-F contractor group.
+wba_par_01HREAL1838,wba_prj_01HREAL1446,wba_ctr_01HREAL1417,wba_org_01HREAL1723,developer,wba_date_01HREAL646,,,Ndar Energies project company.
+wba_par_01HREAL1839,wba_prj_01HREAL1446,wba_ctr_01HREAL1417,wba_org_01HREAL1724,sponsor,wba_date_01HREAL646,,51,Aksa Enerji owns 51% and states it fully finances the EUR 375m investment.
+wba_par_01HREAL1840,wba_prj_01HREAL1446,wba_ctr_01HREAL1417,wba_org_01HREAL1719,jv,wba_date_01HREAL646,,15,Senelec holds 15% in Ndar Energies.
+wba_par_01HREAL1841,wba_prj_01HREAL1447,wba_ctr_01HREAL1418,wba_org_01HREAL301,developer,wba_date_01HREAL1942,,,OMVG project owner for the regional energy scheme.
+wba_par_01HREAL1842,wba_prj_01HREAL1447,wba_ctr_01HREAL1418,wba_org_01HREAL1740,contractor,wba_date_01HREAL1942,,,SAMVA consortium executing the works.
+wba_par_01HREAL1843,wba_prj_01HREAL1447,wba_ctr_01HREAL1418,wba_org_01HREAL161,contractor,wba_date_01HREAL1942,,,VINCI Construction Grands Projets and VINCI Terrassement are SAMVA consortium members.
+wba_par_01HREAL1844,wba_prj_01HREAL1447,wba_ctr_01HREAL1418,wba_org_01HREAL058,contractor,wba_date_01HREAL1942,,,Andritz Hydro is a SAMVA consortium member.
+wba_par_01HREAL1845,wba_prj_01HREAL1447,wba_ctr_01HREAL1418,wba_org_01HREAL1737,financier,wba_date_01HREAL124,,,Senegal mobilised EUR 388.3m for OMVG member states.
+wba_par_01HREAL1846,wba_prj_01HREAL1447,wba_ctr_01HREAL1418,wba_org_01HREAL1739,financier,,,,Phase 1 financier; amount and terms not stated in the reviewed Senegal sources.
+wba_par_01HREAL1847,wba_prj_01HREAL1448,wba_ctr_01HREAL1419,wba_org_01HREAL1719,manager,wba_date_01HREAL1943,,,"Senelec co-developer, tender issuer and national utility."
+wba_par_01HREAL1848,wba_prj_01HREAL1448,wba_ctr_01HREAL1419,wba_org_01HREAL1721,operator,wba_date_01HREAL1943,,,Malicounda Power SAS owner/operator.
+wba_par_01HREAL1849,wba_prj_01HREAL1448,wba_ctr_01HREAL1419,wba_org_01HREAL1722,sponsor,wba_date_01HREAL1943,,,Africa50 co-developer and partner convener.
+wba_par_01HREAL1850,wba_prj_01HREAL1448,wba_ctr_01HREAL1419,wba_org_01HREAL1720,sponsor,wba_date_01HREAL1943,,,Melec PowerGen main sponsor.
+wba_par_01HREAL1851,wba_prj_01HREAL1448,wba_ctr_01HREAL1419,wba_org_01HREAL1741,developer,wba_date_01HREAL1943,,,MP Energy developed the plant for Melec PowerGen following the Senelec tender.
+wba_par_01HREAL1852,wba_prj_01HREAL1448,,wba_org_01HREAL038,financier,wba_date_01HREAL1943,,,Senior debt provider; individual amount not stated.
+wba_par_01HREAL1853,wba_prj_01HREAL1448,,wba_org_01HREAL334,financier,wba_date_01HREAL1943,,,Senior debt provider; individual amount not stated.
+wba_par_01HREAL1854,wba_prj_01HREAL1448,,wba_org_01HREAL507,financier,wba_date_01HREAL1943,,,Senior debt provider; individual amount not stated.
+wba_par_01HREAL1855,wba_prj_01HREAL1448,,wba_org_01HREAL338,financier,wba_date_01HREAL1943,,,Senior debt provider; individual amount not stated.
+wba_par_01HREAL1856,wba_prj_01HREAL1449,wba_ctr_01HREAL1420,wba_org_01HREAL1718,developer,wba_date_01HREAL1933,,,SONES contracting authority and national water utility.
+wba_par_01HREAL1857,wba_prj_01HREAL1449,wba_ctr_01HREAL1420,wba_org_01HREAL271,contractor,wba_date_01HREAL1933,,,Eiffage group; contract entrusted through subsidiaries.
+wba_par_01HREAL1858,wba_prj_01HREAL1449,wba_ctr_01HREAL1420,wba_org_01HREAL053,contractor,wba_date_01HREAL1933,,,"Eiffage Sénégal, second-package contractor."
+wba_par_01HREAL1859,wba_prj_01HREAL1449,wba_ctr_01HREAL1420,wba_org_01HREAL052,contractor,wba_date_01HREAL1933,,,"Eiffage Génie Civil, second-package contractor."
+wba_par_01HREAL1860,wba_prj_01HREAL1449,,wba_org_01HREAL233,contractor,wba_date_01HREAL421,,,KMS 3 implementation partner for other works.
+wba_par_01HREAL1861,wba_prj_01HREAL1449,,wba_org_01HREAL1742,contractor,wba_date_01HREAL421,,,SADE named as a KMS 3 implementation partner.
+wba_par_01HREAL1862,wba_prj_01HREAL1449,,wba_org_01HREAL452,financier,,,,KMS 3 multilateral financier; individual allocation not stated.
+wba_par_01HREAL1863,wba_prj_01HREAL1449,,wba_org_01HREAL038,financier,,,,KMS 3 multilateral financier; individual allocation not stated.
+wba_par_01HREAL1864,wba_prj_01HREAL1449,,wba_org_01HREAL505,financier,,,,KMS 3 multilateral financier; individual allocation not stated.
+wba_par_01HREAL1865,wba_prj_01HREAL1449,,wba_org_01HREAL408,financier,,,,KMS 3 multilateral financier; individual allocation not stated.
+wba_par_01HREAL1866,wba_prj_01HREAL1449,,wba_org_01HREAL097,financier,,,,KMS 3 multilateral financier; individual allocation not stated.
+wba_par_01HREAL1867,wba_prj_01HREAL1450,wba_ctr_01HREAL1421,wba_org_01HREAL1732,developer,wba_date_01HREAL1944,,,Senergy II project company and plant operator.
+wba_par_01HREAL1868,wba_prj_01HREAL1450,wba_ctr_01HREAL1421,wba_org_01HREAL1733,sponsor,wba_date_01HREAL036,,,GreenWish Africa REN investment vehicle launched in Senegal in 2015.
+wba_par_01HREAL1869,wba_prj_01HREAL1451,wba_ctr_01HREAL1422,wba_org_01HREAL1737,developer,wba_date_01HREAL1945,,,Government project owner and borrower.
+wba_par_01HREAL1870,wba_prj_01HREAL1451,wba_ctr_01HREAL1422,wba_org_01HREAL1734,contractor,wba_date_01HREAL1945,,,"China Great Wall Industry Group, joint EPC contractor."
+wba_par_01HREAL1871,wba_prj_01HREAL1451,wba_ctr_01HREAL1422,wba_org_01HREAL1735,contractor,wba_date_01HREAL1945,,,"CHICO, joint EPC contractor."
+wba_par_01HREAL1872,wba_prj_01HREAL1451,wba_ctr_01HREAL1422,wba_org_01HREAL003,financier,wba_date_01HREAL050,,,China Eximbank loan agreement signed in 2016.
+wba_par_01HREAL1873,wba_prj_01HREAL1452,wba_ctr_01HREAL1423,wba_org_01HREAL1738,developer,wba_date_01HREAL030,,,SOGIP SA public project company and client.
+wba_par_01HREAL1874,wba_prj_01HREAL1452,wba_ctr_01HREAL1423,wba_org_01HREAL091,contractor,wba_date_01HREAL030,,,SUMMA design-and-build turnkey contractor.
+wba_par_01HREAL1875,wba_prj_01HREAL1452,wba_ctr_01HREAL1423,wba_org_01HREAL1736,financier,wba_date_01HREAL1936,,,Turk Eximbank financing for CICAD facilities including Dakar Arena.
