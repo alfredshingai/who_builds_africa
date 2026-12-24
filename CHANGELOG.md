@@ -8,6 +8,14 @@ All notable changes - follow Keep a Changelog + SemVer for schema, CalVer for da
 ### Changed
 - UI: compact sticky header (downloads moved to the sidebar Downloads card); project details are a slide-over panel on desktop (bottom sheet retained on mobile) with sticky Prev/Next, Zoom, and Copy-link toolbar and a metadata table; search is debounced and matches country names; Organizations view links show project names; Analytics charts labelled dataset-wide (they ignore Map filters).
 
+## [v0.9.28] - 2026-12-24
+### Added
+- Data: 413 to 426 projects (+13) from the Uganda review: Achwa 1 Hydropower Project, Achwa 2 Hydropower Project, Entebbe International Airport Upgrade and Expansion (Phase 1), Kabalega International Airport, Kampala Flyover Construction and Road Upgrading Project, Busega–Mpigi Expressway, Katosi Drinking Water Treatment Plant, Kabulasoke Solar Power Plant, Uganda Refinery Project (Kabaale), Kampala–Jinja Expressway, Muzizi Hydropower Project, Nalubaale–Kiira Hydropower Rehabilitation and Hoima–Kaiso–Tonya Road. Added 19 organisations, 28 sources, 117 claims, 11 contracts, 47 participation records, 12 financing records, 23 events, 13 locations, 30 dates, 12 aliases, 13 organisation-country links, 1 organisation relation and 13 history rows; conflicting costs, capacities, dates, lenders and statuses are retained in separate claims and notes. Validate and duplicate checks: 0 errors, 5 advisory similarity warnings; two reviewed distinct-project pairs added to the duplicate allowlist.
+- Country review: Uganda completed (21 projects) under `COUNTRY_ROADMAP.md`; next up Egypt.
+- App: banner 426 REAL PROJECTS; fetches `/data/releases/v0.9.28/...`
+- Docs/API: current release links and row counts updated to v0.9.28; sitemap updated.
+- Releases: v0.9.28 snapshot (426 projects, 684 organisations, 667 sources, 1,418 claims).
+
 ## [v0.9.27] - 2026-12-24
 ### Added
 - Data: 400 to 413 projects (+13) from the Senegal review: Port of Ndayane, Dakar Container Terminal Modernisation, Dakar BRT, Mbour–Fatick–Kaolack Toll Highway, Sangomar Phase 1, Réseau Gazier du Sénégal Segment Nord, Gandon 250 MW Solar Power Plant, Sambangalou Hydropower Project, Malicounda Power Plant, KMS 3 Water Supply, Bokhol Solar Power Plant, Foundiougne Toll Bridge and Dakar Arena. Added 31 organisations, 29 sources, 122 claims, 16 contracts, 63 participation records, 19 financing records, 30 events, 13 locations, 31 dates, 17 aliases, 25 organisation-country links, 4 organisation relations and 13 history rows; conflicting costs, capacities, dates, contractors, procurement and statuses are retained in separate claims and notes. Validate and duplicate checks: 0 errors, 0 warnings.

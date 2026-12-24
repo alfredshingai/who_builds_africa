@@ -855,3 +855,50 @@ wba_par_01HREAL1872,wba_prj_01HREAL1451,wba_ctr_01HREAL1422,wba_org_01HREAL003,f
 wba_par_01HREAL1873,wba_prj_01HREAL1452,wba_ctr_01HREAL1423,wba_org_01HREAL1738,developer,wba_date_01HREAL030,,,SOGIP SA public project company and client.
 wba_par_01HREAL1874,wba_prj_01HREAL1452,wba_ctr_01HREAL1423,wba_org_01HREAL091,contractor,wba_date_01HREAL030,,,SUMMA design-and-build turnkey contractor.
 wba_par_01HREAL1875,wba_prj_01HREAL1452,wba_ctr_01HREAL1423,wba_org_01HREAL1736,financier,wba_date_01HREAL1936,,,Turk Eximbank financing for CICAD facilities including Dakar Arena.
+wba_par_01HREAL1876,wba_prj_01HREAL1453,wba_ctr_01HREAL1424,wba_org_01HREAL1754,developer,wba_date_01HREAL030,,,APRE is the project company referenced in AfDB supervision for the Achwa programme.
+wba_par_01HREAL1877,wba_prj_01HREAL1453,wba_ctr_01HREAL1424,wba_org_01HREAL1755,contractor,wba_date_01HREAL030,,,PAC lists Achwa 1 as completed construction work.
+wba_par_01HREAL1878,wba_prj_01HREAL1453,wba_ctr_01HREAL1424,wba_org_01HREAL094,manager,,,,MEMD is the BOOT concession authority for the Achwa programme.
+wba_par_01HREAL1879,wba_prj_01HREAL1454,wba_ctr_01HREAL1425,wba_org_01HREAL1754,developer,wba_date_01HREAL030,,,APRE project company and PPA counterparty.
+wba_par_01HREAL1880,wba_prj_01HREAL1454,wba_ctr_01HREAL1425,wba_org_01HREAL1755,contractor,wba_date_01HREAL030,,,PAC lists Achwa 2 as completed construction work.
+wba_par_01HREAL1881,wba_prj_01HREAL1454,wba_ctr_01HREAL1425,wba_org_01HREAL1763,operator,wba_date_01HREAL1974,wba_date_01HREAL499,,Global Power Generation was initially O&M contractor; O&M was to transfer to APRE on 31 July 2022.
+wba_par_01HREAL1882,wba_prj_01HREAL1454,wba_ctr_01HREAL1425,wba_org_01HREAL038,financier,wba_date_01HREAL030,,,AfDB senior loan of up to USD19.1m.
+wba_par_01HREAL1883,wba_prj_01HREAL1455,wba_ctr_01HREAL1426,wba_org_01HREAL1749,developer,wba_date_01HREAL036,,,UCAA is the airport authority and project counterpart.
+wba_par_01HREAL1884,wba_prj_01HREAL1455,wba_ctr_01HREAL1426,wba_org_01HREAL008,contractor,wba_date_01HREAL1975,,,China Communications Construction Company is carrying out the expansion works.
+wba_par_01HREAL1885,wba_prj_01HREAL1455,wba_ctr_01HREAL1426,wba_org_01HREAL003,financier,wba_date_01HREAL036,,,China Exim concessional loan financing.
+wba_par_01HREAL1886,wba_prj_01HREAL1456,wba_ctr_01HREAL1427,wba_org_01HREAL281,developer,,,,Ministry of Works and Transport is the government project owner.
+wba_par_01HREAL1887,wba_prj_01HREAL1456,wba_ctr_01HREAL1427,wba_org_01HREAL1756,contractor,,,,Initial airport construction contractor joint venture.
+wba_par_01HREAL1888,wba_prj_01HREAL1456,wba_ctr_01HREAL1428,wba_org_01HREAL1757,contractor,wba_date_01HREAL1959,,,SAMCO National Construction Company Ltd for the passenger terminal.
+wba_par_01HREAL1889,wba_prj_01HREAL1457,wba_ctr_01HREAL1429,wba_org_01HREAL059,developer,,,,Uganda National Roads Authority is the employer.
+wba_par_01HREAL1890,wba_prj_01HREAL1457,wba_ctr_01HREAL1429,wba_org_01HREAL1758,contractor,wba_date_01HREAL1976,,,Shimizu–Konoike Joint Venture for Lot 1.
+wba_par_01HREAL1891,wba_prj_01HREAL1457,wba_ctr_01HREAL1429,wba_org_01HREAL040,financier,wba_date_01HREAL1960,,,JICA ODA loan of up to JPY19.989bn.
+wba_par_01HREAL1892,wba_prj_01HREAL1458,wba_ctr_01HREAL1430,wba_org_01HREAL059,developer,wba_date_01HREAL1915,,,UNRA project owner.
+wba_par_01HREAL1893,wba_prj_01HREAL1458,wba_ctr_01HREAL1430,wba_org_01HREAL019,contractor,wba_date_01HREAL1915,,,China Civil Engineering Construction Corporation.
+wba_par_01HREAL1894,wba_prj_01HREAL1458,wba_ctr_01HREAL1430,wba_org_01HREAL038,financier,wba_date_01HREAL020,,,African Development Bank financing.
+wba_par_01HREAL1895,wba_prj_01HREAL1459,wba_ctr_01HREAL1431,wba_org_01HREAL1748,developer,wba_date_01HREAL1978,,,NWSC is employer and plant owner.
+wba_par_01HREAL1896,wba_prj_01HREAL1459,wba_ctr_01HREAL1431,wba_org_01HREAL1761,contractor,wba_date_01HREAL1978,,,Sogea-Satom in joint venture with Suez International.
+wba_par_01HREAL1897,wba_prj_01HREAL1459,wba_ctr_01HREAL1431,wba_org_01HREAL097,financier,wba_date_01HREAL008,,,AFD was the majority international funder.
+wba_par_01HREAL1898,wba_prj_01HREAL1459,wba_ctr_01HREAL1431,wba_org_01HREAL478,financier,wba_date_01HREAL008,,,EU Africa Infrastructure Trust Fund.
+wba_par_01HREAL1899,wba_prj_01HREAL1459,wba_ctr_01HREAL1431,wba_org_01HREAL408,financier,wba_date_01HREAL008,,,European Investment Bank.
+wba_par_01HREAL1900,wba_prj_01HREAL1459,wba_ctr_01HREAL1431,wba_org_01HREAL1762,financier,wba_date_01HREAL008,,,KfW.
+wba_par_01HREAL1901,wba_prj_01HREAL1460,wba_ctr_01HREAL1432,wba_org_01HREAL1751,sponsor,wba_date_01HREAL008,,,Xsabo Group developed the project and arranged financing.
+wba_par_01HREAL1902,wba_prj_01HREAL1460,wba_ctr_01HREAL1432,wba_org_01HREAL1752,developer,wba_date_01HREAL008,,,MSS Xsabo Power Limited is project owner and EPC client.
+wba_par_01HREAL1903,wba_prj_01HREAL1460,wba_ctr_01HREAL1432,wba_org_01HREAL1753,contractor,wba_date_01HREAL008,,,RIC Energy signed the EPC contract.
+wba_par_01HREAL1904,wba_prj_01HREAL1460,,wba_org_01HREAL397,contractor,,,,JIVO Energy also describes delivering the turnkey EPC; package relationship to RIC Energy is not stated.
+wba_par_01HREAL1905,wba_prj_01HREAL1461,wba_ctr_01HREAL1433,wba_org_01HREAL094,manager,wba_date_01HREAL1972,,,MEMD is a party to the Implementation Agreement.
+wba_par_01HREAL1906,wba_prj_01HREAL1461,wba_ctr_01HREAL1433,wba_org_01HREAL1745,developer,wba_date_01HREAL1972,,40,UNOC holds 40% of the refinery project.
+wba_par_01HREAL1907,wba_prj_01HREAL1461,wba_ctr_01HREAL1433,wba_org_01HREAL1746,sponsor,wba_date_01HREAL1972,,60,Alpha MBM Investments LLC holds 60% and is lead partner.
+wba_par_01HREAL1908,wba_prj_01HREAL1462,,wba_org_01HREAL281,manager,wba_date_01HREAL1968,,,Ministry of Works and Transport is the PPP contracting authority.
+wba_par_01HREAL1909,wba_prj_01HREAL1462,,wba_org_01HREAL038,financier,wba_date_01HREAL1969,,,AfDB offered USD200m as part financing and was reviewing the project contract.
+wba_par_01HREAL1910,wba_prj_01HREAL1462,,wba_org_01HREAL282,financier,wba_date_01HREAL1980,,,MoFPED committed to cover a USD75m Phase 1 viability-gap funding shortfall in FY2028/29.
+wba_par_01HREAL1911,wba_prj_01HREAL1463,,wba_org_01HREAL1747,developer,wba_date_01HREAL050,,,UEGCL is the implementing agency and project owner.
+wba_par_01HREAL1912,wba_prj_01HREAL1463,,wba_org_01HREAL1760,consultant,wba_date_01HREAL030,,,ILF Consulting Engineers Austria GmbH is owner’s engineer.
+wba_par_01HREAL1913,wba_prj_01HREAL1463,,wba_org_01HREAL1762,financier,wba_date_01HREAL050,,,KfW concessional loan; financing cancelled.
+wba_par_01HREAL1914,wba_prj_01HREAL1463,,wba_org_01HREAL097,financier,wba_date_01HREAL050,,,AFD concessional loan; financing cancelled per UEGCL 2025 annual report.
+wba_par_01HREAL1915,wba_prj_01HREAL1464,,wba_org_01HREAL1747,developer,wba_date_01HREAL1865,,,UEGCL is implementing entity.
+wba_par_01HREAL1916,wba_prj_01HREAL1464,,wba_org_01HREAL478,financier,wba_date_01HREAL1865,,,EUR20m EU investment grant.
+wba_par_01HREAL1917,wba_prj_01HREAL1464,,wba_org_01HREAL408,financier,wba_date_01HREAL1865,,,EUR65m EIB co-financing.
+wba_par_01HREAL1918,wba_prj_01HREAL1464,,wba_org_01HREAL097,financier,wba_date_01HREAL1865,,,AFD listed as project partner in UEGCL Strategic Plan; share of EUR85m other co-financing not allocated in EC fiche.
+wba_par_01HREAL1919,wba_prj_01HREAL1464,,wba_org_01HREAL094,manager,wba_date_01HREAL1865,,,MEMD is a main public counterpart.
+wba_par_01HREAL1920,wba_prj_01HREAL1464,,wba_org_01HREAL282,manager,wba_date_01HREAL1865,,,MoFPED is a main public counterpart.
+wba_par_01HREAL1921,wba_prj_01HREAL1465,wba_ctr_01HREAL1434,wba_org_01HREAL059,developer,wba_date_01HREAL103,,,UNRA is the road authority; project was fully government-funded.
+wba_par_01HREAL1922,wba_prj_01HREAL1465,wba_ctr_01HREAL1434,wba_org_01HREAL1759,contractor,wba_date_01HREAL103,,,Kolin Construction Ltd constructed the road in 2011–2014.

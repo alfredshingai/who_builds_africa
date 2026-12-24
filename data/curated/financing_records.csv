@@ -150,3 +150,15 @@ wba_fin_01HREAL1151,wba_prj_01HREAL1451,wba_org_01HREAL003,loan,70604333,USD,,Ch
 wba_fin_01HREAL1152,wba_prj_01HREAL1452,wba_org_01HREAL1736,export_credit,134000000,EUR,,Turk Eximbank loan of EUR 134m (USD 142.2m) on 14 April 2017 for CICAD facilities including Dakar Arena; USD figure is the reported equivalent.
 wba_fin_01HREAL1153,wba_prj_01HREAL1447,wba_org_01HREAL1739,loan,,EUR,,Phase 1 financier; amount and terms not stated in the reviewed Senegal sources.
 wba_fin_01HREAL1154,wba_prj_01HREAL1447,wba_org_01HREAL1737,loan,388300000,EUR,,Senegal reports mobilising EUR 388.3m for the project on behalf of OMVG member states; underlying lender breakdown not itemised.
+wba_fin_01HREAL1155,wba_prj_01HREAL1454,wba_org_01HREAL038,loan,19100000,USD,,AfDB senior loan of up to USD19.1m over 15 years with a 34-month grace period; project financed 75:25 debt-equity.
+wba_fin_01HREAL1156,wba_prj_01HREAL1455,wba_org_01HREAL003,export_credit,,USD,,Concessional loan from the Export-Import Bank of China; Phase 1 cost USD200m and total programme cost is reported as USD325m (two phases) or USD586m (three phases).
+wba_fin_01HREAL1157,wba_prj_01HREAL1459,wba_org_01HREAL097,loan,,EUR,,AFD was the majority international funder of the EUR82.2m Katosi project; individual amount not stated.
+wba_fin_01HREAL1158,wba_prj_01HREAL1459,wba_org_01HREAL478,grant,,EUR,,EU Africa Infrastructure Trust Fund (EU-ITF) funder; individual amount not stated.
+wba_fin_01HREAL1159,wba_prj_01HREAL1459,wba_org_01HREAL408,loan,,EUR,,European Investment Bank funder; individual amount not stated.
+wba_fin_01HREAL1160,wba_prj_01HREAL1459,wba_org_01HREAL1762,loan,,EUR,,KfW funder; individual amount not stated.
+wba_fin_01HREAL1161,wba_prj_01HREAL1463,wba_org_01HREAL1762,loan,,EUR,,KfW concessional loan; financing cancelled. Uganda Times reports cancellation on 22 February 2022; UEGCL 2025 annual report confirms KfW and AFD cancelled financing.
+wba_fin_01HREAL1162,wba_prj_01HREAL1463,wba_org_01HREAL097,loan,,EUR,,AFD concessional loan; UEGCL 2025 annual report says AFD cancelled financing. Uganda Times instead names the African Development Fund (ADF); conflict retained in claims.
+wba_fin_01HREAL1163,wba_prj_01HREAL1464,wba_org_01HREAL478,grant,20000000,EUR,,EU investment grant approved 5 June 2025.
+wba_fin_01HREAL1164,wba_prj_01HREAL1464,wba_org_01HREAL408,loan,65000000,EUR,,EIB lead financial institution co-financing.
+wba_fin_01HREAL1165,wba_prj_01HREAL1464,wba_org_01HREAL097,loan,,EUR,,UEGCL Strategic Plan lists AFD as a project partner; the EC fiche reports EUR85m other co-financing without allocating it by institution.
+wba_fin_01HREAL1166,wba_prj_01HREAL1462,wba_org_01HREAL038,loan,200000000,USD,,Government reported securing USD200m AfDB loan financing as part financing; Reuters says AfDB was reviewing the project contract.
