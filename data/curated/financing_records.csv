@@ -162,3 +162,20 @@ wba_fin_01HREAL1163,wba_prj_01HREAL1464,wba_org_01HREAL478,grant,20000000,EUR,,E
 wba_fin_01HREAL1164,wba_prj_01HREAL1464,wba_org_01HREAL408,loan,65000000,EUR,,EIB lead financial institution co-financing.
 wba_fin_01HREAL1165,wba_prj_01HREAL1464,wba_org_01HREAL097,loan,,EUR,,UEGCL Strategic Plan lists AFD as a project partner; the EC fiche reports EUR85m other co-financing without allocating it by institution.
 wba_fin_01HREAL1166,wba_prj_01HREAL1462,wba_org_01HREAL038,loan,200000000,USD,,Government reported securing USD200m AfDB loan financing as part financing; Reuters says AfDB was reviewing the project contract.
+wba_fin_01HREAL1167,wba_prj_01HREAL1470,wba_org_01HREAL1773,loan,36000000,USD,,EBRD senior loan within the $114m Kom Ombo package.
+wba_fin_01HREAL1168,wba_prj_01HREAL1470,wba_org_01HREAL334,loan,18000000,USD,,OPEC Fund senior loan within the $114m Kom Ombo package.
+wba_fin_01HREAL1169,wba_prj_01HREAL1470,wba_org_01HREAL038,loan,17800000,USD,,AfDB senior loan within the $114m Kom Ombo package.
+wba_fin_01HREAL1170,wba_prj_01HREAL1470,wba_org_01HREAL1774,loan,23800000,USD,,Green Climate Fund senior loan within the $114m Kom Ombo package.
+wba_fin_01HREAL1171,wba_prj_01HREAL1470,wba_org_01HREAL1775,loan,18000000,USD,,Arab Bank senior loan within the $114m Kom Ombo package.
+wba_fin_01HREAL1172,wba_prj_01HREAL1470,wba_org_01HREAL1773,loan,14000000,USD,,EBRD equity bridge loan alongside the senior package.
+wba_fin_01HREAL1173,wba_prj_01HREAL1470,wba_org_01HREAL1776,loan,33500000,USD,,APICORP equity bridge loan alongside the senior package.
+wba_fin_01HREAL1174,wba_prj_01HREAL1471,wba_org_01HREAL426,loan,100000000,USD,,IFC own-account debt within up to $165m total project debt.
+wba_fin_01HREAL1175,wba_prj_01HREAL1471,wba_org_01HREAL511,loan,,USD,,FMO parallel lender; individual amount not stated.
+wba_fin_01HREAL1176,wba_prj_01HREAL1471,wba_org_01HREAL040,loan,,USD,,JICA parallel lender; individual amount not stated.
+wba_fin_01HREAL1177,wba_prj_01HREAL1474,ERC project financing,loan,2300000000,USD,,IFC estimates total project cost of $3.6bn with $2.3bn debt and $1.3bn equity; lender breakdown not stated.
+wba_fin_01HREAL1178,wba_prj_01HREAL1477,wba_org_01HREAL408,loan,,,,European Investment Bank co-financier; individual amount not stated.
+wba_fin_01HREAL1179,wba_prj_01HREAL1477,wba_org_01HREAL1762,loan,,,,KfW co-financier; individual amount not stated.
+wba_fin_01HREAL1180,wba_prj_01HREAL1477,wba_org_01HREAL097,loan,,,,Agence Française de Développement co-financier; individual amount not stated.
+wba_fin_01HREAL1181,wba_prj_01HREAL1477,wba_org_01HREAL1789,grant,,,,European Commission co-financier; instrument and amount not itemised.
+wba_fin_01HREAL1182,wba_prj_01HREAL1476,wba_org_01HREAL1797,other,5000000000,EGP,,SIS reports total investments of EGP5bn; financing instrument not specified.
+wba_fin_01HREAL1183,wba_prj_01HREAL1468,Egyptian public investment certificates,other,8500000000,USD,,BBC reports the Egyptian public financed the $8.5bn canal through investment certificates in eight days.

@@ -683,3 +683,38 @@ wba_org_01HREAL1760,ILF Consulting Engineers Austria GmbH,private,Owner’s engi
 wba_org_01HREAL1761,Sogea-Satom–Suez International joint venture,jv,Contractor for the Katosi drinking water treatment plant.
 wba_org_01HREAL1762,KfW,dev_bank,German development bank; originally a financier of Muzizi and a funder of the Katosi project.
 wba_org_01HREAL1763,Global Power Generation (GPG),private,Subsidiary of Gas Natural Fenosa (GNF); initially appointed O&M contractor for Achwa 2.
+wba_org_01HREAL1764,Heneghan Peng Architects,private,Irish architectural firm selected in 2003 to design the Grand Egyptian Museum.
+wba_org_01HREAL1765,Ministry of Tourism and Antiquities (Egypt),government_agency,Egyptian ministry commissioning the Grand Egyptian Museum.
+wba_org_01HREAL1766,BESIX,private,Belgian construction group; Grand Egyptian Museum construction contractor in JV with Orascom Construction.
+wba_org_01HREAL1767,ADQ,state_agency,Abu Dhabi sovereign investor leading the Ras El Hekma investment consortium.
+wba_org_01HREAL1768,Suez Canal Authority,state_agency,Egyptian authority managing the Suez Canal and its expansion.
+wba_org_01HREAL1769,Eni,private,Italian energy company; Zohr field operator and partner.
+wba_org_01HREAL1770,Egyptian Natural Gas Holding Company (EGAS),state_agency,Egyptian state gas holding company; Zohr development lease grantor.
+wba_org_01HREAL1771,Egyptian General Petroleum Corporation (EGPC),soe,Egyptian state petroleum company; Zohr partner and ERC feedstock supplier/offtaker.
+wba_org_01HREAL1772,Egyptian Electricity Transmission Company (EETC),soe,"Egyptian transmission utility and offtaker for Kom Ombo, Abydos and Ras Ghareb."
+wba_org_01HREAL1773,European Bank for Reconstruction and Development (EBRD),dev_bank,Multilateral development bank; Kom Ombo financier.
+wba_org_01HREAL1774,Green Climate Fund (GCF),dev_bank,Climate finance fund; Kom Ombo financier.
+wba_org_01HREAL1775,Arab Bank,commercial_lender,Commercial bank; Kom Ombo financier.
+wba_org_01HREAL1776,Arab Petroleum Investments Corporation (APICORP),dev_bank,Multilateral development bank; Kom Ombo equity bridge lender.
+wba_org_01HREAL1777,Abydos Solar Power Company S.A.E.,private,Egyptian special purpose vehicle owned by AMEA Power for the Abydos solar project.
+wba_org_01HREAL1778,New and Renewable Energy Authority (NREA),state_agency,Egyptian renewable energy authority; land lessor for Abydos and owner of Gulf of Suez 1.
+wba_org_01HREAL1779,Ras Ghareb Wind Energy S.A.E.,private,Egyptian joint-stock project company for the 262.5 MW Ras Ghareb wind farm.
+wba_org_01HREAL1780,ENGIE,private,French energy group; 40% shareholder in Ras Ghareb Wind Energy.
+wba_org_01HREAL1781,Eurus Energy Holdings Corporation,private,Japanese renewable energy company; shareholder in Ras Ghareb Wind Energy with Toyota Tsusho.
+wba_org_01HREAL1782,Armed Forces Engineering Authority,government_agency,Egyptian authority owning the Bahr El Baqar wastewater treatment plant.
+wba_org_01HREAL1783,Egyptian Refining Company (ERC),private,Egyptian refinery company behind the Mostorod ERC project.
+wba_org_01HREAL1784,Qalaa Holdings,private,Egyptian investment company leading the ERC project.
+wba_org_01HREAL1785,Cairo Oil Refinery Company (CORC),soe,Egyptian refinery providing feedstock to ERC.
+wba_org_01HREAL1786,GS Engineering & Construction,private,South Korean EPC contractor for ERC in consortium with Mitsui & Co.
+wba_org_01HREAL1787,National Authority for Tunnels (NAT),government_agency,Egyptian authority responsible for Cairo Metro Line 3.
+wba_org_01HREAL1788,Future of Egypt Authority for Sustainable Development,state_agency,Egyptian authority implementing the New Delta project.
+wba_org_01HREAL1789,European Commission,government_agency,European Union institution; co-financier of Gulf of Suez 1.
+wba_org_01HREAL1790,Suez Canal Economic Zone (SCZone),state_agency,Egyptian economic zone authority for Ain Sokhna Port.
+wba_org_01HREAL1791,Ministry of Transport (Egypt),government_agency,Egyptian ministry overseeing Ain Sokhna Port expansion.
+wba_org_01HREAL1792,Hutchison Ports,private,Port operator in the Red Sea Container Terminal 1 consortium at Ain Sokhna.
+wba_org_01HREAL1793,CMA CGM,private,French shipping and terminal group in the Ain Sokhna terminal consortium.
+wba_org_01HREAL1794,COSCO Shipping Ports,private,Chinese port operator in the Ain Sokhna terminal consortium.
+wba_org_01HREAL1795,Hassan Allam Construction,private,Egyptian contractor on the Ain Sokhna Port expansion.
+wba_org_01HREAL1796,Holcim,private,Building materials company supplying low-carbon cement and concrete for Ain Sokhna Port.
+wba_org_01HREAL1797,Government of Egypt,government_agency,Egyptian state counterparty for Ras El Hekma and other projects.
+wba_org_01HREAL1798,Egyptian Company for Prestressed Concrete (ECPC),private,Egyptian precast concrete producer; sole tunnel-segment supplier for Cairo Metro Line 3.

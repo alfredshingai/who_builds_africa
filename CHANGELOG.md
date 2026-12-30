@@ -8,6 +8,14 @@ All notable changes - follow Keep a Changelog + SemVer for schema, CalVer for da
 ### Changed
 - UI: compact sticky header (downloads moved to the sidebar Downloads card); project details are a slide-over panel on desktop (bottom sheet retained on mobile) with sticky Prev/Next, Zoom, and Copy-link toolbar and a metadata table; search is debounced and matches country names; Organizations view links show project names; Analytics charts labelled dataset-wide (they ignore Map filters).
 
+## [v0.9.29] - 2026-12-30
+### Added
+- Data: 426 to 439 projects (+13) from the Egypt review: Grand Egyptian Museum, Ras El Hekma, New Suez Canal expansion, Zohr gas field, Kom Ombo Solar PV, Abydos Solar PV, Ras Ghareb Wind Farm, Bahr El Baqar Wastewater Treatment Plant, Egyptian Refining Company (ERC) Mostorod Refinery, Cairo Metro Line 3, New Delta Project, Gulf of Suez 1 Wind Farm and Ain Sokhna Port Expansion. Added 35 organisations, 37 sources, 133 claims, 17 contracts, 66 participation records, 17 financing records, 21 events, 13 locations, 28 dates, 21 aliases, 35 organisation-country links, 5 organisation relations and 13 history rows; conflicting costs, capacities, dates, lenders and statuses are retained in separate claims and notes. Validate and duplicate checks: 0 errors, 5 advisory similarity warnings (pre-existing Uganda pairs).
+- Country review: Egypt completed (20 projects) under `COUNTRY_ROADMAP.md`; next up Morocco.
+- App: banner 439 REAL PROJECTS; fetches `/data/releases/v0.9.29/...`
+- Docs/API: current release links and row counts updated to v0.9.29; sitemap updated.
+- Releases: v0.9.29 snapshot (439 projects, 719 organisations, 704 sources, 1,551 claims).
+
 ## [v0.9.28] - 2026-12-24
 ### Added
 - Data: 413 to 426 projects (+13) from the Uganda review: Achwa 1 Hydropower Project, Achwa 2 Hydropower Project, Entebbe International Airport Upgrade and Expansion (Phase 1), Kabalega International Airport, Kampala Flyover Construction and Road Upgrading Project, Busega–Mpigi Expressway, Katosi Drinking Water Treatment Plant, Kabulasoke Solar Power Plant, Uganda Refinery Project (Kabaale), Kampala–Jinja Expressway, Muzizi Hydropower Project, Nalubaale–Kiira Hydropower Rehabilitation and Hoima–Kaiso–Tonya Road. Added 19 organisations, 28 sources, 117 claims, 11 contracts, 47 participation records, 12 financing records, 23 events, 13 locations, 30 dates, 12 aliases, 13 organisation-country links, 1 organisation relation and 13 history rows; conflicting costs, capacities, dates, lenders and statuses are retained in separate claims and notes. Validate and duplicate checks: 0 errors, 5 advisory similarity warnings; two reviewed distinct-project pairs added to the duplicate allowlist.

@@ -902,3 +902,69 @@ wba_par_01HREAL1919,wba_prj_01HREAL1464,,wba_org_01HREAL094,manager,wba_date_01H
 wba_par_01HREAL1920,wba_prj_01HREAL1464,,wba_org_01HREAL282,manager,wba_date_01HREAL1865,,,MoFPED is a main public counterpart.
 wba_par_01HREAL1921,wba_prj_01HREAL1465,wba_ctr_01HREAL1434,wba_org_01HREAL059,developer,wba_date_01HREAL103,,,UNRA is the road authority; project was fully government-funded.
 wba_par_01HREAL1922,wba_prj_01HREAL1465,wba_ctr_01HREAL1434,wba_org_01HREAL1759,contractor,wba_date_01HREAL103,,,Kolin Construction Ltd constructed the road in 2011–2014.
+wba_par_01HREAL1923,wba_prj_01HREAL1466,wba_ctr_01HREAL1435,wba_org_01HREAL1765,manager,,,,Ministry of Tourism and Antiquities commissioned the museum.
+wba_par_01HREAL1924,wba_prj_01HREAL1466,wba_ctr_01HREAL1435,wba_org_01HREAL1766,contractor,,,,BESIX delivered the museum in joint venture with Orascom Construction.
+wba_par_01HREAL1925,wba_prj_01HREAL1466,wba_ctr_01HREAL1435,wba_org_01HREAL251,jv,,,,Orascom Construction was BESIX's joint-venture partner on the museum.
+wba_par_01HREAL1926,wba_prj_01HREAL1466,,wba_org_01HREAL1764,architect,,,,Heneghan Peng was selected in 2003 to design the museum.
+wba_par_01HREAL1927,wba_prj_01HREAL1467,wba_ctr_01HREAL1436,wba_org_01HREAL1797,manager,,,,Government of Egypt counterparty for the Ras El Hekma investment agreement.
+wba_par_01HREAL1928,wba_prj_01HREAL1467,wba_ctr_01HREAL1436,wba_org_01HREAL1767,sponsor,,,,ADQ leads the $35bn Ras El Hekma investment.
+wba_par_01HREAL1929,wba_prj_01HREAL1468,wba_ctr_01HREAL1437,wba_org_01HREAL1768,manager,,,,Suez Canal Authority manages the canal and expansion.
+wba_par_01HREAL1930,wba_prj_01HREAL1469,wba_ctr_01HREAL1438,wba_org_01HREAL1770,manager,,,,EGAS granted the Zohr development lease.
+wba_par_01HREAL1931,wba_prj_01HREAL1469,wba_ctr_01HREAL1438,wba_org_01HREAL1769,developer,,,,Eni is Zohr operator with a 50% contractor-share stake.
+wba_par_01HREAL1932,wba_prj_01HREAL1469,,wba_org_01HREAL1771,consortium_member,,,,EGPC jointly holds Zohr operator Petrobel with Eni.
+wba_par_01HREAL1933,wba_prj_01HREAL1470,wba_ctr_01HREAL1439,wba_org_01HREAL1772,manager,,,,EETC is the Kom Ombo offtaker under the PPA.
+wba_par_01HREAL1934,wba_prj_01HREAL1470,wba_ctr_01HREAL1439,wba_org_01HREAL081,developer,,,,ACWA Power owns 100% of the Kom Ombo project company.
+wba_par_01HREAL1935,wba_prj_01HREAL1470,wba_ctr_01HREAL1439,wba_org_01HREAL1773,financier,,,,EBRD senior loan and equity bridge lender.
+wba_par_01HREAL1936,wba_prj_01HREAL1470,wba_ctr_01HREAL1439,wba_org_01HREAL334,financier,,,,OPEC Fund senior lender.
+wba_par_01HREAL1937,wba_prj_01HREAL1470,wba_ctr_01HREAL1439,wba_org_01HREAL038,financier,,,,AfDB senior lender.
+wba_par_01HREAL1938,wba_prj_01HREAL1470,wba_ctr_01HREAL1439,wba_org_01HREAL1774,financier,,,,Green Climate Fund senior lender.
+wba_par_01HREAL1939,wba_prj_01HREAL1470,wba_ctr_01HREAL1439,wba_org_01HREAL1775,financier,,,,Arab Bank senior lender.
+wba_par_01HREAL1940,wba_prj_01HREAL1470,wba_ctr_01HREAL1439,wba_org_01HREAL1776,financier,,,,APICORP equity bridge lender.
+wba_par_01HREAL1941,wba_prj_01HREAL1471,wba_ctr_01HREAL1440,wba_org_01HREAL1772,manager,,,,EETC is the Abydos offtaker under the 25-year PPA.
+wba_par_01HREAL1942,wba_prj_01HREAL1471,wba_ctr_01HREAL1440,wba_org_01HREAL1777,developer,,,,Abydos Solar Power Company is the project SPV.
+wba_par_01HREAL1943,wba_prj_01HREAL1471,,wba_org_01HREAL349,sponsor,,,,AMEA Power owns Abydos Solar Power Company through Al-Nowais Investments.
+wba_par_01HREAL1944,wba_prj_01HREAL1471,,wba_org_01HREAL1778,manager,,,,NREA leases the 10 km² government land to the project.
+wba_par_01HREAL1945,wba_prj_01HREAL1471,wba_ctr_01HREAL1440,wba_org_01HREAL426,financier,,,,IFC proposed up to $100m from its own account.
+wba_par_01HREAL1946,wba_prj_01HREAL1471,wba_ctr_01HREAL1440,wba_org_01HREAL511,financier,,,,FMO is a parallel lender and proposed a BESS extension loan.
+wba_par_01HREAL1947,wba_prj_01HREAL1471,wba_ctr_01HREAL1440,wba_org_01HREAL040,financier,,,,JICA is a project financier.
+wba_par_01HREAL1948,wba_prj_01HREAL1472,wba_ctr_01HREAL1441,wba_org_01HREAL1772,manager,,,,EETC is the Ras Ghareb offtaker.
+wba_par_01HREAL1949,wba_prj_01HREAL1472,wba_ctr_01HREAL1441,wba_org_01HREAL1779,developer,,,,"RGWE develops, builds, owns and operates the wind farm."
+wba_par_01HREAL1950,wba_prj_01HREAL1472,wba_ctr_01HREAL1441,wba_org_01HREAL1780,sponsor,,,40,ENGIE holds 40% of RGWE.
+wba_par_01HREAL1951,wba_prj_01HREAL1472,wba_ctr_01HREAL1441,wba_org_01HREAL292,consortium_member,,,,Toyota Tsusho jointly holds 40% with Eurus Energy.
+wba_par_01HREAL1952,wba_prj_01HREAL1472,wba_ctr_01HREAL1441,wba_org_01HREAL1781,consortium_member,,,,Eurus Energy jointly holds 40% with Toyota Tsusho.
+wba_par_01HREAL1953,wba_prj_01HREAL1472,wba_ctr_01HREAL1442,wba_org_01HREAL251,contractor,,,,Orascom was EPC contractor for civil works and electrical systems.
+wba_par_01HREAL1954,wba_prj_01HREAL1472,wba_ctr_01HREAL1441,wba_org_01HREAL251,consortium_member,,,20,Orascom Construction owns 20% of RGWE.
+wba_par_01HREAL1955,wba_prj_01HREAL1472,,wba_org_01HREAL655,supplier,,,,Siemens Gamesa supplied 125 turbines and 15-year maintenance.
+wba_par_01HREAL1956,wba_prj_01HREAL1473,wba_ctr_01HREAL1443,wba_org_01HREAL1782,manager,,,,Armed Forces Engineering Authority owns the plant.
+wba_par_01HREAL1957,wba_prj_01HREAL1473,wba_ctr_01HREAL1443,wba_org_01HREAL047,contractor,,,,Arab Contractors built the plant in joint venture with Orascom.
+wba_par_01HREAL1958,wba_prj_01HREAL1473,wba_ctr_01HREAL1443,wba_org_01HREAL251,contractor,,,,Orascom Construction built the plant in joint venture with Arab Contractors.
+wba_par_01HREAL1959,wba_prj_01HREAL1473,wba_ctr_01HREAL1444,wba_org_01HREAL251,operator,,,,Orascom began a ten-year O&M contract in December 2021.
+wba_par_01HREAL1960,wba_prj_01HREAL1474,wba_ctr_01HREAL1445,wba_org_01HREAL1783,developer,,,,ERC is the project company and refinery owner.
+wba_par_01HREAL1961,wba_prj_01HREAL1474,wba_ctr_01HREAL1445,wba_org_01HREAL1784,sponsor,,,,Qalaa Holdings led the ERC project and investor group.
+wba_par_01HREAL1962,wba_prj_01HREAL1474,,wba_org_01HREAL1771,sponsor,,,15,EGPC owns 15% of ERC and is the 25-year offtaker.
+wba_par_01HREAL1963,wba_prj_01HREAL1474,,wba_org_01HREAL1785,supplier,,,,Cairo Oil Refinery Company supplies fuel-oil feedstock.
+wba_par_01HREAL1964,wba_prj_01HREAL1474,wba_ctr_01HREAL1445,wba_org_01HREAL1786,contractor,,,,GS Engineering & Construction was EPC contractor in consortium with Mitsui.
+wba_par_01HREAL1965,wba_prj_01HREAL1474,wba_ctr_01HREAL1445,wba_org_01HREAL075,contractor,,,,Mitsui & Co. was EPC contractor in consortium with GS Engineering & Construction.
+wba_par_01HREAL1966,wba_prj_01HREAL1474,,wba_org_01HREAL426,financier,,,,IFC disclosed the ERC project financing structure.
+wba_par_01HREAL1967,wba_prj_01HREAL1475,wba_ctr_01HREAL1447,wba_org_01HREAL1787,manager,,,,National Authority for Tunnels is responsible for Cairo Metro Line 3.
+wba_par_01HREAL1968,wba_prj_01HREAL1475,wba_ctr_01HREAL1447,wba_org_01HREAL161,contractor,,,,VINCI led the Phase 1 civil engineering consortium.
+wba_par_01HREAL1969,wba_prj_01HREAL1475,wba_ctr_01HREAL1447,wba_org_01HREAL086,contractor,,,,Bouygues Travaux Publics was a Phase 1 consortium member.
+wba_par_01HREAL1970,wba_prj_01HREAL1475,wba_ctr_01HREAL1447,wba_org_01HREAL251,contractor,,,,Orascom was a Phase 1 consortium member.
+wba_par_01HREAL1971,wba_prj_01HREAL1475,wba_ctr_01HREAL1447,wba_org_01HREAL047,contractor,,,,Arab Contractors was a Phase 1 consortium member.
+wba_par_01HREAL1972,wba_prj_01HREAL1475,,wba_org_01HREAL1798,supplier,,,,ECPC was sole tunnel-segment producer for all 21 underground stations.
+wba_par_01HREAL1973,wba_prj_01HREAL1476,wba_ctr_01HREAL1448,wba_org_01HREAL1788,manager,,,,Future of Egypt Authority implements the New Delta project.
+wba_par_01HREAL1974,wba_prj_01HREAL1476,wba_ctr_01HREAL1448,wba_org_01HREAL1797,financier,,,,SIS reports EGP5bn of total investments in the cultivated area.
+wba_par_01HREAL1975,wba_prj_01HREAL1477,wba_ctr_01HREAL1449,wba_org_01HREAL1778,manager,,,,NREA owns the Gulf of Suez 1 wind farm.
+wba_par_01HREAL1976,wba_prj_01HREAL1477,wba_ctr_01HREAL1449,wba_org_01HREAL012,contractor,,,,Vestas supplied and installed 70 turbines and managed EPC works.
+wba_par_01HREAL1977,wba_prj_01HREAL1477,wba_ctr_01HREAL1449,wba_org_01HREAL408,financier,,,,European Investment Bank co-financier.
+wba_par_01HREAL1978,wba_prj_01HREAL1477,wba_ctr_01HREAL1449,wba_org_01HREAL1762,financier,,,,KfW co-financier.
+wba_par_01HREAL1979,wba_prj_01HREAL1477,wba_ctr_01HREAL1449,wba_org_01HREAL097,financier,,,,Agence Française de Développement co-financier.
+wba_par_01HREAL1980,wba_prj_01HREAL1477,wba_ctr_01HREAL1449,wba_org_01HREAL1789,financier,,,,European Commission co-financier.
+wba_par_01HREAL1981,wba_prj_01HREAL1478,wba_ctr_01HREAL1450,wba_org_01HREAL1790,manager,,,,SCZone is the port authority for Ain Sokhna.
+wba_par_01HREAL1982,wba_prj_01HREAL1478,wba_ctr_01HREAL1450,wba_org_01HREAL1791,manager,,,,Ministry of Transport oversees the port expansion.
+wba_par_01HREAL1983,wba_prj_01HREAL1478,wba_ctr_01HREAL1450,wba_org_01HREAL1795,contractor,,,,Hassan Allam Construction worked on the expansion.
+wba_par_01HREAL1984,wba_prj_01HREAL1478,wba_ctr_01HREAL1450,wba_org_01HREAL047,contractor,,,,The Arab Contractors worked on the expansion.
+wba_par_01HREAL1985,wba_prj_01HREAL1478,wba_ctr_01HREAL1450,wba_org_01HREAL1796,supplier,,,,Holcim supplied low-carbon cement and concrete.
+wba_par_01HREAL1986,wba_prj_01HREAL1478,wba_ctr_01HREAL1451,wba_org_01HREAL1792,operator,,,,Hutchison Ports is in the Terminal 1 operating consortium.
+wba_par_01HREAL1987,wba_prj_01HREAL1478,wba_ctr_01HREAL1451,wba_org_01HREAL1793,operator,,,,CMA CGM is in the Terminal 1 operating consortium.
+wba_par_01HREAL1988,wba_prj_01HREAL1478,wba_ctr_01HREAL1451,wba_org_01HREAL1794,operator,,,,COSCO Shipping is in the Terminal 1 operating consortium.
