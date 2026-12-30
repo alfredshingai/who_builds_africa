@@ -179,3 +179,28 @@ wba_fin_01HREAL1180,wba_prj_01HREAL1477,wba_org_01HREAL097,loan,,,,Agence Franç
 wba_fin_01HREAL1181,wba_prj_01HREAL1477,wba_org_01HREAL1789,grant,,,,European Commission co-financier; instrument and amount not itemised.
 wba_fin_01HREAL1182,wba_prj_01HREAL1476,wba_org_01HREAL1797,other,5000000000,EGP,,SIS reports total investments of EGP5bn; financing instrument not specified.
 wba_fin_01HREAL1183,wba_prj_01HREAL1468,Egyptian public investment certificates,other,8500000000,USD,,BBC reports the Egyptian public financed the $8.5bn canal through investment certificates in eight days.
+wba_fin_01HREAL1184,wba_prj_01HREAL1480,wba_org_01HREAL1773,loan,,,,EBRD provided the main long-term debt; individual amount not stated.
+wba_fin_01HREAL1185,wba_prj_01HREAL1480,wba_org_01HREAL1804,loan,,,,Clean Technology Fund co-financed the Khalladi debt; individual amount not stated.
+wba_fin_01HREAL1186,wba_prj_01HREAL1480,wba_org_01HREAL1805,loan,,,,BMCE Bank of Africa co-financed the Khalladi debt; individual amount not stated.
+wba_fin_01HREAL1187,wba_prj_01HREAL1481,Consortium of three Moroccan banks,loan,,,,Tarfaya debt was provided by a consortium of three Moroccan banks; lender names and amount not stated.
+wba_fin_01HREAL1188,wba_prj_01HREAL1482,wba_org_01HREAL1762,loan,200000000,EUR,,"KfW provided EUR 200m of subsidised loans for two wind farms, including Jbel Lahdid."
+wba_fin_01HREAL1189,wba_prj_01HREAL1482,wba_org_01HREAL408,loan,200000000,EUR,,"EIB provided a EUR 200m loan for the two wind farms, including Jbel Lahdid."
+wba_fin_01HREAL1190,wba_prj_01HREAL1482,wba_org_01HREAL478,grant,15000000,EUR,,"European Union provided a EUR 15m grant for the two wind farms, including Jbel Lahdid."
+wba_fin_01HREAL1191,wba_prj_01HREAL1483,wba_org_01HREAL1809,loan,,,,JBIC is a Taza wind farm financier; individual amount not stated.
+wba_fin_01HREAL1192,wba_prj_01HREAL1483,wba_org_01HREAL1810,guarantee,,,,NEXI is a Taza wind farm financing provider; individual amount not stated.
+wba_fin_01HREAL1193,wba_prj_01HREAL1483,wba_org_01HREAL1811,loan,,,,SMBC is a Taza wind farm financier; individual amount not stated.
+wba_fin_01HREAL1194,wba_prj_01HREAL1483,wba_org_01HREAL1812,loan,,,,MUFG Bank is a Taza wind farm financier; individual amount not stated.
+wba_fin_01HREAL1195,wba_prj_01HREAL1483,wba_org_01HREAL1805,loan,,,,Bank of Africa is a Taza wind farm financier; individual amount not stated.
+wba_fin_01HREAL1196,wba_prj_01HREAL1485,wba_org_01HREAL1818,loan,,EUR,,ICO channels FIEM financing; individual amount not stated.
+wba_fin_01HREAL1197,wba_prj_01HREAL1485,wba_org_01HREAL1819,loan,,EUR,,Société Générale is a Casablanca desalination lender with Cesce cover; individual amount not stated.
+wba_fin_01HREAL1198,wba_prj_01HREAL1485,wba_org_01HREAL1824,guarantee,,EUR,,Cesce provides cover for Société Générale through its Green Investment Policy; amount not stated.
+wba_fin_01HREAL1199,wba_prj_01HREAL1485,wba_org_01HREAL1820,loan,,EUR,,Attijariwafa Bank is a Casablanca desalination lender; individual amount not stated.
+wba_fin_01HREAL1200,wba_prj_01HREAL1485,wba_org_01HREAL1821,loan,,EUR,,Banque Centrale Populaire is a Casablanca desalination lender; individual amount not stated.
+wba_fin_01HREAL1201,wba_prj_01HREAL1485,wba_org_01HREAL1805,loan,,EUR,,Bank of Africa is a Casablanca desalination lender; individual amount not stated.
+wba_fin_01HREAL1202,wba_prj_01HREAL1485,wba_org_01HREAL1822,loan,,EUR,,Caixa is a Casablanca desalination lender; individual amount not stated.
+wba_fin_01HREAL1203,wba_prj_01HREAL1485,wba_org_01HREAL1823,loan,,EUR,,COFIDES is a Casablanca desalination lender; individual amount not stated.
+wba_fin_01HREAL1204,wba_prj_01HREAL1488,wba_org_01HREAL003,export_credit,299880000,USD,,China Eximbank preferential buyer's credit for the 318 MW Jerada coal plant.
+wba_fin_01HREAL1205,wba_prj_01HREAL1489,wba_org_01HREAL1842,grant,43200000,USD,,"GEF reports a $43.2m grant alongside AfDB, ICO and ONEE funding; GEF also cites about $43m."
+wba_fin_01HREAL1206,wba_prj_01HREAL1489,wba_org_01HREAL038,loan,,,,AfDB is reported as a financier; instrument and amount not itemised.
+wba_fin_01HREAL1207,wba_prj_01HREAL1489,wba_org_01HREAL1818,loan,,,,ICO is reported as a financier; instrument and amount not itemised.
+wba_fin_01HREAL1208,wba_prj_01HREAL1489,wba_org_01HREAL452,loan,,,,World Bank partnership reported via GEF; instrument and amount not itemised.

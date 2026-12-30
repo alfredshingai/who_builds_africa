@@ -968,3 +968,90 @@ wba_par_01HREAL1985,wba_prj_01HREAL1478,wba_ctr_01HREAL1450,wba_org_01HREAL1796,
 wba_par_01HREAL1986,wba_prj_01HREAL1478,wba_ctr_01HREAL1451,wba_org_01HREAL1792,operator,,,,Hutchison Ports is in the Terminal 1 operating consortium.
 wba_par_01HREAL1987,wba_prj_01HREAL1478,wba_ctr_01HREAL1451,wba_org_01HREAL1793,operator,,,,CMA CGM is in the Terminal 1 operating consortium.
 wba_par_01HREAL1988,wba_prj_01HREAL1478,wba_ctr_01HREAL1451,wba_org_01HREAL1794,operator,,,,COSCO Shipping is in the Terminal 1 operating consortium.
+wba_par_01HREAL1989,wba_prj_01HREAL1479,wba_ctr_01HREAL1452,wba_org_01HREAL082,manager,,,,MASEN selected the consortium and is the public counterparty for Noor Midelt I.
+wba_par_01HREAL1990,wba_prj_01HREAL1479,,wba_org_01HREAL154,developer,,,,EDF Renewables leads the successful Noor Midelt I consortium.
+wba_par_01HREAL1991,wba_prj_01HREAL1479,,wba_org_01HREAL236,sponsor,,,,Masdar is a consortium member for Noor Midelt I.
+wba_par_01HREAL1992,wba_prj_01HREAL1479,,wba_org_01HREAL1801,sponsor,,,,Green of Africa is a consortium member for Noor Midelt I.
+wba_par_01HREAL1993,wba_prj_01HREAL1479,wba_ctr_01HREAL1452,wba_org_01HREAL639,contractor,,,,China Energy Engineering Corporation signed the Noor Midelt I EPC contract on 27 August 2026.
+wba_par_01HREAL1994,wba_prj_01HREAL1480,,wba_org_01HREAL081,developer,,,,ACWA Power developed the Khalladi wind farm.
+wba_par_01HREAL1995,wba_prj_01HREAL1480,,wba_org_01HREAL1802,sponsor,,,25,ARIF owns 25% of ACWA Power Khalladi.
+wba_par_01HREAL1996,wba_prj_01HREAL1480,,wba_org_01HREAL1803,manager,,,,Infra Invest manages the Argan Infrastructure Fund.
+wba_par_01HREAL1997,wba_prj_01HREAL1480,,wba_org_01HREAL1773,financier,,,,EBRD provided the main long-term debt for Khalladi.
+wba_par_01HREAL1998,wba_prj_01HREAL1480,,wba_org_01HREAL1804,financier,,,,Clean Technology Fund co-financed Khalladi alongside EBRD.
+wba_par_01HREAL1999,wba_prj_01HREAL1480,,wba_org_01HREAL1805,financier,,,,BMCE Bank of Africa co-financed Khalladi.
+wba_par_01HREAL2000,wba_prj_01HREAL1480,wba_ctr_01HREAL1453,wba_org_01HREAL012,supplier,,,,Vestas supplied the 40 turbines and provides production and maintenance.
+wba_par_01HREAL2001,wba_prj_01HREAL1481,wba_ctr_01HREAL1454,wba_org_01HREAL1800,manager,,,,ONEE is the offtaker under the 20-year Tarfaya PPA.
+wba_par_01HREAL2002,wba_prj_01HREAL1481,wba_ctr_01HREAL1454,wba_org_01HREAL1806,developer,,,,TAREC built and operates the Tarfaya wind farm under the BOOT PPA.
+wba_par_01HREAL2003,wba_prj_01HREAL1481,wba_ctr_01HREAL1454,wba_org_01HREAL1780,sponsor,,,50,ENGIE owns 50% of TAREC.
+wba_par_01HREAL2004,wba_prj_01HREAL1481,wba_ctr_01HREAL1454,wba_org_01HREAL1799,sponsor,,,50,Nareva owns 50% of TAREC.
+wba_par_01HREAL2005,wba_prj_01HREAL1482,wba_ctr_01HREAL1455,wba_org_01HREAL1800,manager,,,,ONEE is the project organiser for Jbel Lahdid.
+wba_par_01HREAL2006,wba_prj_01HREAL1482,wba_ctr_01HREAL1455,wba_org_01HREAL082,manager,,,,MASEN signed the Jbel Lahdid project contracts with ONEE and the developers.
+wba_par_01HREAL2007,wba_prj_01HREAL1482,wba_ctr_01HREAL1455,wba_org_01HREAL1799,developer,,,,Nareva is a private developer in the Nareva-Enel Green Power group.
+wba_par_01HREAL2008,wba_prj_01HREAL1482,wba_ctr_01HREAL1455,wba_org_01HREAL1807,developer,,,,Enel Green Power is a private developer in the Nareva-Enel Green Power group.
+wba_par_01HREAL2009,wba_prj_01HREAL1482,,wba_org_01HREAL655,contractor,,,,Siemens Gamesa built the 54 Jbel Lahdid turbines.
+wba_par_01HREAL2010,wba_prj_01HREAL1482,,wba_org_01HREAL1762,financier,,,,KfW provided EUR 200m and led the international financing.
+wba_par_01HREAL2011,wba_prj_01HREAL1482,,wba_org_01HREAL408,financier,,,,EIB provided a EUR 200m loan for the two wind farms.
+wba_par_01HREAL2012,wba_prj_01HREAL1482,,wba_org_01HREAL478,financier,,,,European Union provided a EUR 15m grant for the two wind farms.
+wba_par_01HREAL2013,wba_prj_01HREAL1483,wba_ctr_01HREAL1456,wba_org_01HREAL1800,manager,,,,ONEE is a counterparty to the 20-year Taza PPA.
+wba_par_01HREAL2014,wba_prj_01HREAL1483,wba_ctr_01HREAL1456,wba_org_01HREAL082,manager,,,,MASEN is a counterparty to the 20-year Taza PPA.
+wba_par_01HREAL2015,wba_prj_01HREAL1483,wba_ctr_01HREAL1456,wba_org_01HREAL154,sponsor,,,60,EDF Renewables represents 60% of the private interests in Taza.
+wba_par_01HREAL2016,wba_prj_01HREAL1483,wba_ctr_01HREAL1456,wba_org_01HREAL075,sponsor,,,40,Mitsui & Co. represents 40% of the private interests in Taza.
+wba_par_01HREAL2017,wba_prj_01HREAL1483,,wba_org_01HREAL1808,sponsor,,,,Hassan II Fund could take part in the Moroccan public stake of up to 35%.
+wba_par_01HREAL2018,wba_prj_01HREAL1483,,wba_org_01HREAL1809,financier,,,,JBIC is a Taza wind farm financier.
+wba_par_01HREAL2019,wba_prj_01HREAL1483,,wba_org_01HREAL1810,financier,,,,NEXI is a Taza wind farm financing provider.
+wba_par_01HREAL2020,wba_prj_01HREAL1483,,wba_org_01HREAL1811,financier,,,,SMBC is a Taza wind farm financier.
+wba_par_01HREAL2021,wba_prj_01HREAL1483,,wba_org_01HREAL1812,financier,,,,MUFG Bank is a Taza wind farm financier.
+wba_par_01HREAL2022,wba_prj_01HREAL1483,,wba_org_01HREAL1805,financier,,,,Bank of Africa is a Taza wind farm financier.
+wba_par_01HREAL2023,wba_prj_01HREAL1484,wba_ctr_01HREAL1457,wba_org_01HREAL1800,manager,,,,ONEE is the public counterparty for the Agadir desalination PPP.
+wba_par_01HREAL2024,wba_prj_01HREAL1484,wba_ctr_01HREAL1457,wba_org_01HREAL1814,manager,,,,The Ministry of Agriculture is the public counterparty for the Agadir desalination PPP.
+wba_par_01HREAL2025,wba_prj_01HREAL1484,wba_ctr_01HREAL1457,wba_org_01HREAL1813,developer,,,,Coxabengoa was awarded the 30-year Agadir PPP in 2017.
+wba_par_01HREAL2026,wba_prj_01HREAL1484,wba_ctr_01HREAL1457,wba_org_01HREAL1813,contractor,,,,"Coxabengoa is responsible for design, construction, financing and operation."
+wba_par_01HREAL2027,wba_prj_01HREAL1484,wba_ctr_01HREAL1457,wba_org_01HREAL1813,operator,,,,Coxabengoa operates the Agadir plant over the 30-year PPP.
+wba_par_01HREAL2028,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1800,manager,,,,ONEE is the public counterparty for the Casablanca desalination PPP.
+wba_par_01HREAL2029,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1815,developer,,,,Al Baidaa Desalination Company is the Casablanca project company.
+wba_par_01HREAL2030,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1816,sponsor,,,50,ACCIONA owns 50% of Al Baidaa Desalination Company.
+wba_par_01HREAL2031,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1816,contractor,,,,ACCIONA is responsible for construction of the Casablanca plant.
+wba_par_01HREAL2032,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1816,operator,,,,ACCIONA is responsible for operation and maintenance for 27 years.
+wba_par_01HREAL2033,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1801,sponsor,,,45,Green of Africa owns 45% of Al Baidaa Desalination Company.
+wba_par_01HREAL2034,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1817,sponsor,,,5,AfriquiaGaz owns 5% of Al Baidaa Desalination Company.
+wba_par_01HREAL2035,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1818,financier,,,,ICO channels FIEM financing to the Casablanca desalination plant.
+wba_par_01HREAL2036,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1819,financier,,,,Société Générale is a Casablanca desalination lender.
+wba_par_01HREAL2037,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1824,financier,,,,Cesce provides cover for Société Générale through its Green Investment Policy.
+wba_par_01HREAL2038,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1820,financier,,,,Attijariwafa Bank is a Casablanca desalination lender.
+wba_par_01HREAL2039,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1821,financier,,,,Banque Centrale Populaire is a Casablanca desalination lender.
+wba_par_01HREAL2040,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1805,financier,,,,Bank of Africa is a Casablanca desalination lender.
+wba_par_01HREAL2041,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1822,financier,,,,Caixa is a Casablanca desalination lender.
+wba_par_01HREAL2042,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1823,financier,,,,COFIDES is a Casablanca desalination lender.
+wba_par_01HREAL2043,wba_prj_01HREAL1486,wba_ctr_01HREAL1459,wba_org_01HREAL1825,manager,,,,The Ministry of Equipment and Water is building Dakhla Atlantic Port.
+wba_par_01HREAL2044,wba_prj_01HREAL1486,wba_ctr_01HREAL1459,wba_org_01HREAL326,contractor,,,50,SGTM is a 50% member of the SGTM-SOMAGEC SUD construction joint venture.
+wba_par_01HREAL2045,wba_prj_01HREAL1486,wba_ctr_01HREAL1459,wba_org_01HREAL1827,contractor,,,50,SOMAGEC SUD is a 50% member of the SGTM-SOMAGEC SUD construction joint venture.
+wba_par_01HREAL2046,wba_prj_01HREAL1486,wba_ctr_01HREAL1459,wba_org_01HREAL1828,manager,,,,"Marine Construction Maroc is the project-management vehicle formed by SGTM, SOMAGEC and SOMAGEC SUD."
+wba_par_01HREAL2047,wba_prj_01HREAL1486,,wba_org_01HREAL1829,consultant,,,,SOCOTEC has a reported works-surveillance role on Dakhla Atlantic Port.
+wba_par_01HREAL2048,wba_prj_01HREAL1487,,wba_org_01HREAL1830,manager,,,,ONCF owns and promotes the Kenitra-Marrakech high-speed rail extension.
+wba_par_01HREAL2049,wba_prj_01HREAL1487,wba_ctr_01HREAL1460,wba_org_01HREAL372,contractor,,,,Colas Rail won the Casablanca-section railway works contract in November 2026.
+wba_par_01HREAL2050,wba_prj_01HREAL1487,wba_ctr_01HREAL1461,wba_org_01HREAL125,supplier,,,,Alstom is supplying 18 high-speed trains to ONCF.
+wba_par_01HREAL2051,wba_prj_01HREAL1487,wba_ctr_01HREAL1462,wba_org_01HREAL1831,supplier,,,,CAF is supplying seven 200 km/h intercity trains to ONCF.
+wba_par_01HREAL2052,wba_prj_01HREAL1488,wba_ctr_01HREAL1463,wba_org_01HREAL1800,manager,,,,ONEE is the project owner and EPC counterparty for Jerada.
+wba_par_01HREAL2053,wba_prj_01HREAL1488,wba_ctr_01HREAL1463,wba_org_01HREAL003,financier,,,,China Eximbank provided the $299.88m preferential buyer's credit.
+wba_par_01HREAL2054,wba_prj_01HREAL1488,wba_ctr_01HREAL1463,wba_org_01HREAL592,contractor,,,,SEPCOIII signed the Jerada EPC contract on 25 July 2013.
+wba_par_01HREAL2055,wba_prj_01HREAL1489,wba_ctr_01HREAL1464,wba_org_01HREAL1800,manager,,,,ONEE is the project owner of Ain Beni Mathar.
+wba_par_01HREAL2056,wba_prj_01HREAL1489,,wba_org_01HREAL038,financier,,,,AfDB is reported as an Ain Beni Mathar financier.
+wba_par_01HREAL2057,wba_prj_01HREAL1489,,wba_org_01HREAL1818,financier,,,,ICO is reported as an Ain Beni Mathar financier.
+wba_par_01HREAL2058,wba_prj_01HREAL1489,,wba_org_01HREAL1842,financier,,,,GEF provided a grant for the Ain Beni Mathar ISCC project.
+wba_par_01HREAL2059,wba_prj_01HREAL1489,,wba_org_01HREAL452,financier,,,,GEF supported the project in partnership with the World Bank.
+wba_par_01HREAL2060,wba_prj_01HREAL1489,wba_ctr_01HREAL1464,wba_org_01HREAL125,supplier,,,,Alstom supplied two gas turbines and one steam turbine.
+wba_par_01HREAL2061,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1832,developer,,,,SATT is the project company developing Mohammed VI Tangier Tech City.
+wba_par_01HREAL2062,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1833,sponsor,,,,TMSA is a Tanger Tech partner and framework agreement signatory.
+wba_par_01HREAL2063,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1805,sponsor,,,,Bank of Africa is a Tanger Tech partner and framework agreement signatory.
+wba_par_01HREAL2064,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1834,sponsor,,,,Beijing Zhonglu is a Tanger Tech partner and framework agreement signatory.
+wba_par_01HREAL2065,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL008,sponsor,,,,CCCC is a Tanger Tech partner and framework agreement signatory.
+wba_par_01HREAL2066,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL007,sponsor,,,,CRBC is a Tanger Tech partner and framework agreement signatory.
+wba_par_01HREAL2067,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1835,sponsor,,,,CCCC Investment Company is a Tanger Tech partner and framework agreement signatory.
+wba_par_01HREAL2068,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1836,manager,,,,The Ministry of Industry and Trade signed the Tanger Tech framework agreement.
+wba_par_01HREAL2069,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1837,manager,,,,The Ministry of Economy and Finance signed the Tanger Tech framework agreement.
+wba_par_01HREAL2070,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1825,manager,,,,The Ministry of Equipment and Water signed the Tanger Tech framework agreement.
+wba_par_01HREAL2071,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1839,manager,,,,The Wilaya of Tangier-Tétouan-Al Hoceima signed the Tanger Tech framework agreement.
+wba_par_01HREAL2072,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1838,manager,,,,The Tangier-Tétouan-Al Hoceima Regional Council signed the Tanger Tech framework agreement.
+wba_par_01HREAL2073,wba_prj_01HREAL1491,wba_ctr_01HREAL1466,wba_org_01HREAL1841,manager,,,,The Government of Morocco is the public counterparty for the Rabat desalination partnership.
+wba_par_01HREAL2074,wba_prj_01HREAL1491,wba_ctr_01HREAL1466,wba_org_01HREAL1840,developer,,,,Veolia is the exclusive partner to develop the Rabat desalination plant.
+wba_par_01HREAL2075,wba_prj_01HREAL1491,wba_ctr_01HREAL1466,wba_org_01HREAL1840,operator,,,,Veolia will operate the Rabat plant for 35 years.

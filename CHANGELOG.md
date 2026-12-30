@@ -8,6 +8,14 @@ All notable changes - follow Keep a Changelog + SemVer for schema, CalVer for da
 ### Changed
 - UI: compact sticky header (downloads moved to the sidebar Downloads card); project details are a slide-over panel on desktop (bottom sheet retained on mobile) with sticky Prev/Next, Zoom, and Copy-link toolbar and a metadata table; search is debounced and matches country names; Organizations view links show project names; Analytics charts labelled dataset-wide (they ignore Map filters).
 
+## [v0.9.30] - 2026-12-30
+### Added
+- Data: 439 to 452 projects (+13) from the Morocco review: Noor Midelt I Solar Project, Khalladi Wind Farm, Tarfaya Wind Farm, Jbel Lahdid Wind Farm, Taza Wind Farm, Agadir Desalination Plant, Casablanca Desalination Plant, Dakhla Atlantic Port, Kenitra-Marrakech High-Speed Rail Extension, Jerada Coal-Fired Power Plant, Ain Beni Mathar Integrated Solar Combined Cycle Power Plant, Mohammed VI Tangier Tech City and Rabat Desalination Plant. Added 44 organisations, 19 sources, 97 claims, 15 contracts, 87 participation records, 25 financing records, 24 events, 13 locations, 28 dates, 22 aliases, 44 organisation-country links, 6 organisation relations and 13 history rows; conflicting areas, capacities, costs, dates, lenders and statuses are retained in separate claims and notes. Validate and duplicate checks: 0 errors, 8 advisory similarity warnings; four reviewed distinct-project pairs added to the duplicate allowlist.
+- Country review: Morocco completed (20 projects) under `COUNTRY_ROADMAP.md`; next up Tanzania.
+- App: banner 452 REAL PROJECTS; fetches `/data/releases/v0.9.30/...`
+- Docs/API: current release links and row counts updated to v0.9.30; sitemap updated.
+- Releases: v0.9.30 snapshot (452 projects, 763 organisations, 723 sources, 1,648 claims).
+
 ## [v0.9.29] - 2026-12-30
 ### Added
 - Data: 426 to 439 projects (+13) from the Egypt review: Grand Egyptian Museum, Ras El Hekma, New Suez Canal expansion, Zohr gas field, Kom Ombo Solar PV, Abydos Solar PV, Ras Ghareb Wind Farm, Bahr El Baqar Wastewater Treatment Plant, Egyptian Refining Company (ERC) Mostorod Refinery, Cairo Metro Line 3, New Delta Project, Gulf of Suez 1 Wind Farm and Ain Sokhna Port Expansion. Added 35 organisations, 37 sources, 133 claims, 17 contracts, 66 participation records, 17 financing records, 21 events, 13 locations, 28 dates, 21 aliases, 35 organisation-country links, 5 organisation relations and 13 history rows; conflicting costs, capacities, dates, lenders and statuses are retained in separate claims and notes. Validate and duplicate checks: 0 errors, 5 advisory similarity warnings (pre-existing Uganda pairs).

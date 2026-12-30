@@ -2,9 +2,9 @@
 
 One country at a time, in the order below. Tick a country only when its batch meets the definition of done.
 
-- **Progress:** 9 / 54 countries complete
-- **Next up:** 10. Morocco (MAR)
-- **Current data baseline:** v0.9.29 — 439 projects, 54 countries
+- **Progress:** 10 / 54 countries complete
+- **Next up:** 11. Tanzania (TZA)
+- **Current data baseline:** v0.9.30 — 452 projects, 54 countries
 - **Scope:** the 54 countries covered by the live site. `SUN` (Soviet Union, historical aggregate) and `ESH` (Western Sahara, currently 0 projects) are outside the country checklist unless dataset scope changes.
 
 ## Definition of done
@@ -31,11 +31,11 @@ A country can be marked complete when:
 - [x] **07. Senegal (SEN)** — 21 projects — complete (v0.9.27)
 - [x] **08. Uganda (UGA)** — 21 projects — complete (v0.9.28)
 - [x] **09. Egypt (EGY)** — 20 projects — complete (v0.9.29)
+- [x] **10. Morocco (MAR)** — 20 projects — complete (v0.9.30)
 
 ### Priority queue: deepen the largest existing evidence bases
 
 Ordered by current project count, then alphabetically within ties.
-- [ ] **10. Morocco (MAR)** — 7 projects
 - [ ] **11. Tanzania (TZA)** — 7 projects
 
 ### Baseline sweep: remaining countries

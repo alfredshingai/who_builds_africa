@@ -718,3 +718,47 @@ wba_org_01HREAL1795,Hassan Allam Construction,private,Egyptian contractor on the
 wba_org_01HREAL1796,Holcim,private,Building materials company supplying low-carbon cement and concrete for Ain Sokhna Port.
 wba_org_01HREAL1797,Government of Egypt,government_agency,Egyptian state counterparty for Ras El Hekma and other projects.
 wba_org_01HREAL1798,Egyptian Company for Prestressed Concrete (ECPC),private,Egyptian precast concrete producer; sole tunnel-segment supplier for Cairo Metro Line 3.
+wba_org_01HREAL1799,Nareva Holding,private,"Moroccan energy holding; partner in Tarfaya, Jbel Lahdid and the 850 MW wind programme."
+wba_org_01HREAL1800,Office National de l'Électricité et de l'Eau Potable (ONEE),state_agency,"Moroccan national electricity and drinking-water utility; project organiser, offtaker and counterparty across multiple projects."
+wba_org_01HREAL1801,Green of Africa,private,Moroccan independent power producer; consortium member for Noor Midelt I and Casablanca desalination.
+wba_org_01HREAL1802,Argan Infrastructure Fund (ARIF),private,Moroccan infrastructure fund managed by Infra Invest; 25% owner of ACWA Power Khalladi.
+wba_org_01HREAL1803,Infra Invest,private,Moroccan fund manager of the Argan Infrastructure Fund (ARIF).
+wba_org_01HREAL1804,Clean Technology Fund (CTF),dev_bank,Climate finance fund; co-financier of the Khalladi wind farm alongside EBRD.
+wba_org_01HREAL1805,Bank of Africa (BMCE Group),private,"Moroccan bank; Khalladi, Taza and Casablanca financier and a Tanger Tech partner."
+wba_org_01HREAL1806,Tarfaya Energy Company (TAREC),private,"Project company for the 301 MW Tarfaya wind farm, a 50:50 ENGIE-Nareva joint venture."
+wba_org_01HREAL1807,Enel Green Power,private,Italian renewable energy company; partner with Nareva in the 850 MW wind programme and Jbel Lahdid.
+wba_org_01HREAL1808,Hassan II Fund,state_agency,Moroccan public investment fund supporting infrastructure and structuring projects; possible Taza project company shareholder.
+wba_org_01HREAL1809,Japan Bank for International Cooperation (JBIC),export_credit,Japanese policy bank; Taza wind farm financier.
+wba_org_01HREAL1810,Nippon Export and Investment Insurance (NEXI),export_credit,Japanese export credit insurer; Taza wind farm financing provider.
+wba_org_01HREAL1811,Sumitomo Mitsui Banking Corporation (SMBC),commercial_lender,Japanese bank; Taza wind farm financier.
+wba_org_01HREAL1812,MUFG Bank,commercial_lender,Japanese bank; Taza wind farm financier.
+wba_org_01HREAL1813,Coxabengoa,private,"Spanish water and energy company, formerly Abengoa; Agadir desalination PPP developer and operator."
+wba_org_01HREAL1814,"Moroccan Ministry of Agriculture, Maritime Fisheries, Rural Development and Water and Forests",government_agency,Moroccan ministry; PPP counterparty for the Agadir desalination plant.
+wba_org_01HREAL1815,Al Baidaa Desalination Company,private,"Project company for the Casablanca desalination PPP, owned by ACCIONA, Green of Africa and AfriquiaGaz."
+wba_org_01HREAL1816,ACCIONA,private,"Spanish infrastructure and water company; 50% shareholder, construction contractor and O&M operator for Casablanca desalination."
+wba_org_01HREAL1817,AfriquiaGaz,private,Moroccan fuels and gas company; 5% shareholder in Al Baidaa Desalination Company.
+wba_org_01HREAL1818,Instituto de Crédito Oficial (ICO),government_agency,Spanish official credit institute; channel for FIEM financing to Casablanca desalination.
+wba_org_01HREAL1819,Société Générale,commercial_lender,French bank; Casablanca desalination lender with Cesce cover.
+wba_org_01HREAL1820,Attijariwafa Bank,private,Moroccan bank; Casablanca desalination financier.
+wba_org_01HREAL1821,Banque Centrale Populaire,private,Moroccan bank; Casablanca desalination financier.
+wba_org_01HREAL1822,Caixa,private,Spanish banking group; Casablanca desalination financier.
+wba_org_01HREAL1823,COFIDES,government_agency,Spanish development finance institution; Casablanca desalination financier.
+wba_org_01HREAL1824,Cesce (Spanish Export Credit Agency),export_credit,Spanish export credit agency; provides cover for Société Générale on Casablanca desalination.
+wba_org_01HREAL1825,Morocco Ministry of Equipment and Water,government_agency,Moroccan ministry owning Dakhla Atlantic Port and sponsoring national water infrastructure.
+wba_org_01HREAL1826,SOMAGEC,private,Moroccan construction group; parent of SOMAGEC SUD and member of the Dakhla port project-management vehicle.
+wba_org_01HREAL1827,SOMAGEC SUD,private,Moroccan construction company; 50% member of the SGTM-SOMAGEC SUD Dakhla port joint venture.
+wba_org_01HREAL1828,Marine Construction Maroc,private,"Project-management vehicle formed by SGTM, SOMAGEC and SOMAGEC SUD for Dakhla Atlantic Port."
+wba_org_01HREAL1829,SOCOTEC,private,Construction-control and works-surveillance company; reported Dakhla port surveillance role.
+wba_org_01HREAL1830,Office National des Chemins de Fer (ONCF),state_agency,Moroccan national railway; owner and promoter of the Kenitra-Marrakech high-speed extension.
+wba_org_01HREAL1831,CAF (Construcciones y Auxiliar de Ferrocarriles),private,Spanish rolling-stock manufacturer; supplier of seven intercity trains to ONCF.
+wba_org_01HREAL1832,Tangier Tech Development Company (SATT),jv,"Moroccan project company developing the 2,167 ha Mohammed VI Tangier Tech City."
+wba_org_01HREAL1833,Tanger Med Special Agency (TMSA),state_agency,Moroccan special agency managing the Tanger Med complex; Tanger Tech partner.
+wba_org_01HREAL1834,Beijing Zhonglu Urban Development Corporation,soe,Chinese urban-development company; Tanger Tech framework agreement partner.
+wba_org_01HREAL1835,CCCC Investment Company,soe,Investment arm of China Communications Construction Company; Tanger Tech partner.
+wba_org_01HREAL1836,Morocco Ministry of Industry and Trade,government_agency,Moroccan ministry; Tanger Tech framework agreement signatory.
+wba_org_01HREAL1837,Morocco Ministry of Economy and Finance,government_agency,Moroccan ministry; Tanger Tech framework agreement signatory.
+wba_org_01HREAL1838,Tangier-Tétouan-Al Hoceima Regional Council,government_agency,Regional council; Tanger Tech framework agreement signatory and joint-venture partner.
+wba_org_01HREAL1839,Wilaya of Tangier-Tétouan-Al Hoceima,government_agency,Regional administration; Tanger Tech framework agreement signatory.
+wba_org_01HREAL1840,Veolia,private,"French water, waste and energy group; Rabat desalination partner and 35-year operator."
+wba_org_01HREAL1841,Government of Morocco,government_agency,Moroccan state counterparty for the Rabat desalination strategic partnership.
+wba_org_01HREAL1842,Global Environment Facility (GEF),dev_bank,Multilateral environmental fund; $43.2m grant financier of Ain Beni Mathar ISCC.
