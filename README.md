@@ -106,6 +106,8 @@ See `CITATION.cff` and `data/releases/*/CITATION.md`.
 
 Read `CONTRIBUTING.md`, `DATA_METHODOLOGY.md`, `SOURCING_GUIDE.md`, `REVIEW_POLICY.md`. All public submissions are PR-reviewed before publication. Corrections: see `CORRECTIONS.md`.
 
+Special thanks to [JJTGG (JAYJAYTGG)](https://github.com/JJTGG) for the mobile-first UI/UX improvements.
+
 ### Governance
 
 See `GOVERNANCE.md` - maintainer: @alfredshingai, open to co-maintainers, transparent review, no paid gate.
