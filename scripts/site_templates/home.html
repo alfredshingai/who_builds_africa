@@ -15,124 +15,44 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://whobuildsafrica.pages.dev/">
 <meta property="og:image" content="https://whobuildsafrica.pages.dev/favicon.svg">
-<style>
-:root{--ink:#14201a;--muted:#5b6b62;--bg:#fff;--accent:#0b6b3a;--accent-dark:#084d29;--line:#e3e9e4;--card:#f7faf8;--radius:14px}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;color:var(--ink);background:var(--bg)}
-a{color:var(--accent)}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-header.site{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
-.header-in{display:flex;align-items:center;gap:16px;padding:10px 0;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;font-size:17px;line-height:1.2}
-.brand small{display:block;font-weight:500;font-size:11px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
-nav.main{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;align-items:center}
-nav.main a{color:var(--ink);text-decoration:none;padding:7px 12px;border-radius:8px;font-size:14.5px}
-nav.main a:hover{background:var(--card);color:var(--accent)}
-.btn{display:inline-block;background:var(--accent);color:#fff!important;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:10px;border:1px solid var(--accent)}
-.btn:hover{background:var(--accent-dark)}
-.btn.ghost{background:#fff;color:var(--accent)!important;border-color:var(--line)}
-.btn.ghost:hover{border-color:var(--accent)}
-.hero{padding:56px 0 40px}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
-.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
-h1{font-size:clamp(32px,5vw,52px);line-height:1.08;margin:0 0 18px;letter-spacing:-.01em}
-.hero p.lede{font-size:19px;color:#33473c;margin:0 0 26px;max-width:34em}
-.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}
-.hero-note{font-size:13.5px;color:var(--muted);margin:0}
-.hero-map{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,#f4f8f5,#eef4ef);padding:14px 14px 8px}
-.hero-map svg{width:100%;height:auto;display:block}
-.hero-map figcaption{font-size:12px;color:var(--muted);padding:8px 4px 4px;margin:0}
-.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--card)}
-.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:26px 0;text-align:center}
-.stat b{display:block;font-size:clamp(26px,3.4vw,38px);color:var(--accent);line-height:1.1}
-.stat span{font-size:13.5px;color:var(--muted)}
-section{padding:52px 0}
-section.alt{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-h2{font-size:clamp(24px,3vw,34px);margin:0 0 10px;line-height:1.2}
-.section-lede{color:#3d5245;max-width:44em;margin:0 0 30px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-decoration:none;color:var(--ink);display:block}
-a.card:hover{border-color:var(--accent);box-shadow:0 6px 18px rgba(11,107,58,.10)}
-.card h3{margin:0 0 8px;font-size:17.5px;line-height:1.3}
-.card p{margin:0;color:#41564a;font-size:14.5px}
-.card .meta{font-size:12.5px;color:var(--muted);margin-top:12px}
-.card .go{color:var(--accent);font-weight:600;font-size:14px;margin-top:12px;display:inline-block}
-.badge{display:inline-block;font-size:11.5px;border:1px solid var(--line);border-radius:999px;padding:1px 8px;background:#fff;color:var(--muted);margin:2px 2px 0 0}
-.badge.exact{background:#ecfdf5;color:#065f46;border-color:#a7f3d0}
-.badge.corridor{border-style:dashed}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
-.split p{color:#33473c}
-.view-all{margin-top:22px}
-.dl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.dl-grid .card b.file{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:15px}
-footer.site{border-top:1px solid var(--line);padding:36px 0 28px;color:var(--muted);font-size:14px}
-.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px;margin-bottom:24px}
-footer.site h4{color:var(--ink);margin:0 0 10px;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
-footer.site ul{list-style:none;margin:0;padding:0}
-footer.site li{margin:6px 0}
-footer.site a{color:var(--muted);text-decoration:none}
-footer.site a:hover{color:var(--accent);text-decoration:underline}
-.footer-base{border-top:1px solid var(--line);padding-top:16px;font-size:12.5px;display:flex;gap:14px;flex-wrap:wrap}
-@media(max-width:820px){
-  .hero-grid,.split{grid-template-columns:1fr}
-  .stats-grid{grid-template-columns:repeat(2,1fr)}
-  .footer-grid{grid-template-columns:1fr}
-  .hero{padding:36px 0 28px}
-  nav.main{margin-left:0}
-}
-@media(max-width:640px){
-  .wrap{padding:0 14px}
-  .header-in{gap:8px;padding:8px 0}
-  .brand{font-size:15px}
-  .brand svg{width:28px;height:28px}
-  nav.main{width:100%;flex-wrap:nowrap;overflow-x:auto;gap:2px;padding-bottom:2px;scrollbar-width:none}
-  nav.main::-webkit-scrollbar{display:none}
-  nav.main a{white-space:nowrap;padding:6px 9px;font-size:13px}
-  nav.main a.btn{padding:6px 10px!important}
-  .hero{padding:28px 0 22px}
-  .hero p.lede{font-size:17px}
-  section{padding:40px 0}
-  .card{padding:16px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="/assets/design-system.css">
+<link rel="stylesheet" href="/assets/home.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site">
   <div class="wrap header-in">
     <a class="brand" href="/" aria-label="Africa Contract Footprints — home">
       <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="#0b6b3a"/><circle cx="10" cy="23" r="2.6" fill="#fff"/><circle cx="15" cy="17" r="2.6" fill="#fff" opacity=".85"/><circle cx="20" cy="12" r="2.6" fill="#fff" opacity=".7"/><circle cx="25" cy="8" r="2.6" fill="#fff" opacity=".55"/></svg>
-      <span>Africa Contract Footprints<small>Who builds Africa?</small></span>
+      <span>WHO BUILDS AFRICA?<small>Africa Contract Footprints</small></span>
     </a>
     <nav class="main" aria-label="Main">
-      <a href="#about">What we do</a>
-      <a href="#tools">Explore</a>
+      <a href="/" aria-current="page">Overview</a>
+      <a href="/app/">Explore</a>
+      <a href="/app/#view=countries">Countries</a>
+      <a href="/app/#view=analytics">Research</a>
       <a href="#data">Data</a>
-      <a href="/blog/">Blog</a>
-      <a href="https://github.com/alfredshingai/who_builds_africa">GitHub</a>
-      <a class="btn" style="padding:8px 16px" href="/app/">Start exploring</a>
     </nav>
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
   <div class="wrap hero">
     <div class="hero-grid">
       <div>
-        <p class="eyebrow">Who builds Africa?</p>
-        <h1>The open, source-tracked record of who builds Africa.</h1>
-        <p class="lede">Africa Contract Footprints documents foreign participation in African infrastructure — <strong>financing, designing, constructing, supplying, consulting, operating, maintaining</strong> and joint ventures — project by project, claim by claim. Every claim links to its publisher and a verbatim source quote.</p>
+        <p class="eyebrow">Open infrastructure database</p>
+        <h1>Who builds <span class="accent">Africa?</span></h1>
+        <p class="lede">Explore foreign participation in African infrastructure, project by project. Trace who finances, designs, constructs, supplies or operates each project to its published evidence.</p>
         <div class="hero-ctas">
-          <a class="btn" href="/app/">Start exploring</a>
+          <a class="btn" href="/app/">Explore projects →</a>
           <a class="btn ghost" href="#data">Download the data</a>
         </div>
-        <p class="hero-note">Neutral by design. <em>Map is the interface — the database is the product.</em> Counts describe documented records, not influence or impact.</p>
+        <p class="hero-note">Neutral by design. Every recorded claim links to a source. Counts describe documented records, not influence or impact.</p>
       </div>
       <figure class="hero-map" style="margin:0">
-        __HERO_SVG__
-        <figcaption>Documented projects by country (darker = more records), following the map&rsquo;s filters. Boundaries &copy; Natural Earth (public domain).</figcaption>
+        <div class="map-heading"><div><strong>Documented projects by country</strong><small>Country-level coverage, not project sites</small></div><a href="/app/">Open map →</a></div>
+        <div class="map-illustration">__HERO_SVG__</div>
+        <figcaption>Darker countries have more documented records. Counts describe coverage, not investment or influence. Boundaries &copy; Natural Earth (public domain).</figcaption>
       </figure>
     </div>
   </div>
@@ -142,6 +62,31 @@ footer.site a:hover{color:var(--accent);text-decoration:underline}
       __STATS_CARDS__
     </div>
   </div>
+
+  <section class="alt" id="tools">
+    <div class="wrap">
+      <h2>Explore the database</h2>
+      <p class="section-lede">The map is one view of a single, versioned dataset. Start anywhere — every view works from the same source-tracked records.</p>
+      <div class="cards">
+        <a class="card" href="/app/"><h3>Map</h3><p>Choropleth by project count, precision-aware markers and corridors, hover counts and click-to-zoom countries.</p><span class="go">Open the map →</span></a>
+        <a class="card" href="/app/#view=countries"><h3>Country profiles</h3><p>Sectors, statuses and foreign origins behind each country&rsquo;s total, with one-click filtering back to the map.</p><span class="go">Browse countries →</span></a>
+        <a class="card" href="/app/#view=orgs"><h3>Organizations</h3><p>Who participates where — contractors, financiers, suppliers and consultants across borders, aliases resolved.</p><span class="go">Browse organizations →</span></a>
+        <a class="card" href="/app/#view=quality"><h3>Evidence &amp; quality</h3><p>Coverage, location precision, evidence strength and known limitations.</p><span class="go">Review quality →</span></a>
+        <a class="card" href="/app/#view=analytics"><h3>Analytics</h3><p>Descriptive charts on the documented set, with explicit warnings about what the data cannot tell you.</p><span class="go">See analytics →</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="latest">
+    <div class="wrap">
+      <h2>Latest projects in the database</h2>
+      <p class="section-lede">Newest records first. Open any card to see its organisations, contracts, timeline and evidence.</p>
+      <div class="cards">
+        __LATEST_PROJECTS__
+      </div>
+      <p class="view-all"><a class="btn ghost" href="/app/">View all projects on the map</a></p>
+    </div>
+  </section>
 
   <section id="about">
     <div class="wrap">
@@ -174,34 +119,8 @@ footer.site a:hover{color:var(--accent);text-decoration:underline}
     </div>
   </section>
 
-  <section class="alt" id="tools">
-    <div class="wrap">
-      <h2>Explore the database</h2>
-      <p class="section-lede">The map is one view of a single, versioned dataset. Start anywhere — every view works from the same source-tracked records.</p>
-      <div class="cards">
-        <a class="card" href="/app/"><h3>Map</h3><p>Choropleth by project count, precision-aware markers and corridors, hover counts and click-to-zoom countries.</p><span class="go">Open the map →</span></a>
-        <a class="card" href="/app/#view=countries"><h3>Country profiles</h3><p>Sectors, statuses and foreign origins behind each country&rsquo;s total, with one-click filtering back to the map.</p><span class="go">Browse countries →</span></a>
-        <a class="card" href="/app/#view=orgs"><h3>Organizations</h3><p>Who participates where — contractors, financiers, suppliers and consultants across borders, aliases resolved.</p><span class="go">Browse organizations →</span></a>
-        <a class="card" href="/app/#view=analytics"><h3>Analytics</h3><p>Descriptive charts on the documented set, with explicit warnings about what the data cannot tell you.</p><span class="go">See analytics →</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section id="latest">
-    <div class="wrap">
-      <p class="eyebrow" style="margin-bottom:6px">Recently added</p>
-      <h2>Latest projects in the database</h2>
-      <p class="section-lede">Newest records first. Open any card to see its organisations, contracts, timeline and evidence.</p>
-      <div class="cards">
-        __LATEST_PROJECTS__
-      </div>
-      <p class="view-all"><a class="btn ghost" href="/app/">View all projects on the map</a></p>
-    </div>
-  </section>
-
   <section class="alt" id="writing">
     <div class="wrap">
-      <p class="eyebrow" style="margin-bottom:6px">Writing</p>
       <h2>Latest from the blog</h2>
       <p class="section-lede">Notes on the data, the projects behind the records, and what the evidence does — and does not — show.</p>
       <div class="cards">
@@ -272,31 +191,6 @@ footer.site a:hover{color:var(--accent);text-decoration:underline}
     </div>
   </div>
 </footer>
-<script>
-(function(){
-  document.getElementById('year').textContent = new Date().getFullYear();
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function animate(el){
-    var target = parseInt(el.getAttribute('data-count'), 10);
-    if (isNaN(target)) return;
-    if (reduce) { el.textContent = target.toLocaleString(); return; }
-    var t0 = null;
-    function tick(t){
-      if (!t0) t0 = t;
-      var p = Math.min(1, (t - t0) / 1200);
-      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))).toLocaleString();
-      if (p < 1) requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
-  }
-  var els = document.querySelectorAll('[data-count]');
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){ if (e.isIntersecting) { animate(e.target); io.unobserve(e.target); } });
-    }, {threshold: 0.4});
-    els.forEach(function(el){ io.observe(el); });
-  } else { els.forEach(animate); }
-})();
-</script>
+
 </body>
 </html>

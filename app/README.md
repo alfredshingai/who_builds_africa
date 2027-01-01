@@ -1,22 +1,41 @@
-# App - WHO BUILDS AFRICA? (Phase 3 MVP - scaffold)
+# WHO BUILDS AFRICA? — Explorer
 
-Static site: Astro + Svelte + MapLibre GL JS + OpenStreetMap. Reads built artifacts from `data/releases/`.
+The deployed site is a static HTML and JavaScript app served from the repository root.
+It uses existing versioned releases under `data/releases/`, MapLibre GL JS, Natural
+Earth boundaries (public domain), and Chart.js. No external map tiles are required.
 
-## Phase plan
+## Local preview
 
-- **Phase 3:** interactive Africa map → project markers (sized by `location_precision`) + filters (country/foreign origin/sector/role/status/year) + project page (timeline + sources + evidence labels). No backend - `fetch('../data/releases/v0.1.0-synthetic/data.json')` static. Deployed on **Cloudflare Pages** at https://whobuildsafrica.pages.dev (static, auto-deployed from `main` on every push).
-- **Later:** optional read-only API (`Datasette`/`FastAPI` + `PostGIS`) consuming same CSVs - no schema break.
+From the repository root:
 
-## FOSS only
-
-MapLibre BSD-3, OSM tiles ODbL (attribution `© OpenStreetMap contributors` always visible). No Mapbox/paid tiles required; self-host OpenMapTiles if needed.
-
-## Local dev (when implemented)
-
-```bash
-# static - no build required (app/index.html is pure HTML + MapLibre CDN)
-python3 -m http.server 8000  # then open http://localhost:8000/app/index.html
-# production deploys automatically on push to main (Cloudflare Pages)
+```sh
+python3 -m http.server 8000
+# Homepage: http://localhost:8000/
+# Explorer: http://localhost:8000/app/
+# List: http://localhost:8000/app/#mode=list
 ```
 
-Current status: scaffold placeholder - Phase 1 data is source of truth.
+Homepage source: `scripts/site_templates/home.html` (regenerate with
+`python scripts/build_site.py`). Shared visual tokens and page styles:
+`assets/design-system.css`, `assets/home.css`, `assets/explorer.css`, `assets/editorial.css`.
+The explorer's markup, data and MapLibre integration remain in `app/index.html`.
+
+Map, List and Table use the same project filters. List and Table remain usable if
+the map library or WebGL is unavailable. Country, organization, analytics and
+quality views retain their existing hash routes. Filters and project details
+remain shareable; Map/List/Table preference is represented by `mode` in the hash.
+Translations continue to load from `app/locales/`.
+
+## Validation
+
+Run `node --test tests/frontend.test.cjs` from the root for the dependency-free
+static and data-backed JavaScript regression checks. Run the browser checks in
+`tests/frontend-browser.cjs` after installing Playwright, axe-core, MapLibre GL and Chart.js in a separate
+test environment. The dedicated branch CI runs Chromium, Firefox and WebKit
+against the real release and saves screenshots, accessibility findings and logs.
+Serious or critical axe findings fail the browser check; other findings are review evidence,
+not a declaration of accessibility conformance. The production site has no npm runtime
+or build requirement for this interface.
+
+Changes on a design branch are for review; the upstream main deployment and
+curated data are not modified.

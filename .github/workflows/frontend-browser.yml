@@ -1,0 +1,64 @@
+name: Frontend browser tests
+
+on:
+  push:
+    branches:
+      - design/geospatial-intelligence
+
+permissions:
+  contents: read
+
+concurrency:
+  group: frontend-browser-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  browser:
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install isolated Playwright test dependencies
+        shell: bash
+        run: |
+          npm install --prefix "$RUNNER_TEMP/wba-browser" --no-save --package-lock=false playwright@1.62.1 axe-core@4.10.3 maplibre-gl@4.7.1 chart.js@4.4.1
+          "$RUNNER_TEMP/wba-browser/node_modules/.bin/playwright" install --with-deps "${{ matrix.browser }}"
+
+      - name: Serve repository and run browser regression suite
+        shell: bash
+        env:
+          BASE_URL: http://127.0.0.1:8000
+          CI: 'true'
+          BROWSER: ${{ matrix.browser }}
+          ARTIFACT_DIR: ${{ runner.temp }}/wba-evidence
+        run: |
+          set -euo pipefail
+          export NODE_PATH="$RUNNER_TEMP/wba-browser/node_modules"
+          python -m http.server 8000 --bind 127.0.0.1 > "$RUNNER_TEMP/wba-http.log" 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          curl --fail --silent --show-error --retry 20 --retry-connrefused --retry-delay 1 "$BASE_URL/" > /dev/null
+          node tests/frontend-browser.cjs 2>&1 | tee "$RUNNER_TEMP/wba-browser.log"
+
+      - name: Upload verification evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: frontend-${{ matrix.browser }}-evidence
+          path: |
+            ${{ runner.temp }}/wba-evidence/
+            ${{ runner.temp }}/wba-http.log
+            ${{ runner.temp }}/wba-browser.log
+          if-no-files-found: ignore
+          retention-days: 7

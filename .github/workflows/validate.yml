@@ -21,3 +21,8 @@ jobs:
         run: python scripts/build.py --samples --out /tmp/release-test
       - name: Check GeoJSON is valid
         run: python -m json.tool /tmp/release-test/projects.geojson > /dev/null && echo "GeoJSON OK"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Frontend regression checks
+        run: node --test tests/frontend.test.cjs
