@@ -36,7 +36,7 @@ const mapPat='**/maplibre-gl@4.7.1/**';
       const findings=result.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target)}));
       if(artifacts){fs.mkdirSync(artifacts,{recursive:true});fs.writeFileSync(path.join(artifacts,'axe-'+name+'.json'),JSON.stringify(findings,null,2))}
       console.log('AXE',name,JSON.stringify(findings.map(v=>({id:v.id,impact:v.impact,count:v.nodes.length}))));
-      assert.equal(findings.filter(v=>v.impact==='critical').length,0,'critical accessibility issues: '+name);
+      assert.equal(findings.filter(v=>['critical','serious'].includes(v.impact)).length,0,'serious or critical accessibility issues: '+name);
     };
     for(const width of [320,390,768,1440]){
       await page.setViewportSize({width,height:844});
@@ -83,15 +83,16 @@ const mapPat='**/maplibre-gl@4.7.1/**';
     await page.goto(base+'/app/#view=orgs');await loaded();
     await page.locator('#orgSearch').fill('Sinohydro');
     assert.ok(await page.locator('#orgsView tbody tr:visible').count()>0);
-    await overflow('organizations');
-    await page.goto(base+'/app/#view=quality');await loaded();await overflow('quality');
+    await overflow('organizations');await axe('organizations');
+    await page.goto(base+'/app/#view=quality');await loaded();await overflow('quality');await axe('quality');
     await page.goto(base+'/app/#view=analytics');await loaded();
     await page.locator('#analyticsView .chart-data').first().waitFor();
     assert.ok(await page.locator('#analyticsView .chart-data').count()>=6);
+    await overflow('analytics');await axe('analytics');
     await page.locator('#analyticsView .chart-data').first().locator('summary').click();
     await page.locator('#analyticsView .chart-data').first().locator('button').first().click();
     await page.waitForFunction(()=>document.querySelector('#country').value!=='');
-    await page.goto(base+'/blog/');await overflow('blog index');
+    await page.goto(base+'/blog/');await overflow('blog index');await axe('blog-index');
     const article=await page.locator('main a.card').first().getAttribute('href');
     await page.goto(base+article);await overflow('blog article');await axe('blog');
     await page.setViewportSize({width:1440,height:900});
@@ -102,6 +103,7 @@ const mapPat='**/maplibre-gl@4.7.1/**';
       await page.locator('#country').selectOption('NGA');
       assert.equal(await page.locator('#counts').innerText(),expected+' / '+release.projects.length+' projects');
       await screenshot('map');
+      await page.setViewportSize({width:390,height:844});await overflow('map mobile');await screenshot('map-mobile');
       console.log('PASS real MapLibre layers and filtered map');
     } else {
       await page.waitForFunction(()=>window._map?.getLayer('countries-fill')||!document.querySelector('#mapStatus').hidden,{},{timeout:30000});

@@ -48,12 +48,12 @@
 <p>The new public source-intake tool, <a href="https://github.com/alfredshingai/who_builds_africa/blob/main/scripts/firecrawl_ingest.py"><code>scripts/firecrawl_ingest.py</code></a>, makes that rule executable. It uses <a href="https://firecrawl.dev">Firecrawl</a> to capture a page as markdown, then tests proposed quotations against the captured text before anything is curated.</p>
 <h2>Capture, then verify</h2>
 <p>The workflow is intentionally small:</p>
-<pre><code>python scripts/firecrawl_ingest.py --self-test
+<pre tabindex="0" role="region" aria-label="Scrollable code example"><code>python scripts/firecrawl_ingest.py --self-test
 
 python scripts/firecrawl_ingest.py &quot;https://example.com/source&quot; \
   --source-id wba_src_01HREAL487</code></pre>
 <p>The first command runs offline and checks the quote gate itself. The second loads every quotation already recorded for that source, captures the page once through Firecrawl&#x27;s v2 scrape endpoint, and reports how many quotes matched.</p>
-<pre><code>evidence: data/raw/firecrawl/wba_src_01HREAL487-example-com-source-...json
+<pre tabindex="0" role="region" aria-label="Scrollable code example"><code>evidence: data/raw/firecrawl/wba_src_01HREAL487-example-com-source-...json
 quotes: 2 verified, 0 missing</code></pre>
 <p>A missing quote exits with code <code>2</code> and prints the unmet text. The default is strict because the useful failure is the one that stops a paraphrase from being presented as evidence.</p>
 <p>Matching collapses whitespace, but it does not fuzzy-match. Punctuation, spelling, numbers and names have to survive. If a page says &quot;about US$82 million&quot; and a proposed claim says &quot;US$82 million contract&quot;, the gate can confirm the figure appears but the reviewer still has to decide whether &quot;contract&quot; is supported. That is a human judgement, not a string comparison.</p>
@@ -62,7 +62,7 @@ quotes: 2 verified, 0 missing</code></pre>
 <blockquote><p>The new PPC Harare plant, officially commissioned by His Excellency, President Mugabe, is an $82 million, world-class facility that boasts the latest technology in the construction industry.</p></blockquote>
 <blockquote><p>PPC Harare plant was built to international standards, with technology and expertise from Sinoma International Engineering from China.</p></blockquote>
 <p>Replayed through the quote gate, the capture reported:</p>
-<pre><code>evidence: data/raw/firecrawl/wba_src_01HREAL487-ppc-africa-media-center-ppc-news-harare-commissioning-press-release-...-20261217T132654Z.json
+<pre tabindex="0" role="region" aria-label="Scrollable code example"><code>evidence: data/raw/firecrawl/wba_src_01HREAL487-ppc-africa-media-center-ppc-news-harare-commissioning-press-release-...-20261217T132654Z.json
 quotes: 2 verified, 0 missing</code></pre>
 <p>The full markdown stays in the ignored local evidence file. The public record is the URL, the two quotations and the claim rows that point to them. The exact run is documented in <a href="https://github.com/alfredshingai/who_builds_africa/blob/main/docs/FIRECRAWL_DEMO.md"><code>docs/FIRECRAWL_DEMO.md</code></a>.</p>
 <h2>What the capture contains</h2>

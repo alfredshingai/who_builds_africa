@@ -33,7 +33,7 @@ static and data-backed JavaScript regression checks. Run the browser checks in
 `tests/frontend-browser.cjs` after installing Playwright, axe-core, MapLibre GL and Chart.js in a separate
 test environment. The dedicated branch CI runs Chromium, Firefox and WebKit
 against the real release and saves screenshots, accessibility findings and logs.
-Critical axe findings fail the browser check; other findings are review evidence,
+Serious or critical axe findings fail the browser check; other findings are review evidence,
 not a declaration of accessibility conformance. The production site has no npm runtime
 or build requirement for this interface.
 

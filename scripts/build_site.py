@@ -98,7 +98,7 @@ def md_to_html(md: str) -> str:
         stripped = line.strip()
         if in_code:
             if stripped.startswith("```"):
-                blocks.append("<pre><code>" + html.escape("\n".join(code_buf)) + "</code></pre>")
+                blocks.append('<pre tabindex="0" role="region" aria-label="Scrollable code example"><code>' + html.escape("\n".join(code_buf)) + "</code></pre>")
                 code_buf, in_code = [], False
             else:
                 code_buf.append(line)
@@ -140,7 +140,7 @@ def md_to_html(md: str) -> str:
         para.append(stripped)
         i += 1
     if in_code:
-        blocks.append("<pre><code>" + html.escape("\n".join(code_buf)) + "</code></pre>")
+        blocks.append('<pre tabindex="0" role="region" aria-label="Scrollable code example"><code>' + html.escape("\n".join(code_buf)) + "</code></pre>")
     flush_all()
     return "\n".join(blocks)
 
