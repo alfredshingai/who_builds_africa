@@ -635,3 +635,423 @@ wba_par_01HREAL652,wba_prj_01HREAL382,wba_ctr_01HREAL348,wba_org_01HREAL631,deve
 wba_par_01HREAL653,wba_prj_01HREAL382,wba_ctr_01HREAL348,wba_org_01HREAL630,manager,,,,Listed with NIA as a contracting authority for the project.
 wba_par_01HREAL654,wba_prj_01HREAL383,,wba_org_01HREAL633,developer,,,,Project proponent for the privately initiated proposal.
 wba_par_01HREAL655,wba_prj_01HREAL383,,wba_org_01HREAL632,manager,,,,Contracting authority for the project.
+wba_par_01HREAL656,wba_prj_01HREAL384,,wba_org_01HREAL021,manager,,,,Project implementer and grid integrator.
+wba_par_01HREAL657,wba_prj_01HREAL384,,wba_org_01HREAL653,financier,,,,Financed through Impact Fund Denmark.
+wba_par_01HREAL658,wba_prj_01HREAL384,,wba_org_01HREAL654,financier,,,,Provided EUR 165 million mixed grants and concessional loans.
+wba_par_01HREAL659,wba_prj_01HREAL384,wba_ctr_01HREAL349,wba_org_01HREAL655,contractor,,,,Supplied and installed 29 turbines.
+wba_par_01HREAL660,wba_prj_01HREAL385,,wba_org_01HREAL021,manager,,,,Project owner and grid operator.
+wba_par_01HREAL661,wba_prj_01HREAL385,wba_ctr_01HREAL350,wba_org_01HREAL657,contractor,,,,Chinese company that undertook the project.
+wba_par_01HREAL662,wba_prj_01HREAL386,,wba_org_01HREAL656,financier,,,,Government-funded project per International Water Power & Dam Construction.
+wba_par_01HREAL663,wba_prj_01HREAL386,,wba_org_01HREAL645,manager,,,,Member of the MWH–Energoprojekt joint venture managing design and construction from 1998.
+wba_par_01HREAL664,wba_prj_01HREAL386,,wba_org_01HREAL646,manager,,,,Member of the MWH–Energoprojekt joint venture managing design and construction from 1998.
+wba_par_01HREAL665,wba_prj_01HREAL387,,wba_org_01HREAL634,manager,,,,Project owner and operator.
+wba_par_01HREAL666,wba_prj_01HREAL387,wba_ctr_01HREAL351,wba_org_01HREAL146,contractor,,,,Salini Costruttori performed the general contractor role.
+wba_par_01HREAL667,wba_prj_01HREAL387,wba_ctr_01HREAL352,wba_org_01HREAL647,consultant,,,,Provided consultancy and engineering supervision.
+wba_par_01HREAL668,wba_prj_01HREAL387,,wba_org_01HREAL648,designer,,,,Designed the hydropower plant per POWER.
+wba_par_01HREAL669,wba_prj_01HREAL387,,wba_org_01HREAL408,financier,,,,Signed EUR 50 million loan on 31 October 2005.
+wba_par_01HREAL670,wba_prj_01HREAL387,,wba_org_01HREAL634,sponsor,,,,Public promoter; Ethiopian government co-financed the project.
+wba_par_01HREAL671,wba_prj_01HREAL388,,wba_org_01HREAL634,manager,,,,Project owner and borrower.
+wba_par_01HREAL672,wba_prj_01HREAL388,wba_ctr_01HREAL353,wba_org_01HREAL037,contractor,,,,Built the plant under the EPC contract.
+wba_par_01HREAL673,wba_prj_01HREAL388,,wba_org_01HREAL003,financier,,,,Provided buyer's credit financing.
+wba_par_01HREAL674,wba_prj_01HREAL388,,wba_org_01HREAL649,consultant,,,,Consultancy cited by African Energy for output and commissioning timing.
+wba_par_01HREAL675,wba_prj_01HREAL388,,wba_org_01HREAL647,consultant,,,,Listed among the consultancy firms in Genale Dawa III reporting.
+wba_par_01HREAL676,wba_prj_01HREAL389,,wba_org_01HREAL634,manager,,,,Project owner on whose behalf the plant was built.
+wba_par_01HREAL677,wba_prj_01HREAL389,wba_ctr_01HREAL354,wba_org_01HREAL650,consortium_member,,,,Renewable-energy developer and member of the turnkey consortium.
+wba_par_01HREAL678,wba_prj_01HREAL389,wba_ctr_01HREAL354,wba_org_01HREAL215,consortium_member,,,,Member of the turnkey consortium.
+wba_par_01HREAL679,wba_prj_01HREAL389,wba_ctr_01HREAL354,wba_org_01HREAL652,contractor,,,,Turnkey EPC consortium.
+wba_par_01HREAL680,wba_prj_01HREAL389,wba_ctr_01HREAL355,wba_org_01HREAL651,consultant,,,,Owner's engineer per African Energy; ENA describes Ramboll as jointly constructing the project.
+wba_par_01HREAL681,wba_prj_01HREAL389,,wba_org_01HREAL656,financier,,,,ENA reports the project was fully government-financed.
+wba_par_01HREAL682,wba_prj_01HREAL390,,wba_org_01HREAL656,financier,,,,Provided a grant covering 43% of the investment cost.
+wba_par_01HREAL683,wba_prj_01HREAL390,,wba_org_01HREAL003,financier,,,,Provided a loan covering 57% of the investment cost.
+wba_par_01HREAL684,wba_prj_01HREAL390,wba_ctr_01HREAL356,wba_org_01HREAL008,contractor,,,,Built the expressway.
+wba_par_01HREAL685,wba_prj_01HREAL390,,wba_org_01HREAL638,operator,,,,Administers the toll road.
+wba_par_01HREAL686,wba_prj_01HREAL391,,wba_org_01HREAL637,manager,,,,Contracting authority and project supervisor.
+wba_par_01HREAL687,wba_prj_01HREAL391,wba_ctr_01HREAL357,wba_org_01HREAL008,contractor,,,,Commercial EPC contractor.
+wba_par_01HREAL688,wba_prj_01HREAL391,wba_ctr_01HREAL357,wba_org_01HREAL659,contractor,,,,Wholly owned CCCC subsidiary and general EPC contractor responsible for implementation.
+wba_par_01HREAL689,wba_prj_01HREAL391,wba_ctr_01HREAL357,wba_org_01HREAL658,subcontractor,,,,Worked as a subcontractor for CCCC.
+wba_par_01HREAL690,wba_prj_01HREAL391,,wba_org_01HREAL660,consultant,,,,Consulting services for Lot 1.
+wba_par_01HREAL691,wba_prj_01HREAL391,,wba_org_01HREAL661,consultant,,,,Consulting services for Lot 2.
+wba_par_01HREAL692,wba_prj_01HREAL392,,wba_org_01HREAL637,manager,,,,Contracting authority.
+wba_par_01HREAL693,wba_prj_01HREAL392,wba_ctr_01HREAL358,wba_org_01HREAL008,contractor,,,,EPC contractor responsible for implementation.
+wba_par_01HREAL694,wba_prj_01HREAL392,wba_ctr_01HREAL358,wba_org_01HREAL007,contractor,,,,Listed by AidData as an implementing agency alongside CCCC.
+wba_par_01HREAL695,wba_prj_01HREAL393,,wba_org_01HREAL636,manager,,,,Contracting authority and 15% co-financier.
+wba_par_01HREAL696,wba_prj_01HREAL393,wba_ctr_01HREAL359,wba_org_01HREAL667,contractor,,,,General EPC contractor.
+wba_par_01HREAL697,wba_prj_01HREAL393,,wba_org_01HREAL638,operator,,,,Toll road transferred to ETRE after completion.
+wba_par_01HREAL698,wba_prj_01HREAL394,,wba_org_01HREAL636,manager,,,,Contracting authority.
+wba_par_01HREAL699,wba_prj_01HREAL394,wba_ctr_01HREAL360,wba_org_01HREAL463,contractor,,,,EPC contractor responsible for Lot 4 implementation.
+wba_par_01HREAL700,wba_prj_01HREAL395,,wba_org_01HREAL634,manager,,,,Project promoter and recipient of the on-lent China Eximbank loan.
+wba_par_01HREAL701,wba_prj_01HREAL395,,wba_org_01HREAL635,manager,,,,Party to the EPC contract alongside EEPCo.
+wba_par_01HREAL702,wba_prj_01HREAL395,wba_ctr_01HREAL361,wba_org_01HREAL644,contractor,,,,EPC joint venture.
+wba_par_01HREAL703,wba_prj_01HREAL395,wba_ctr_01HREAL361,wba_org_01HREAL641,consortium_member,,,,Member of the EPC joint venture.
+wba_par_01HREAL704,wba_prj_01HREAL395,wba_ctr_01HREAL361,wba_org_01HREAL642,consortium_member,,,,Member of the EPC joint venture.
+wba_par_01HREAL705,wba_prj_01HREAL395,wba_ctr_01HREAL361,wba_org_01HREAL643,consortium_member,,,,Member of the EPC joint venture.
+wba_par_01HREAL706,wba_prj_01HREAL396,,wba_org_01HREAL634,manager,,,,Project promoter and recipient of the on-lent loan.
+wba_par_01HREAL707,wba_prj_01HREAL396,wba_ctr_01HREAL362,wba_org_01HREAL639,contractor,,,,General EPC contractor responsible for implementation.
+wba_par_01HREAL708,wba_prj_01HREAL396,wba_ctr_01HREAL362,wba_org_01HREAL640,contractor,,,,General EPC contractor and EPC contract party alongside CEEC.
+wba_par_01HREAL709,wba_prj_01HREAL397,,wba_org_01HREAL656,manager,,,,Grant recipient and project owner.
+wba_par_01HREAL710,wba_prj_01HREAL397,,wba_org_01HREAL024,financier,,,,Provided the grant.
+wba_par_01HREAL711,wba_prj_01HREAL397,wba_ctr_01HREAL363,wba_org_01HREAL663,consultant,,,,Responsible for design and management.
+wba_par_01HREAL712,wba_prj_01HREAL397,wba_ctr_01HREAL364,wba_org_01HREAL288,contractor,,,,General contractor for Phase 1.
+wba_par_01HREAL713,wba_prj_01HREAL397,wba_ctr_01HREAL364,wba_org_01HREAL658,subcontractor,,,,Phase 1 subcontractor; subcontractor agreement signed 23 July 2019.
+wba_par_01HREAL714,wba_prj_01HREAL397,wba_ctr_01HREAL365,wba_org_01HREAL664,contractor,,,,General contractor for Phase 2.
+wba_par_01HREAL715,wba_prj_01HREAL398,,wba_org_01HREAL030,developer,,,,Public industrial-park developer.
+wba_par_01HREAL716,wba_prj_01HREAL398,wba_ctr_01HREAL366,wba_org_01HREAL019,contractor,,,,Built the park.
+wba_par_01HREAL717,wba_prj_01HREAL399,,wba_org_01HREAL030,developer,,,,Public industrial-park developer.
+wba_par_01HREAL718,wba_prj_01HREAL399,wba_ctr_01HREAL367,wba_org_01HREAL008,contractor,,,,Built the park.
+wba_par_01HREAL719,wba_prj_01HREAL400,,wba_org_01HREAL030,developer,,,,Public industrial-park developer.
+wba_par_01HREAL720,wba_prj_01HREAL400,wba_ctr_01HREAL368,wba_org_01HREAL019,contractor,,,,Built the first phase.
+wba_par_01HREAL721,wba_prj_01HREAL401,,wba_org_01HREAL030,developer,,,,Public industrial-park developer.
+wba_par_01HREAL722,wba_prj_01HREAL401,wba_ctr_01HREAL369,wba_org_01HREAL019,contractor,,,,Constructed the park.
+wba_par_01HREAL723,wba_prj_01HREAL402,,wba_org_01HREAL030,developer,,,,Public industrial-park developer.
+wba_par_01HREAL724,wba_prj_01HREAL402,wba_ctr_01HREAL370,wba_org_01HREAL019,contractor,,,,Later Xinhua report says CCECC built the park.
+wba_par_01HREAL725,wba_prj_01HREAL402,wba_ctr_01HREAL370,wba_org_01HREAL008,contractor,,,,Earlier Xinhua report said CCCC was building Mekelle; retained as a conflicting attribution.
+wba_par_01HREAL726,wba_prj_01HREAL403,,wba_org_01HREAL030,developer,,,,Public industrial-park developer.
+wba_par_01HREAL727,wba_prj_01HREAL403,wba_ctr_01HREAL371,wba_org_01HREAL008,contractor,,,,CCCC Ltd (Ethiopian branch) was in charge of construction.
+wba_par_01HREAL728,wba_prj_01HREAL404,,wba_org_01HREAL030,developer,,,,Public industrial-park developer.
+wba_par_01HREAL729,wba_prj_01HREAL404,wba_ctr_01HREAL372,wba_org_01HREAL008,contractor,,,,Constructed the park.
+wba_par_01HREAL730,wba_prj_01HREAL405,,wba_org_01HREAL030,developer,,,,Public industrial-park developer.
+wba_par_01HREAL731,wba_prj_01HREAL405,wba_ctr_01HREAL373,wba_org_01HREAL019,contractor,,,,Named as builder.
+wba_par_01HREAL732,wba_prj_01HREAL406,,wba_org_01HREAL030,developer,,,,Public industrial-park developer.
+wba_par_01HREAL733,wba_prj_01HREAL406,wba_ctr_01HREAL374,wba_org_01HREAL667,contractor,,,,Constructing the park per Xinhua.
+wba_par_01HREAL734,wba_prj_01HREAL407,,wba_org_01HREAL030,developer,,,,Public industrial-park developer.
+wba_par_01HREAL735,wba_prj_01HREAL407,wba_ctr_01HREAL375,wba_org_01HREAL666,contractor,,,,Constructing the park per Xinhua.
+wba_par_01HREAL736,wba_prj_01HREAL408,,wba_org_01HREAL665,developer,,,,Developing the private industrial park.
+wba_par_01HREAL737,wba_prj_01HREAL409,,wba_org_01HREAL668,developer,,,,Owner and operator of the ceramic plant.
+wba_par_01HREAL738,wba_prj_01HREAL409,,wba_org_01HREAL665,sponsor,,,,Established Arerti Ceramic Manufacturing PLC in August 2017.
+wba_par_01HREAL1739,wba_prj_01HREAL1410,wba_ctr_01HREAL1376,wba_org_01HREAL1671,contractor,,,,
+wba_par_01HREAL1740,wba_prj_01HREAL1411,wba_ctr_01HREAL1377,wba_org_01HREAL160,contractor,wba_date_01HREAL1878,wba_date_01HREAL129,,
+wba_par_01HREAL1741,wba_prj_01HREAL1412,wba_ctr_01HREAL1378,wba_org_01HREAL160,contractor,wba_date_01HREAL1879,wba_date_01HREAL1880,,
+wba_par_01HREAL1742,wba_prj_01HREAL1412,wba_ctr_01HREAL1379,wba_org_01HREAL160,contractor,wba_date_01HREAL1880,,,
+wba_par_01HREAL1743,wba_prj_01HREAL1413,wba_ctr_01HREAL1380,wba_org_01HREAL160,contractor,,,,
+wba_par_01HREAL1744,wba_prj_01HREAL1414,wba_ctr_01HREAL1381,wba_org_01HREAL160,contractor,wba_date_01HREAL1881,,,
+wba_par_01HREAL1745,wba_prj_01HREAL1415,wba_ctr_01HREAL1382,wba_org_01HREAL160,contractor,wba_date_01HREAL1882,,,
+wba_par_01HREAL1746,wba_prj_01HREAL1416,wba_ctr_01HREAL1383,wba_org_01HREAL160,contractor,wba_date_01HREAL1883,,,
+wba_par_01HREAL1747,wba_prj_01HREAL1417,wba_ctr_01HREAL1384,wba_org_01HREAL1694,contractor,wba_date_01HREAL1884,,,
+wba_par_01HREAL1748,wba_prj_01HREAL1417,wba_ctr_01HREAL1384,wba_org_01HREAL037,consortium_member,,,,
+wba_par_01HREAL1749,wba_prj_01HREAL1417,wba_ctr_01HREAL1384,wba_org_01HREAL001,consortium_member,,,,
+wba_par_01HREAL1750,wba_prj_01HREAL1417,wba_ctr_01HREAL1384,wba_org_01HREAL042,consortium_member,,,,
+wba_par_01HREAL1751,wba_prj_01HREAL1418,wba_ctr_01HREAL1385,wba_org_01HREAL042,contractor,,,,
+wba_par_01HREAL1752,wba_prj_01HREAL1419,wba_ctr_01HREAL1386,wba_org_01HREAL1695,operator,wba_date_01HREAL1885,,,
+wba_par_01HREAL1753,wba_prj_01HREAL1419,,wba_org_01HREAL1676,supplier,,,,
+wba_par_01HREAL1754,wba_prj_01HREAL1420,wba_ctr_01HREAL1387,wba_org_01HREAL1682,contractor,,wba_date_01HREAL1863,,
+wba_par_01HREAL1755,wba_prj_01HREAL1420,wba_ctr_01HREAL1387,wba_org_01HREAL1680,consortium_member,,,,
+wba_par_01HREAL1756,wba_prj_01HREAL1420,wba_ctr_01HREAL1387,wba_org_01HREAL1681,consortium_member,,,,
+wba_par_01HREAL1757,wba_prj_01HREAL1420,,wba_org_01HREAL1677,manager,,,,
+wba_par_01HREAL1758,wba_prj_01HREAL1421,wba_ctr_01HREAL1388,wba_org_01HREAL1684,contractor,,,,
+wba_par_01HREAL1759,wba_prj_01HREAL1421,,wba_org_01HREAL1683,operator,,,,
+wba_par_01HREAL1760,wba_prj_01HREAL1422,wba_ctr_01HREAL1389,wba_org_01HREAL241,contractor,wba_date_01HREAL1886,,,
+wba_par_01HREAL1761,wba_prj_01HREAL1423,wba_ctr_01HREAL1390,wba_org_01HREAL1688,contractor,,,,
+wba_par_01HREAL1762,wba_prj_01HREAL1423,,wba_org_01HREAL121,operator,,,,
+wba_par_01HREAL1763,wba_prj_01HREAL1424,wba_ctr_01HREAL1391,wba_org_01HREAL160,contractor,wba_date_01HREAL813,,,
+wba_par_01HREAL1764,wba_prj_01HREAL1425,wba_ctr_01HREAL1392,wba_org_01HREAL160,contractor,wba_date_01HREAL1888,wba_date_01HREAL1889,,
+wba_par_01HREAL1765,wba_prj_01HREAL1426,wba_ctr_01HREAL1393,wba_org_01HREAL156,contractor,,,,
+wba_par_01HREAL1766,wba_prj_01HREAL1426,wba_ctr_01HREAL1394,wba_org_01HREAL1689,contractor,,,,
+wba_par_01HREAL1767,wba_prj_01HREAL1427,wba_ctr_01HREAL1395,wba_org_01HREAL1696,manager,,,,Project owner/utility managing the project.
+wba_par_01HREAL1768,wba_prj_01HREAL1427,wba_ctr_01HREAL1395,wba_org_01HREAL001,contractor,,,,PowerChina-Sinohydro construction company.
+wba_par_01HREAL1769,wba_prj_01HREAL1427,wba_ctr_01HREAL1395,wba_org_01HREAL002,jv,,,,PowerChina member of PowerChina-Sinohydro.
+wba_par_01HREAL1770,wba_prj_01HREAL1427,wba_ctr_01HREAL1395,wba_org_01HREAL003,financier,,,,Reported China Exim concessional lender.
+wba_par_01HREAL1771,wba_prj_01HREAL1428,wba_ctr_01HREAL1396,wba_org_01HREAL1697,sponsor,,,,RTDA contracting authority.
+wba_par_01HREAL1772,wba_prj_01HREAL1428,wba_ctr_01HREAL1396,wba_org_01HREAL001,contractor,,,,Sinohydro contractor.
+wba_par_01HREAL1773,wba_prj_01HREAL1428,wba_ctr_01HREAL1396,wba_org_01HREAL003,financier,,,,China Exim concessional lender.
+wba_par_01HREAL1774,wba_prj_01HREAL1429,wba_ctr_01HREAL1397,wba_org_01HREAL1698,sponsor,,,,City of Kigali contracting authority.
+wba_par_01HREAL1775,wba_prj_01HREAL1429,wba_ctr_01HREAL1397,wba_org_01HREAL007,contractor,,,,CRBC contractor.
+wba_par_01HREAL1776,wba_prj_01HREAL1429,wba_ctr_01HREAL1397,wba_org_01HREAL003,financier,,,,China Eximbank lender.
+wba_par_01HREAL1777,wba_prj_01HREAL1430,wba_ctr_01HREAL1398,wba_org_01HREAL007,contractor,,,,CRBC contractor.
+wba_par_01HREAL1778,wba_prj_01HREAL1431,wba_ctr_01HREAL1399,wba_org_01HREAL491,sponsor,,,,Government of Rwanda recipient.
+wba_par_01HREAL1779,wba_prj_01HREAL1431,wba_ctr_01HREAL1399,wba_org_01HREAL467,contractor,,,,China Geo-Engineering Corporation contractor.
+wba_par_01HREAL1780,wba_prj_01HREAL1432,wba_ctr_01HREAL1400,wba_org_01HREAL007,contractor,,,,CRBC joint-venture contractor.
+wba_par_01HREAL1781,wba_prj_01HREAL1432,wba_ctr_01HREAL1400,wba_org_01HREAL1701,jv,,,,NPD Ltd joint-venture partner.
+wba_par_01HREAL1782,wba_prj_01HREAL1433,wba_ctr_01HREAL1401,wba_org_01HREAL007,contractor,,,,CRBC joint-venture contractor for remaining works.
+wba_par_01HREAL1783,wba_prj_01HREAL1433,wba_ctr_01HREAL1401,wba_org_01HREAL1701,jv,,,,NPD Limited joint-venture partner.
+wba_par_01HREAL1784,wba_prj_01HREAL1433,wba_ctr_01HREAL1401,wba_org_01HREAL1713,financier,,,,Presumed Indian export-credit lender for Government of India loan.
+wba_par_01HREAL1785,wba_prj_01HREAL1434,wba_ctr_01HREAL1402,wba_org_01HREAL093,sponsor,,,,Rwanda Housing Authority procuring entity.
+wba_par_01HREAL1786,wba_prj_01HREAL1434,wba_ctr_01HREAL1402,wba_org_01HREAL051,sponsor,,,,Ministry of Sports beneficiary.
+wba_par_01HREAL1787,wba_prj_01HREAL1434,wba_ctr_01HREAL1402,wba_org_01HREAL091,contractor,,,,Summa Rwanda JV lead contractor.
+wba_par_01HREAL1788,wba_prj_01HREAL1434,wba_ctr_01HREAL1402,wba_org_01HREAL1702,subcontractor,,,,NPD Cotraco local construction partner.
+wba_par_01HREAL1789,wba_prj_01HREAL1434,wba_ctr_01HREAL1402,wba_org_01HREAL1703,subcontractor,,,,Real Contractors local construction partner.
+wba_par_01HREAL1790,wba_prj_01HREAL1434,wba_ctr_01HREAL1402,wba_org_01HREAL1704,consultant,,,,Gasabo 3D Design overall supervisor.
+wba_par_01HREAL1791,wba_prj_01HREAL1435,wba_ctr_01HREAL1403,wba_org_01HREAL491,sponsor,,,,Government of Rwanda concession grantor.
+wba_par_01HREAL1792,wba_prj_01HREAL1435,wba_ctr_01HREAL1403,wba_org_01HREAL134,developer,,,,DP World concession developer.
+wba_par_01HREAL1793,wba_prj_01HREAL1435,wba_ctr_01HREAL1403,wba_org_01HREAL134,operator,,,,DP World facility operator.
+wba_par_01HREAL1794,wba_prj_01HREAL1436,wba_ctr_01HREAL1404,wba_org_01HREAL1696,manager,,,,REG PPA counterparty/utility.
+wba_par_01HREAL1795,wba_prj_01HREAL1436,wba_ctr_01HREAL1404,wba_org_01HREAL1705,developer,,,,Gigawatt Global project developer.
+wba_par_01HREAL1796,wba_prj_01HREAL1436,wba_ctr_01HREAL1404,wba_org_01HREAL1705,operator,,,,Gigawatt Global plant operator.
+wba_par_01HREAL1797,wba_prj_01HREAL1436,wba_ctr_01HREAL1404,wba_org_01HREAL1706,sponsor,,,,Agahozo-Shalom Youth Village landowner/host.
+wba_par_01HREAL1798,wba_prj_01HREAL1437,wba_ctr_01HREAL1405,wba_org_01HREAL1696,manager,,,,REG PPA counterparty/utility.
+wba_par_01HREAL1799,wba_prj_01HREAL1437,wba_ctr_01HREAL1405,wba_org_01HREAL1707,developer,,,,SPLK project developer.
+wba_par_01HREAL1800,wba_prj_01HREAL1437,wba_ctr_01HREAL1405,wba_org_01HREAL1707,operator,,,,SPLK plant operator.
+wba_par_01HREAL1801,wba_prj_01HREAL1437,wba_ctr_01HREAL1405,wba_org_01HREAL1708,sponsor,,,,Symbion Power parent company.
+wba_par_01HREAL1802,wba_prj_01HREAL1438,wba_ctr_01HREAL1406,wba_org_01HREAL491,sponsor,,,,Government of Rwanda PPP counterparty.
+wba_par_01HREAL1803,wba_prj_01HREAL1438,wba_ctr_01HREAL1406,wba_org_01HREAL1699,developer,,,,Kigali Water Limited project company.
+wba_par_01HREAL1804,wba_prj_01HREAL1438,wba_ctr_01HREAL1406,wba_org_01HREAL1699,operator,,,,KWL operator under 27-year PPP.
+wba_par_01HREAL1805,wba_prj_01HREAL1438,wba_ctr_01HREAL1406,wba_org_01HREAL226,developer,,,,Metito project sponsor/equity investor.
+wba_par_01HREAL1806,wba_prj_01HREAL1438,wba_ctr_01HREAL1406,wba_org_01HREAL038,financier,,,,AfDB lender.
+wba_par_01HREAL1807,wba_prj_01HREAL1438,wba_ctr_01HREAL1406,wba_org_01HREAL1711,financier,,,,EAIF mandated lead arranger/lender.
+wba_par_01HREAL1808,wba_prj_01HREAL1438,wba_ctr_01HREAL1406,wba_org_01HREAL1712,financier,,,,PIDG TAF grant provider.
+wba_par_01HREAL1809,wba_prj_01HREAL1439,wba_ctr_01HREAL1407,wba_org_01HREAL561,sponsor,,,,Ministry of Health public partner.
+wba_par_01HREAL1810,wba_prj_01HREAL1439,wba_ctr_01HREAL1407,wba_org_01HREAL563,developer,,,,Partners In Health implementing partner.
+wba_par_01HREAL1811,wba_prj_01HREAL1439,wba_ctr_01HREAL1407,wba_org_01HREAL1709,consultant,,,,DFBWCC clinical partner.
+wba_par_01HREAL1812,wba_prj_01HREAL1439,wba_ctr_01HREAL1407,wba_org_01HREAL1710,consultant,,,,CHAI joint-venture partner.
+wba_par_01HREAL1813,wba_prj_01HREAL1440,wba_ctr_01HREAL1408,wba_org_01HREAL134,sponsor,wba_date_01HREAL123,,,DP World sponsor through the DP World Dakar joint venture.
+wba_par_01HREAL1814,wba_prj_01HREAL1440,wba_ctr_01HREAL1408,wba_org_01HREAL1714,developer,wba_date_01HREAL123,,,Port Autonome de Dakar partner in the joint venture and port authority.
+wba_par_01HREAL1815,wba_prj_01HREAL1440,wba_ctr_01HREAL1408,wba_org_01HREAL1715,developer,wba_date_01HREAL123,,,DP World Dakar S.A. joint-venture developer and future terminal operator.
+wba_par_01HREAL1816,wba_prj_01HREAL1440,wba_ctr_01HREAL1410,wba_org_01HREAL126,contractor,wba_date_01HREAL473,,,"Access-channel dredging, turning basin, berth pocket and reclamation works."
+wba_par_01HREAL1817,wba_prj_01HREAL1440,,wba_org_01HREAL152,contractor,wba_date_01HREAL1923,,,Identified by Senegal’s Presidency as participating in construction; package boundaries not published.
+wba_par_01HREAL1818,wba_prj_01HREAL1441,wba_ctr_01HREAL1409,wba_org_01HREAL134,jv,wba_date_01HREAL1937,,60,DP World indirectly holds 60% of DP World Dakar and operational control.
+wba_par_01HREAL1819,wba_prj_01HREAL1441,wba_ctr_01HREAL1409,wba_org_01HREAL1714,jv,wba_date_01HREAL1937,,40,Port Autonome de Dakar holds 40% of DP World Dakar.
+wba_par_01HREAL1820,wba_prj_01HREAL1441,wba_ctr_01HREAL1409,wba_org_01HREAL1715,operator,wba_date_01HREAL1947,,,Concessionaire operating the container terminal; operations began in 2008.
+wba_par_01HREAL1821,wba_prj_01HREAL1441,wba_ctr_01HREAL1409,wba_org_01HREAL038,financier,wba_date_01HREAL1948,,,EUR 47.5m AfDB loan for terminal works.
+wba_par_01HREAL1822,wba_prj_01HREAL1442,wba_ctr_01HREAL1412,wba_org_01HREAL1717,manager,wba_date_01HREAL566,,,CETUD is the delegated conceding authority and infrastructure project supervisor.
+wba_par_01HREAL1823,wba_prj_01HREAL1442,wba_ctr_01HREAL1411,wba_org_01HREAL007,contractor,wba_date_01HREAL1938,,,CRBC infrastructure contractor.
+wba_par_01HREAL1824,wba_prj_01HREAL1442,wba_ctr_01HREAL1412,wba_org_01HREAL1716,operator,wba_date_01HREAL566,,,"15-year concessionaire for rolling stock, operations and maintenance."
+wba_par_01HREAL1825,wba_prj_01HREAL1442,wba_ctr_01HREAL1411,wba_org_01HREAL452,financier,wba_date_01HREAL030,,,IDA financing for BRT infrastructure.
+wba_par_01HREAL1826,wba_prj_01HREAL1442,wba_ctr_01HREAL1411,wba_org_01HREAL408,financier,wba_date_01HREAL030,,,EIB financing for BRT infrastructure.
+wba_par_01HREAL1827,wba_prj_01HREAL1443,wba_ctr_01HREAL1413,wba_org_01HREAL1737,developer,wba_date_01HREAL124,,,Government of Senegal project owner and public contribution provider.
+wba_par_01HREAL1828,wba_prj_01HREAL1443,wba_ctr_01HREAL1413,wba_org_01HREAL007,contractor,wba_date_01HREAL124,,,ARCOP attributes the EPC contract and 25-year-6-month commercial operation to CRBC.
+wba_par_01HREAL1829,wba_prj_01HREAL1443,wba_ctr_01HREAL1413,wba_org_01HREAL1743,contractor,wba_date_01HREAL124,,,"AidData names CCCC First Highway Engineering Bureau as EPC contractor, conflicting with ARCOP’s CRBC attribution."
+wba_par_01HREAL1830,wba_prj_01HREAL1443,wba_ctr_01HREAL1413,wba_org_01HREAL003,financier,wba_date_01HREAL038,,,China Eximbank preferential buyer’s credit.
+wba_par_01HREAL1831,wba_prj_01HREAL1444,wba_ctr_01HREAL1414,wba_org_01HREAL1728,jv,wba_date_01HREAL1939,,35,Woodside held 35% and was operator of the development phase.
+wba_par_01HREAL1832,wba_prj_01HREAL1444,wba_ctr_01HREAL1414,wba_org_01HREAL1730,jv,wba_date_01HREAL1939,,40,Cairn held 40% at FID.
+wba_par_01HREAL1833,wba_prj_01HREAL1444,wba_ctr_01HREAL1414,wba_org_01HREAL1729,jv,wba_date_01HREAL1939,,15,FAR held 15% at FID.
+wba_par_01HREAL1834,wba_prj_01HREAL1444,wba_ctr_01HREAL1414,wba_org_01HREAL1727,jv,wba_date_01HREAL1939,,10,Petrosen held 10% with a right to increase to 18%.
+wba_par_01HREAL1835,wba_prj_01HREAL1444,wba_ctr_01HREAL1415,wba_org_01HREAL1731,contractor,wba_date_01HREAL1939,,,FPSO purchase and operations-and-maintenance contractor; O&M 10 years plus extension options.
+wba_par_01HREAL1836,wba_prj_01HREAL1445,wba_ctr_01HREAL1416,wba_org_01HREAL1725,developer,wba_date_01HREAL1940,,,RGS project owner and network company.
+wba_par_01HREAL1837,wba_prj_01HREAL1445,wba_ctr_01HREAL1416,wba_org_01HREAL1726,contractor,wba_date_01HREAL1940,,,EPC-F contractor group.
+wba_par_01HREAL1838,wba_prj_01HREAL1446,wba_ctr_01HREAL1417,wba_org_01HREAL1723,developer,wba_date_01HREAL646,,,Ndar Energies project company.
+wba_par_01HREAL1839,wba_prj_01HREAL1446,wba_ctr_01HREAL1417,wba_org_01HREAL1724,sponsor,wba_date_01HREAL646,,51,Aksa Enerji owns 51% and states it fully finances the EUR 375m investment.
+wba_par_01HREAL1840,wba_prj_01HREAL1446,wba_ctr_01HREAL1417,wba_org_01HREAL1719,jv,wba_date_01HREAL646,,15,Senelec holds 15% in Ndar Energies.
+wba_par_01HREAL1841,wba_prj_01HREAL1447,wba_ctr_01HREAL1418,wba_org_01HREAL301,developer,wba_date_01HREAL1942,,,OMVG project owner for the regional energy scheme.
+wba_par_01HREAL1842,wba_prj_01HREAL1447,wba_ctr_01HREAL1418,wba_org_01HREAL1740,contractor,wba_date_01HREAL1942,,,SAMVA consortium executing the works.
+wba_par_01HREAL1843,wba_prj_01HREAL1447,wba_ctr_01HREAL1418,wba_org_01HREAL161,contractor,wba_date_01HREAL1942,,,VINCI Construction Grands Projets and VINCI Terrassement are SAMVA consortium members.
+wba_par_01HREAL1844,wba_prj_01HREAL1447,wba_ctr_01HREAL1418,wba_org_01HREAL058,contractor,wba_date_01HREAL1942,,,Andritz Hydro is a SAMVA consortium member.
+wba_par_01HREAL1845,wba_prj_01HREAL1447,wba_ctr_01HREAL1418,wba_org_01HREAL1737,financier,wba_date_01HREAL124,,,Senegal mobilised EUR 388.3m for OMVG member states.
+wba_par_01HREAL1846,wba_prj_01HREAL1447,wba_ctr_01HREAL1418,wba_org_01HREAL1739,financier,,,,Phase 1 financier; amount and terms not stated in the reviewed Senegal sources.
+wba_par_01HREAL1847,wba_prj_01HREAL1448,wba_ctr_01HREAL1419,wba_org_01HREAL1719,manager,wba_date_01HREAL1943,,,"Senelec co-developer, tender issuer and national utility."
+wba_par_01HREAL1848,wba_prj_01HREAL1448,wba_ctr_01HREAL1419,wba_org_01HREAL1721,operator,wba_date_01HREAL1943,,,Malicounda Power SAS owner/operator.
+wba_par_01HREAL1849,wba_prj_01HREAL1448,wba_ctr_01HREAL1419,wba_org_01HREAL1722,sponsor,wba_date_01HREAL1943,,,Africa50 co-developer and partner convener.
+wba_par_01HREAL1850,wba_prj_01HREAL1448,wba_ctr_01HREAL1419,wba_org_01HREAL1720,sponsor,wba_date_01HREAL1943,,,Melec PowerGen main sponsor.
+wba_par_01HREAL1851,wba_prj_01HREAL1448,wba_ctr_01HREAL1419,wba_org_01HREAL1741,developer,wba_date_01HREAL1943,,,MP Energy developed the plant for Melec PowerGen following the Senelec tender.
+wba_par_01HREAL1852,wba_prj_01HREAL1448,,wba_org_01HREAL038,financier,wba_date_01HREAL1943,,,Senior debt provider; individual amount not stated.
+wba_par_01HREAL1853,wba_prj_01HREAL1448,,wba_org_01HREAL334,financier,wba_date_01HREAL1943,,,Senior debt provider; individual amount not stated.
+wba_par_01HREAL1854,wba_prj_01HREAL1448,,wba_org_01HREAL507,financier,wba_date_01HREAL1943,,,Senior debt provider; individual amount not stated.
+wba_par_01HREAL1855,wba_prj_01HREAL1448,,wba_org_01HREAL338,financier,wba_date_01HREAL1943,,,Senior debt provider; individual amount not stated.
+wba_par_01HREAL1856,wba_prj_01HREAL1449,wba_ctr_01HREAL1420,wba_org_01HREAL1718,developer,wba_date_01HREAL1933,,,SONES contracting authority and national water utility.
+wba_par_01HREAL1857,wba_prj_01HREAL1449,wba_ctr_01HREAL1420,wba_org_01HREAL271,contractor,wba_date_01HREAL1933,,,Eiffage group; contract entrusted through subsidiaries.
+wba_par_01HREAL1858,wba_prj_01HREAL1449,wba_ctr_01HREAL1420,wba_org_01HREAL053,contractor,wba_date_01HREAL1933,,,"Eiffage Sénégal, second-package contractor."
+wba_par_01HREAL1859,wba_prj_01HREAL1449,wba_ctr_01HREAL1420,wba_org_01HREAL052,contractor,wba_date_01HREAL1933,,,"Eiffage Génie Civil, second-package contractor."
+wba_par_01HREAL1860,wba_prj_01HREAL1449,,wba_org_01HREAL233,contractor,wba_date_01HREAL421,,,KMS 3 implementation partner for other works.
+wba_par_01HREAL1861,wba_prj_01HREAL1449,,wba_org_01HREAL1742,contractor,wba_date_01HREAL421,,,SADE named as a KMS 3 implementation partner.
+wba_par_01HREAL1862,wba_prj_01HREAL1449,,wba_org_01HREAL452,financier,,,,KMS 3 multilateral financier; individual allocation not stated.
+wba_par_01HREAL1863,wba_prj_01HREAL1449,,wba_org_01HREAL038,financier,,,,KMS 3 multilateral financier; individual allocation not stated.
+wba_par_01HREAL1864,wba_prj_01HREAL1449,,wba_org_01HREAL505,financier,,,,KMS 3 multilateral financier; individual allocation not stated.
+wba_par_01HREAL1865,wba_prj_01HREAL1449,,wba_org_01HREAL408,financier,,,,KMS 3 multilateral financier; individual allocation not stated.
+wba_par_01HREAL1866,wba_prj_01HREAL1449,,wba_org_01HREAL097,financier,,,,KMS 3 multilateral financier; individual allocation not stated.
+wba_par_01HREAL1867,wba_prj_01HREAL1450,wba_ctr_01HREAL1421,wba_org_01HREAL1732,developer,wba_date_01HREAL1944,,,Senergy II project company and plant operator.
+wba_par_01HREAL1868,wba_prj_01HREAL1450,wba_ctr_01HREAL1421,wba_org_01HREAL1733,sponsor,wba_date_01HREAL036,,,GreenWish Africa REN investment vehicle launched in Senegal in 2015.
+wba_par_01HREAL1869,wba_prj_01HREAL1451,wba_ctr_01HREAL1422,wba_org_01HREAL1737,developer,wba_date_01HREAL1945,,,Government project owner and borrower.
+wba_par_01HREAL1870,wba_prj_01HREAL1451,wba_ctr_01HREAL1422,wba_org_01HREAL1734,contractor,wba_date_01HREAL1945,,,"China Great Wall Industry Group, joint EPC contractor."
+wba_par_01HREAL1871,wba_prj_01HREAL1451,wba_ctr_01HREAL1422,wba_org_01HREAL1735,contractor,wba_date_01HREAL1945,,,"CHICO, joint EPC contractor."
+wba_par_01HREAL1872,wba_prj_01HREAL1451,wba_ctr_01HREAL1422,wba_org_01HREAL003,financier,wba_date_01HREAL050,,,China Eximbank loan agreement signed in 2016.
+wba_par_01HREAL1873,wba_prj_01HREAL1452,wba_ctr_01HREAL1423,wba_org_01HREAL1738,developer,wba_date_01HREAL030,,,SOGIP SA public project company and client.
+wba_par_01HREAL1874,wba_prj_01HREAL1452,wba_ctr_01HREAL1423,wba_org_01HREAL091,contractor,wba_date_01HREAL030,,,SUMMA design-and-build turnkey contractor.
+wba_par_01HREAL1875,wba_prj_01HREAL1452,wba_ctr_01HREAL1423,wba_org_01HREAL1736,financier,wba_date_01HREAL1936,,,Turk Eximbank financing for CICAD facilities including Dakar Arena.
+wba_par_01HREAL1876,wba_prj_01HREAL1453,wba_ctr_01HREAL1424,wba_org_01HREAL1754,developer,wba_date_01HREAL030,,,APRE is the project company referenced in AfDB supervision for the Achwa programme.
+wba_par_01HREAL1877,wba_prj_01HREAL1453,wba_ctr_01HREAL1424,wba_org_01HREAL1755,contractor,wba_date_01HREAL030,,,PAC lists Achwa 1 as completed construction work.
+wba_par_01HREAL1878,wba_prj_01HREAL1453,wba_ctr_01HREAL1424,wba_org_01HREAL094,manager,,,,MEMD is the BOOT concession authority for the Achwa programme.
+wba_par_01HREAL1879,wba_prj_01HREAL1454,wba_ctr_01HREAL1425,wba_org_01HREAL1754,developer,wba_date_01HREAL030,,,APRE project company and PPA counterparty.
+wba_par_01HREAL1880,wba_prj_01HREAL1454,wba_ctr_01HREAL1425,wba_org_01HREAL1755,contractor,wba_date_01HREAL030,,,PAC lists Achwa 2 as completed construction work.
+wba_par_01HREAL1881,wba_prj_01HREAL1454,wba_ctr_01HREAL1425,wba_org_01HREAL1763,operator,wba_date_01HREAL1974,wba_date_01HREAL499,,Global Power Generation was initially O&M contractor; O&M was to transfer to APRE on 31 July 2022.
+wba_par_01HREAL1882,wba_prj_01HREAL1454,wba_ctr_01HREAL1425,wba_org_01HREAL038,financier,wba_date_01HREAL030,,,AfDB senior loan of up to USD19.1m.
+wba_par_01HREAL1883,wba_prj_01HREAL1455,wba_ctr_01HREAL1426,wba_org_01HREAL1749,developer,wba_date_01HREAL036,,,UCAA is the airport authority and project counterpart.
+wba_par_01HREAL1884,wba_prj_01HREAL1455,wba_ctr_01HREAL1426,wba_org_01HREAL008,contractor,wba_date_01HREAL1975,,,China Communications Construction Company is carrying out the expansion works.
+wba_par_01HREAL1885,wba_prj_01HREAL1455,wba_ctr_01HREAL1426,wba_org_01HREAL003,financier,wba_date_01HREAL036,,,China Exim concessional loan financing.
+wba_par_01HREAL1886,wba_prj_01HREAL1456,wba_ctr_01HREAL1427,wba_org_01HREAL281,developer,,,,Ministry of Works and Transport is the government project owner.
+wba_par_01HREAL1887,wba_prj_01HREAL1456,wba_ctr_01HREAL1427,wba_org_01HREAL1756,contractor,,,,Initial airport construction contractor joint venture.
+wba_par_01HREAL1888,wba_prj_01HREAL1456,wba_ctr_01HREAL1428,wba_org_01HREAL1757,contractor,wba_date_01HREAL1959,,,SAMCO National Construction Company Ltd for the passenger terminal.
+wba_par_01HREAL1889,wba_prj_01HREAL1457,wba_ctr_01HREAL1429,wba_org_01HREAL059,developer,,,,Uganda National Roads Authority is the employer.
+wba_par_01HREAL1890,wba_prj_01HREAL1457,wba_ctr_01HREAL1429,wba_org_01HREAL1758,contractor,wba_date_01HREAL1976,,,Shimizu–Konoike Joint Venture for Lot 1.
+wba_par_01HREAL1891,wba_prj_01HREAL1457,wba_ctr_01HREAL1429,wba_org_01HREAL040,financier,wba_date_01HREAL1960,,,JICA ODA loan of up to JPY19.989bn.
+wba_par_01HREAL1892,wba_prj_01HREAL1458,wba_ctr_01HREAL1430,wba_org_01HREAL059,developer,wba_date_01HREAL1915,,,UNRA project owner.
+wba_par_01HREAL1893,wba_prj_01HREAL1458,wba_ctr_01HREAL1430,wba_org_01HREAL019,contractor,wba_date_01HREAL1915,,,China Civil Engineering Construction Corporation.
+wba_par_01HREAL1894,wba_prj_01HREAL1458,wba_ctr_01HREAL1430,wba_org_01HREAL038,financier,wba_date_01HREAL020,,,African Development Bank financing.
+wba_par_01HREAL1895,wba_prj_01HREAL1459,wba_ctr_01HREAL1431,wba_org_01HREAL1748,developer,wba_date_01HREAL1978,,,NWSC is employer and plant owner.
+wba_par_01HREAL1896,wba_prj_01HREAL1459,wba_ctr_01HREAL1431,wba_org_01HREAL1761,contractor,wba_date_01HREAL1978,,,Sogea-Satom in joint venture with Suez International.
+wba_par_01HREAL1897,wba_prj_01HREAL1459,wba_ctr_01HREAL1431,wba_org_01HREAL097,financier,wba_date_01HREAL008,,,AFD was the majority international funder.
+wba_par_01HREAL1898,wba_prj_01HREAL1459,wba_ctr_01HREAL1431,wba_org_01HREAL478,financier,wba_date_01HREAL008,,,EU Africa Infrastructure Trust Fund.
+wba_par_01HREAL1899,wba_prj_01HREAL1459,wba_ctr_01HREAL1431,wba_org_01HREAL408,financier,wba_date_01HREAL008,,,European Investment Bank.
+wba_par_01HREAL1900,wba_prj_01HREAL1459,wba_ctr_01HREAL1431,wba_org_01HREAL1762,financier,wba_date_01HREAL008,,,KfW.
+wba_par_01HREAL1901,wba_prj_01HREAL1460,wba_ctr_01HREAL1432,wba_org_01HREAL1751,sponsor,wba_date_01HREAL008,,,Xsabo Group developed the project and arranged financing.
+wba_par_01HREAL1902,wba_prj_01HREAL1460,wba_ctr_01HREAL1432,wba_org_01HREAL1752,developer,wba_date_01HREAL008,,,MSS Xsabo Power Limited is project owner and EPC client.
+wba_par_01HREAL1903,wba_prj_01HREAL1460,wba_ctr_01HREAL1432,wba_org_01HREAL1753,contractor,wba_date_01HREAL008,,,RIC Energy signed the EPC contract.
+wba_par_01HREAL1904,wba_prj_01HREAL1460,,wba_org_01HREAL397,contractor,,,,JIVO Energy also describes delivering the turnkey EPC; package relationship to RIC Energy is not stated.
+wba_par_01HREAL1905,wba_prj_01HREAL1461,wba_ctr_01HREAL1433,wba_org_01HREAL094,manager,wba_date_01HREAL1972,,,MEMD is a party to the Implementation Agreement.
+wba_par_01HREAL1906,wba_prj_01HREAL1461,wba_ctr_01HREAL1433,wba_org_01HREAL1745,developer,wba_date_01HREAL1972,,40,UNOC holds 40% of the refinery project.
+wba_par_01HREAL1907,wba_prj_01HREAL1461,wba_ctr_01HREAL1433,wba_org_01HREAL1746,sponsor,wba_date_01HREAL1972,,60,Alpha MBM Investments LLC holds 60% and is lead partner.
+wba_par_01HREAL1908,wba_prj_01HREAL1462,,wba_org_01HREAL281,manager,wba_date_01HREAL1968,,,Ministry of Works and Transport is the PPP contracting authority.
+wba_par_01HREAL1909,wba_prj_01HREAL1462,,wba_org_01HREAL038,financier,wba_date_01HREAL1969,,,AfDB offered USD200m as part financing and was reviewing the project contract.
+wba_par_01HREAL1910,wba_prj_01HREAL1462,,wba_org_01HREAL282,financier,wba_date_01HREAL1980,,,MoFPED committed to cover a USD75m Phase 1 viability-gap funding shortfall in FY2028/29.
+wba_par_01HREAL1911,wba_prj_01HREAL1463,,wba_org_01HREAL1747,developer,wba_date_01HREAL050,,,UEGCL is the implementing agency and project owner.
+wba_par_01HREAL1912,wba_prj_01HREAL1463,,wba_org_01HREAL1760,consultant,wba_date_01HREAL030,,,ILF Consulting Engineers Austria GmbH is owner’s engineer.
+wba_par_01HREAL1913,wba_prj_01HREAL1463,,wba_org_01HREAL1762,financier,wba_date_01HREAL050,,,KfW concessional loan; financing cancelled.
+wba_par_01HREAL1914,wba_prj_01HREAL1463,,wba_org_01HREAL097,financier,wba_date_01HREAL050,,,AFD concessional loan; financing cancelled per UEGCL 2025 annual report.
+wba_par_01HREAL1915,wba_prj_01HREAL1464,,wba_org_01HREAL1747,developer,wba_date_01HREAL1865,,,UEGCL is implementing entity.
+wba_par_01HREAL1916,wba_prj_01HREAL1464,,wba_org_01HREAL478,financier,wba_date_01HREAL1865,,,EUR20m EU investment grant.
+wba_par_01HREAL1917,wba_prj_01HREAL1464,,wba_org_01HREAL408,financier,wba_date_01HREAL1865,,,EUR65m EIB co-financing.
+wba_par_01HREAL1918,wba_prj_01HREAL1464,,wba_org_01HREAL097,financier,wba_date_01HREAL1865,,,AFD listed as project partner in UEGCL Strategic Plan; share of EUR85m other co-financing not allocated in EC fiche.
+wba_par_01HREAL1919,wba_prj_01HREAL1464,,wba_org_01HREAL094,manager,wba_date_01HREAL1865,,,MEMD is a main public counterpart.
+wba_par_01HREAL1920,wba_prj_01HREAL1464,,wba_org_01HREAL282,manager,wba_date_01HREAL1865,,,MoFPED is a main public counterpart.
+wba_par_01HREAL1921,wba_prj_01HREAL1465,wba_ctr_01HREAL1434,wba_org_01HREAL059,developer,wba_date_01HREAL103,,,UNRA is the road authority; project was fully government-funded.
+wba_par_01HREAL1922,wba_prj_01HREAL1465,wba_ctr_01HREAL1434,wba_org_01HREAL1759,contractor,wba_date_01HREAL103,,,Kolin Construction Ltd constructed the road in 2011–2014.
+wba_par_01HREAL1923,wba_prj_01HREAL1466,wba_ctr_01HREAL1435,wba_org_01HREAL1765,manager,,,,Ministry of Tourism and Antiquities commissioned the museum.
+wba_par_01HREAL1924,wba_prj_01HREAL1466,wba_ctr_01HREAL1435,wba_org_01HREAL1766,contractor,,,,BESIX delivered the museum in joint venture with Orascom Construction.
+wba_par_01HREAL1925,wba_prj_01HREAL1466,wba_ctr_01HREAL1435,wba_org_01HREAL251,jv,,,,Orascom Construction was BESIX's joint-venture partner on the museum.
+wba_par_01HREAL1926,wba_prj_01HREAL1466,,wba_org_01HREAL1764,architect,,,,Heneghan Peng was selected in 2003 to design the museum.
+wba_par_01HREAL1927,wba_prj_01HREAL1467,wba_ctr_01HREAL1436,wba_org_01HREAL1797,manager,,,,Government of Egypt counterparty for the Ras El Hekma investment agreement.
+wba_par_01HREAL1928,wba_prj_01HREAL1467,wba_ctr_01HREAL1436,wba_org_01HREAL1767,sponsor,,,,ADQ leads the $35bn Ras El Hekma investment.
+wba_par_01HREAL1929,wba_prj_01HREAL1468,wba_ctr_01HREAL1437,wba_org_01HREAL1768,manager,,,,Suez Canal Authority manages the canal and expansion.
+wba_par_01HREAL1930,wba_prj_01HREAL1469,wba_ctr_01HREAL1438,wba_org_01HREAL1770,manager,,,,EGAS granted the Zohr development lease.
+wba_par_01HREAL1931,wba_prj_01HREAL1469,wba_ctr_01HREAL1438,wba_org_01HREAL1769,developer,,,,Eni is Zohr operator with a 50% contractor-share stake.
+wba_par_01HREAL1932,wba_prj_01HREAL1469,,wba_org_01HREAL1771,consortium_member,,,,EGPC jointly holds Zohr operator Petrobel with Eni.
+wba_par_01HREAL1933,wba_prj_01HREAL1470,wba_ctr_01HREAL1439,wba_org_01HREAL1772,manager,,,,EETC is the Kom Ombo offtaker under the PPA.
+wba_par_01HREAL1934,wba_prj_01HREAL1470,wba_ctr_01HREAL1439,wba_org_01HREAL081,developer,,,,ACWA Power owns 100% of the Kom Ombo project company.
+wba_par_01HREAL1935,wba_prj_01HREAL1470,wba_ctr_01HREAL1439,wba_org_01HREAL1773,financier,,,,EBRD senior loan and equity bridge lender.
+wba_par_01HREAL1936,wba_prj_01HREAL1470,wba_ctr_01HREAL1439,wba_org_01HREAL334,financier,,,,OPEC Fund senior lender.
+wba_par_01HREAL1937,wba_prj_01HREAL1470,wba_ctr_01HREAL1439,wba_org_01HREAL038,financier,,,,AfDB senior lender.
+wba_par_01HREAL1938,wba_prj_01HREAL1470,wba_ctr_01HREAL1439,wba_org_01HREAL1774,financier,,,,Green Climate Fund senior lender.
+wba_par_01HREAL1939,wba_prj_01HREAL1470,wba_ctr_01HREAL1439,wba_org_01HREAL1775,financier,,,,Arab Bank senior lender.
+wba_par_01HREAL1940,wba_prj_01HREAL1470,wba_ctr_01HREAL1439,wba_org_01HREAL1776,financier,,,,APICORP equity bridge lender.
+wba_par_01HREAL1941,wba_prj_01HREAL1471,wba_ctr_01HREAL1440,wba_org_01HREAL1772,manager,,,,EETC is the Abydos offtaker under the 25-year PPA.
+wba_par_01HREAL1942,wba_prj_01HREAL1471,wba_ctr_01HREAL1440,wba_org_01HREAL1777,developer,,,,Abydos Solar Power Company is the project SPV.
+wba_par_01HREAL1943,wba_prj_01HREAL1471,,wba_org_01HREAL349,sponsor,,,,AMEA Power owns Abydos Solar Power Company through Al-Nowais Investments.
+wba_par_01HREAL1944,wba_prj_01HREAL1471,,wba_org_01HREAL1778,manager,,,,NREA leases the 10 km² government land to the project.
+wba_par_01HREAL1945,wba_prj_01HREAL1471,wba_ctr_01HREAL1440,wba_org_01HREAL426,financier,,,,IFC proposed up to $100m from its own account.
+wba_par_01HREAL1946,wba_prj_01HREAL1471,wba_ctr_01HREAL1440,wba_org_01HREAL511,financier,,,,FMO is a parallel lender and proposed a BESS extension loan.
+wba_par_01HREAL1947,wba_prj_01HREAL1471,wba_ctr_01HREAL1440,wba_org_01HREAL040,financier,,,,JICA is a project financier.
+wba_par_01HREAL1948,wba_prj_01HREAL1472,wba_ctr_01HREAL1441,wba_org_01HREAL1772,manager,,,,EETC is the Ras Ghareb offtaker.
+wba_par_01HREAL1949,wba_prj_01HREAL1472,wba_ctr_01HREAL1441,wba_org_01HREAL1779,developer,,,,"RGWE develops, builds, owns and operates the wind farm."
+wba_par_01HREAL1950,wba_prj_01HREAL1472,wba_ctr_01HREAL1441,wba_org_01HREAL1780,sponsor,,,40,ENGIE holds 40% of RGWE.
+wba_par_01HREAL1951,wba_prj_01HREAL1472,wba_ctr_01HREAL1441,wba_org_01HREAL292,consortium_member,,,,Toyota Tsusho jointly holds 40% with Eurus Energy.
+wba_par_01HREAL1952,wba_prj_01HREAL1472,wba_ctr_01HREAL1441,wba_org_01HREAL1781,consortium_member,,,,Eurus Energy jointly holds 40% with Toyota Tsusho.
+wba_par_01HREAL1953,wba_prj_01HREAL1472,wba_ctr_01HREAL1442,wba_org_01HREAL251,contractor,,,,Orascom was EPC contractor for civil works and electrical systems.
+wba_par_01HREAL1954,wba_prj_01HREAL1472,wba_ctr_01HREAL1441,wba_org_01HREAL251,consortium_member,,,20,Orascom Construction owns 20% of RGWE.
+wba_par_01HREAL1955,wba_prj_01HREAL1472,,wba_org_01HREAL655,supplier,,,,Siemens Gamesa supplied 125 turbines and 15-year maintenance.
+wba_par_01HREAL1956,wba_prj_01HREAL1473,wba_ctr_01HREAL1443,wba_org_01HREAL1782,manager,,,,Armed Forces Engineering Authority owns the plant.
+wba_par_01HREAL1957,wba_prj_01HREAL1473,wba_ctr_01HREAL1443,wba_org_01HREAL047,contractor,,,,Arab Contractors built the plant in joint venture with Orascom.
+wba_par_01HREAL1958,wba_prj_01HREAL1473,wba_ctr_01HREAL1443,wba_org_01HREAL251,contractor,,,,Orascom Construction built the plant in joint venture with Arab Contractors.
+wba_par_01HREAL1959,wba_prj_01HREAL1473,wba_ctr_01HREAL1444,wba_org_01HREAL251,operator,,,,Orascom began a ten-year O&M contract in December 2021.
+wba_par_01HREAL1960,wba_prj_01HREAL1474,wba_ctr_01HREAL1445,wba_org_01HREAL1783,developer,,,,ERC is the project company and refinery owner.
+wba_par_01HREAL1961,wba_prj_01HREAL1474,wba_ctr_01HREAL1445,wba_org_01HREAL1784,sponsor,,,,Qalaa Holdings led the ERC project and investor group.
+wba_par_01HREAL1962,wba_prj_01HREAL1474,,wba_org_01HREAL1771,sponsor,,,15,EGPC owns 15% of ERC and is the 25-year offtaker.
+wba_par_01HREAL1963,wba_prj_01HREAL1474,,wba_org_01HREAL1785,supplier,,,,Cairo Oil Refinery Company supplies fuel-oil feedstock.
+wba_par_01HREAL1964,wba_prj_01HREAL1474,wba_ctr_01HREAL1445,wba_org_01HREAL1786,contractor,,,,GS Engineering & Construction was EPC contractor in consortium with Mitsui.
+wba_par_01HREAL1965,wba_prj_01HREAL1474,wba_ctr_01HREAL1445,wba_org_01HREAL075,contractor,,,,Mitsui & Co. was EPC contractor in consortium with GS Engineering & Construction.
+wba_par_01HREAL1966,wba_prj_01HREAL1474,,wba_org_01HREAL426,financier,,,,IFC disclosed the ERC project financing structure.
+wba_par_01HREAL1967,wba_prj_01HREAL1475,wba_ctr_01HREAL1447,wba_org_01HREAL1787,manager,,,,National Authority for Tunnels is responsible for Cairo Metro Line 3.
+wba_par_01HREAL1968,wba_prj_01HREAL1475,wba_ctr_01HREAL1447,wba_org_01HREAL161,contractor,,,,VINCI led the Phase 1 civil engineering consortium.
+wba_par_01HREAL1969,wba_prj_01HREAL1475,wba_ctr_01HREAL1447,wba_org_01HREAL086,contractor,,,,Bouygues Travaux Publics was a Phase 1 consortium member.
+wba_par_01HREAL1970,wba_prj_01HREAL1475,wba_ctr_01HREAL1447,wba_org_01HREAL251,contractor,,,,Orascom was a Phase 1 consortium member.
+wba_par_01HREAL1971,wba_prj_01HREAL1475,wba_ctr_01HREAL1447,wba_org_01HREAL047,contractor,,,,Arab Contractors was a Phase 1 consortium member.
+wba_par_01HREAL1972,wba_prj_01HREAL1475,,wba_org_01HREAL1798,supplier,,,,ECPC was sole tunnel-segment producer for all 21 underground stations.
+wba_par_01HREAL1973,wba_prj_01HREAL1476,wba_ctr_01HREAL1448,wba_org_01HREAL1788,manager,,,,Future of Egypt Authority implements the New Delta project.
+wba_par_01HREAL1974,wba_prj_01HREAL1476,wba_ctr_01HREAL1448,wba_org_01HREAL1797,financier,,,,SIS reports EGP5bn of total investments in the cultivated area.
+wba_par_01HREAL1975,wba_prj_01HREAL1477,wba_ctr_01HREAL1449,wba_org_01HREAL1778,manager,,,,NREA owns the Gulf of Suez 1 wind farm.
+wba_par_01HREAL1976,wba_prj_01HREAL1477,wba_ctr_01HREAL1449,wba_org_01HREAL012,contractor,,,,Vestas supplied and installed 70 turbines and managed EPC works.
+wba_par_01HREAL1977,wba_prj_01HREAL1477,wba_ctr_01HREAL1449,wba_org_01HREAL408,financier,,,,European Investment Bank co-financier.
+wba_par_01HREAL1978,wba_prj_01HREAL1477,wba_ctr_01HREAL1449,wba_org_01HREAL1762,financier,,,,KfW co-financier.
+wba_par_01HREAL1979,wba_prj_01HREAL1477,wba_ctr_01HREAL1449,wba_org_01HREAL097,financier,,,,Agence Française de Développement co-financier.
+wba_par_01HREAL1980,wba_prj_01HREAL1477,wba_ctr_01HREAL1449,wba_org_01HREAL1789,financier,,,,European Commission co-financier.
+wba_par_01HREAL1981,wba_prj_01HREAL1478,wba_ctr_01HREAL1450,wba_org_01HREAL1790,manager,,,,SCZone is the port authority for Ain Sokhna.
+wba_par_01HREAL1982,wba_prj_01HREAL1478,wba_ctr_01HREAL1450,wba_org_01HREAL1791,manager,,,,Ministry of Transport oversees the port expansion.
+wba_par_01HREAL1983,wba_prj_01HREAL1478,wba_ctr_01HREAL1450,wba_org_01HREAL1795,contractor,,,,Hassan Allam Construction worked on the expansion.
+wba_par_01HREAL1984,wba_prj_01HREAL1478,wba_ctr_01HREAL1450,wba_org_01HREAL047,contractor,,,,The Arab Contractors worked on the expansion.
+wba_par_01HREAL1985,wba_prj_01HREAL1478,wba_ctr_01HREAL1450,wba_org_01HREAL1796,supplier,,,,Holcim supplied low-carbon cement and concrete.
+wba_par_01HREAL1986,wba_prj_01HREAL1478,wba_ctr_01HREAL1451,wba_org_01HREAL1792,operator,,,,Hutchison Ports is in the Terminal 1 operating consortium.
+wba_par_01HREAL1987,wba_prj_01HREAL1478,wba_ctr_01HREAL1451,wba_org_01HREAL1793,operator,,,,CMA CGM is in the Terminal 1 operating consortium.
+wba_par_01HREAL1988,wba_prj_01HREAL1478,wba_ctr_01HREAL1451,wba_org_01HREAL1794,operator,,,,COSCO Shipping is in the Terminal 1 operating consortium.
+wba_par_01HREAL1989,wba_prj_01HREAL1479,wba_ctr_01HREAL1452,wba_org_01HREAL082,manager,,,,MASEN selected the consortium and is the public counterparty for Noor Midelt I.
+wba_par_01HREAL1990,wba_prj_01HREAL1479,,wba_org_01HREAL154,developer,,,,EDF Renewables leads the successful Noor Midelt I consortium.
+wba_par_01HREAL1991,wba_prj_01HREAL1479,,wba_org_01HREAL236,sponsor,,,,Masdar is a consortium member for Noor Midelt I.
+wba_par_01HREAL1992,wba_prj_01HREAL1479,,wba_org_01HREAL1801,sponsor,,,,Green of Africa is a consortium member for Noor Midelt I.
+wba_par_01HREAL1993,wba_prj_01HREAL1479,wba_ctr_01HREAL1452,wba_org_01HREAL639,contractor,,,,China Energy Engineering Corporation signed the Noor Midelt I EPC contract on 27 August 2026.
+wba_par_01HREAL1994,wba_prj_01HREAL1480,,wba_org_01HREAL081,developer,,,,ACWA Power developed the Khalladi wind farm.
+wba_par_01HREAL1995,wba_prj_01HREAL1480,,wba_org_01HREAL1802,sponsor,,,25,ARIF owns 25% of ACWA Power Khalladi.
+wba_par_01HREAL1996,wba_prj_01HREAL1480,,wba_org_01HREAL1803,manager,,,,Infra Invest manages the Argan Infrastructure Fund.
+wba_par_01HREAL1997,wba_prj_01HREAL1480,,wba_org_01HREAL1773,financier,,,,EBRD provided the main long-term debt for Khalladi.
+wba_par_01HREAL1998,wba_prj_01HREAL1480,,wba_org_01HREAL1804,financier,,,,Clean Technology Fund co-financed Khalladi alongside EBRD.
+wba_par_01HREAL1999,wba_prj_01HREAL1480,,wba_org_01HREAL1805,financier,,,,BMCE Bank of Africa co-financed Khalladi.
+wba_par_01HREAL2000,wba_prj_01HREAL1480,wba_ctr_01HREAL1453,wba_org_01HREAL012,supplier,,,,Vestas supplied the 40 turbines and provides production and maintenance.
+wba_par_01HREAL2001,wba_prj_01HREAL1481,wba_ctr_01HREAL1454,wba_org_01HREAL1800,manager,,,,ONEE is the offtaker under the 20-year Tarfaya PPA.
+wba_par_01HREAL2002,wba_prj_01HREAL1481,wba_ctr_01HREAL1454,wba_org_01HREAL1806,developer,,,,TAREC built and operates the Tarfaya wind farm under the BOOT PPA.
+wba_par_01HREAL2003,wba_prj_01HREAL1481,wba_ctr_01HREAL1454,wba_org_01HREAL1780,sponsor,,,50,ENGIE owns 50% of TAREC.
+wba_par_01HREAL2004,wba_prj_01HREAL1481,wba_ctr_01HREAL1454,wba_org_01HREAL1799,sponsor,,,50,Nareva owns 50% of TAREC.
+wba_par_01HREAL2005,wba_prj_01HREAL1482,wba_ctr_01HREAL1455,wba_org_01HREAL1800,manager,,,,ONEE is the project organiser for Jbel Lahdid.
+wba_par_01HREAL2006,wba_prj_01HREAL1482,wba_ctr_01HREAL1455,wba_org_01HREAL082,manager,,,,MASEN signed the Jbel Lahdid project contracts with ONEE and the developers.
+wba_par_01HREAL2007,wba_prj_01HREAL1482,wba_ctr_01HREAL1455,wba_org_01HREAL1799,developer,,,,Nareva is a private developer in the Nareva-Enel Green Power group.
+wba_par_01HREAL2008,wba_prj_01HREAL1482,wba_ctr_01HREAL1455,wba_org_01HREAL1807,developer,,,,Enel Green Power is a private developer in the Nareva-Enel Green Power group.
+wba_par_01HREAL2009,wba_prj_01HREAL1482,,wba_org_01HREAL655,contractor,,,,Siemens Gamesa built the 54 Jbel Lahdid turbines.
+wba_par_01HREAL2010,wba_prj_01HREAL1482,,wba_org_01HREAL1762,financier,,,,KfW provided EUR 200m and led the international financing.
+wba_par_01HREAL2011,wba_prj_01HREAL1482,,wba_org_01HREAL408,financier,,,,EIB provided a EUR 200m loan for the two wind farms.
+wba_par_01HREAL2012,wba_prj_01HREAL1482,,wba_org_01HREAL478,financier,,,,European Union provided a EUR 15m grant for the two wind farms.
+wba_par_01HREAL2013,wba_prj_01HREAL1483,wba_ctr_01HREAL1456,wba_org_01HREAL1800,manager,,,,ONEE is a counterparty to the 20-year Taza PPA.
+wba_par_01HREAL2014,wba_prj_01HREAL1483,wba_ctr_01HREAL1456,wba_org_01HREAL082,manager,,,,MASEN is a counterparty to the 20-year Taza PPA.
+wba_par_01HREAL2015,wba_prj_01HREAL1483,wba_ctr_01HREAL1456,wba_org_01HREAL154,sponsor,,,60,EDF Renewables represents 60% of the private interests in Taza.
+wba_par_01HREAL2016,wba_prj_01HREAL1483,wba_ctr_01HREAL1456,wba_org_01HREAL075,sponsor,,,40,Mitsui & Co. represents 40% of the private interests in Taza.
+wba_par_01HREAL2017,wba_prj_01HREAL1483,,wba_org_01HREAL1808,sponsor,,,,Hassan II Fund could take part in the Moroccan public stake of up to 35%.
+wba_par_01HREAL2018,wba_prj_01HREAL1483,,wba_org_01HREAL1809,financier,,,,JBIC is a Taza wind farm financier.
+wba_par_01HREAL2019,wba_prj_01HREAL1483,,wba_org_01HREAL1810,financier,,,,NEXI is a Taza wind farm financing provider.
+wba_par_01HREAL2020,wba_prj_01HREAL1483,,wba_org_01HREAL1811,financier,,,,SMBC is a Taza wind farm financier.
+wba_par_01HREAL2021,wba_prj_01HREAL1483,,wba_org_01HREAL1812,financier,,,,MUFG Bank is a Taza wind farm financier.
+wba_par_01HREAL2022,wba_prj_01HREAL1483,,wba_org_01HREAL1805,financier,,,,Bank of Africa is a Taza wind farm financier.
+wba_par_01HREAL2023,wba_prj_01HREAL1484,wba_ctr_01HREAL1457,wba_org_01HREAL1800,manager,,,,ONEE is the public counterparty for the Agadir desalination PPP.
+wba_par_01HREAL2024,wba_prj_01HREAL1484,wba_ctr_01HREAL1457,wba_org_01HREAL1814,manager,,,,The Ministry of Agriculture is the public counterparty for the Agadir desalination PPP.
+wba_par_01HREAL2025,wba_prj_01HREAL1484,wba_ctr_01HREAL1457,wba_org_01HREAL1813,developer,,,,Coxabengoa was awarded the 30-year Agadir PPP in 2017.
+wba_par_01HREAL2026,wba_prj_01HREAL1484,wba_ctr_01HREAL1457,wba_org_01HREAL1813,contractor,,,,"Coxabengoa is responsible for design, construction, financing and operation."
+wba_par_01HREAL2027,wba_prj_01HREAL1484,wba_ctr_01HREAL1457,wba_org_01HREAL1813,operator,,,,Coxabengoa operates the Agadir plant over the 30-year PPP.
+wba_par_01HREAL2028,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1800,manager,,,,ONEE is the public counterparty for the Casablanca desalination PPP.
+wba_par_01HREAL2029,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1815,developer,,,,Al Baidaa Desalination Company is the Casablanca project company.
+wba_par_01HREAL2030,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1816,sponsor,,,50,ACCIONA owns 50% of Al Baidaa Desalination Company.
+wba_par_01HREAL2031,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1816,contractor,,,,ACCIONA is responsible for construction of the Casablanca plant.
+wba_par_01HREAL2032,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1816,operator,,,,ACCIONA is responsible for operation and maintenance for 27 years.
+wba_par_01HREAL2033,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1801,sponsor,,,45,Green of Africa owns 45% of Al Baidaa Desalination Company.
+wba_par_01HREAL2034,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1817,sponsor,,,5,AfriquiaGaz owns 5% of Al Baidaa Desalination Company.
+wba_par_01HREAL2035,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1818,financier,,,,ICO channels FIEM financing to the Casablanca desalination plant.
+wba_par_01HREAL2036,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1819,financier,,,,Société Générale is a Casablanca desalination lender.
+wba_par_01HREAL2037,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1824,financier,,,,Cesce provides cover for Société Générale through its Green Investment Policy.
+wba_par_01HREAL2038,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1820,financier,,,,Attijariwafa Bank is a Casablanca desalination lender.
+wba_par_01HREAL2039,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1821,financier,,,,Banque Centrale Populaire is a Casablanca desalination lender.
+wba_par_01HREAL2040,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1805,financier,,,,Bank of Africa is a Casablanca desalination lender.
+wba_par_01HREAL2041,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1822,financier,,,,Caixa is a Casablanca desalination lender.
+wba_par_01HREAL2042,wba_prj_01HREAL1485,wba_ctr_01HREAL1458,wba_org_01HREAL1823,financier,,,,COFIDES is a Casablanca desalination lender.
+wba_par_01HREAL2043,wba_prj_01HREAL1486,wba_ctr_01HREAL1459,wba_org_01HREAL1825,manager,,,,The Ministry of Equipment and Water is building Dakhla Atlantic Port.
+wba_par_01HREAL2044,wba_prj_01HREAL1486,wba_ctr_01HREAL1459,wba_org_01HREAL326,contractor,,,50,SGTM is a 50% member of the SGTM-SOMAGEC SUD construction joint venture.
+wba_par_01HREAL2045,wba_prj_01HREAL1486,wba_ctr_01HREAL1459,wba_org_01HREAL1827,contractor,,,50,SOMAGEC SUD is a 50% member of the SGTM-SOMAGEC SUD construction joint venture.
+wba_par_01HREAL2046,wba_prj_01HREAL1486,wba_ctr_01HREAL1459,wba_org_01HREAL1828,manager,,,,"Marine Construction Maroc is the project-management vehicle formed by SGTM, SOMAGEC and SOMAGEC SUD."
+wba_par_01HREAL2047,wba_prj_01HREAL1486,,wba_org_01HREAL1829,consultant,,,,SOCOTEC has a reported works-surveillance role on Dakhla Atlantic Port.
+wba_par_01HREAL2048,wba_prj_01HREAL1487,,wba_org_01HREAL1830,manager,,,,ONCF owns and promotes the Kenitra-Marrakech high-speed rail extension.
+wba_par_01HREAL2049,wba_prj_01HREAL1487,wba_ctr_01HREAL1460,wba_org_01HREAL372,contractor,,,,Colas Rail won the Casablanca-section railway works contract in November 2026.
+wba_par_01HREAL2050,wba_prj_01HREAL1487,wba_ctr_01HREAL1461,wba_org_01HREAL125,supplier,,,,Alstom is supplying 18 high-speed trains to ONCF.
+wba_par_01HREAL2051,wba_prj_01HREAL1487,wba_ctr_01HREAL1462,wba_org_01HREAL1831,supplier,,,,CAF is supplying seven 200 km/h intercity trains to ONCF.
+wba_par_01HREAL2052,wba_prj_01HREAL1488,wba_ctr_01HREAL1463,wba_org_01HREAL1800,manager,,,,ONEE is the project owner and EPC counterparty for Jerada.
+wba_par_01HREAL2053,wba_prj_01HREAL1488,wba_ctr_01HREAL1463,wba_org_01HREAL003,financier,,,,China Eximbank provided the $299.88m preferential buyer's credit.
+wba_par_01HREAL2054,wba_prj_01HREAL1488,wba_ctr_01HREAL1463,wba_org_01HREAL592,contractor,,,,SEPCOIII signed the Jerada EPC contract on 25 July 2013.
+wba_par_01HREAL2055,wba_prj_01HREAL1489,wba_ctr_01HREAL1464,wba_org_01HREAL1800,manager,,,,ONEE is the project owner of Ain Beni Mathar.
+wba_par_01HREAL2056,wba_prj_01HREAL1489,,wba_org_01HREAL038,financier,,,,AfDB is reported as an Ain Beni Mathar financier.
+wba_par_01HREAL2057,wba_prj_01HREAL1489,,wba_org_01HREAL1818,financier,,,,ICO is reported as an Ain Beni Mathar financier.
+wba_par_01HREAL2058,wba_prj_01HREAL1489,,wba_org_01HREAL1842,financier,,,,GEF provided a grant for the Ain Beni Mathar ISCC project.
+wba_par_01HREAL2059,wba_prj_01HREAL1489,,wba_org_01HREAL452,financier,,,,GEF supported the project in partnership with the World Bank.
+wba_par_01HREAL2060,wba_prj_01HREAL1489,wba_ctr_01HREAL1464,wba_org_01HREAL125,supplier,,,,Alstom supplied two gas turbines and one steam turbine.
+wba_par_01HREAL2061,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1832,developer,,,,SATT is the project company developing Mohammed VI Tangier Tech City.
+wba_par_01HREAL2062,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1833,sponsor,,,,TMSA is a Tanger Tech partner and framework agreement signatory.
+wba_par_01HREAL2063,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1805,sponsor,,,,Bank of Africa is a Tanger Tech partner and framework agreement signatory.
+wba_par_01HREAL2064,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1834,sponsor,,,,Beijing Zhonglu is a Tanger Tech partner and framework agreement signatory.
+wba_par_01HREAL2065,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL008,sponsor,,,,CCCC is a Tanger Tech partner and framework agreement signatory.
+wba_par_01HREAL2066,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL007,sponsor,,,,CRBC is a Tanger Tech partner and framework agreement signatory.
+wba_par_01HREAL2067,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1835,sponsor,,,,CCCC Investment Company is a Tanger Tech partner and framework agreement signatory.
+wba_par_01HREAL2068,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1836,manager,,,,The Ministry of Industry and Trade signed the Tanger Tech framework agreement.
+wba_par_01HREAL2069,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1837,manager,,,,The Ministry of Economy and Finance signed the Tanger Tech framework agreement.
+wba_par_01HREAL2070,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1825,manager,,,,The Ministry of Equipment and Water signed the Tanger Tech framework agreement.
+wba_par_01HREAL2071,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1839,manager,,,,The Wilaya of Tangier-Tétouan-Al Hoceima signed the Tanger Tech framework agreement.
+wba_par_01HREAL2072,wba_prj_01HREAL1490,wba_ctr_01HREAL1465,wba_org_01HREAL1838,manager,,,,The Tangier-Tétouan-Al Hoceima Regional Council signed the Tanger Tech framework agreement.
+wba_par_01HREAL2073,wba_prj_01HREAL1491,wba_ctr_01HREAL1466,wba_org_01HREAL1841,manager,,,,The Government of Morocco is the public counterparty for the Rabat desalination partnership.
+wba_par_01HREAL2074,wba_prj_01HREAL1491,wba_ctr_01HREAL1466,wba_org_01HREAL1840,developer,,,,Veolia is the exclusive partner to develop the Rabat desalination plant.
+wba_par_01HREAL2075,wba_prj_01HREAL1491,wba_ctr_01HREAL1466,wba_org_01HREAL1840,operator,,,,Veolia will operate the Rabat plant for 35 years.

@@ -8,6 +8,62 @@ All notable changes - follow Keep a Changelog + SemVer for schema, CalVer for da
 ### Changed
 - UI: compact sticky header (downloads moved to the sidebar Downloads card); project details are a slide-over panel on desktop (bottom sheet retained on mobile) with sticky Prev/Next, Zoom, and Copy-link toolbar and a metadata table; search is debounced and matches country names; Organizations view links show project names; Analytics charts labelled dataset-wide (they ignore Map filters).
 
+## [v0.9.30] - 2026-12-30
+### Added
+- Data: 439 to 452 projects (+13) from the Morocco review: Noor Midelt I Solar Project, Khalladi Wind Farm, Tarfaya Wind Farm, Jbel Lahdid Wind Farm, Taza Wind Farm, Agadir Desalination Plant, Casablanca Desalination Plant, Dakhla Atlantic Port, Kenitra-Marrakech High-Speed Rail Extension, Jerada Coal-Fired Power Plant, Ain Beni Mathar Integrated Solar Combined Cycle Power Plant, Mohammed VI Tangier Tech City and Rabat Desalination Plant. Added 44 organisations, 19 sources, 97 claims, 15 contracts, 87 participation records, 25 financing records, 24 events, 13 locations, 28 dates, 22 aliases, 44 organisation-country links, 6 organisation relations and 13 history rows; conflicting areas, capacities, costs, dates, lenders and statuses are retained in separate claims and notes. Validate and duplicate checks: 0 errors, 8 advisory similarity warnings; four reviewed distinct-project pairs added to the duplicate allowlist.
+- Country review: Morocco completed (20 projects) under `COUNTRY_ROADMAP.md`; next up Tanzania.
+- App: banner 452 REAL PROJECTS; fetches `/data/releases/v0.9.30/...`
+- Docs/API: current release links and row counts updated to v0.9.30; sitemap updated.
+- Releases: v0.9.30 snapshot (452 projects, 763 organisations, 723 sources, 1,648 claims).
+
+## [v0.9.29] - 2026-12-30
+### Added
+- Data: 426 to 439 projects (+13) from the Egypt review: Grand Egyptian Museum, Ras El Hekma, New Suez Canal expansion, Zohr gas field, Kom Ombo Solar PV, Abydos Solar PV, Ras Ghareb Wind Farm, Bahr El Baqar Wastewater Treatment Plant, Egyptian Refining Company (ERC) Mostorod Refinery, Cairo Metro Line 3, New Delta Project, Gulf of Suez 1 Wind Farm and Ain Sokhna Port Expansion. Added 35 organisations, 37 sources, 133 claims, 17 contracts, 66 participation records, 17 financing records, 21 events, 13 locations, 28 dates, 21 aliases, 35 organisation-country links, 5 organisation relations and 13 history rows; conflicting costs, capacities, dates, lenders and statuses are retained in separate claims and notes. Validate and duplicate checks: 0 errors, 5 advisory similarity warnings (pre-existing Uganda pairs).
+- Country review: Egypt completed (20 projects) under `COUNTRY_ROADMAP.md`; next up Morocco.
+- App: banner 439 REAL PROJECTS; fetches `/data/releases/v0.9.29/...`
+- Docs/API: current release links and row counts updated to v0.9.29; sitemap updated.
+- Releases: v0.9.29 snapshot (439 projects, 719 organisations, 704 sources, 1,551 claims).
+
+## [v0.9.28] - 2026-12-24
+### Added
+- Data: 413 to 426 projects (+13) from the Uganda review: Achwa 1 Hydropower Project, Achwa 2 Hydropower Project, Entebbe International Airport Upgrade and Expansion (Phase 1), Kabalega International Airport, Kampala Flyover Construction and Road Upgrading Project, Busega–Mpigi Expressway, Katosi Drinking Water Treatment Plant, Kabulasoke Solar Power Plant, Uganda Refinery Project (Kabaale), Kampala–Jinja Expressway, Muzizi Hydropower Project, Nalubaale–Kiira Hydropower Rehabilitation and Hoima–Kaiso–Tonya Road. Added 19 organisations, 28 sources, 117 claims, 11 contracts, 47 participation records, 12 financing records, 23 events, 13 locations, 30 dates, 12 aliases, 13 organisation-country links, 1 organisation relation and 13 history rows; conflicting costs, capacities, dates, lenders and statuses are retained in separate claims and notes. Validate and duplicate checks: 0 errors, 5 advisory similarity warnings; two reviewed distinct-project pairs added to the duplicate allowlist.
+- Country review: Uganda completed (21 projects) under `COUNTRY_ROADMAP.md`; next up Egypt.
+- App: banner 426 REAL PROJECTS; fetches `/data/releases/v0.9.28/...`
+- Docs/API: current release links and row counts updated to v0.9.28; sitemap updated.
+- Releases: v0.9.28 snapshot (426 projects, 684 organisations, 667 sources, 1,418 claims).
+
+## [v0.9.27] - 2026-12-24
+### Added
+- Data: 400 to 413 projects (+13) from the Senegal review: Port of Ndayane, Dakar Container Terminal Modernisation, Dakar BRT, Mbour–Fatick–Kaolack Toll Highway, Sangomar Phase 1, Réseau Gazier du Sénégal Segment Nord, Gandon 250 MW Solar Power Plant, Sambangalou Hydropower Project, Malicounda Power Plant, KMS 3 Water Supply, Bokhol Solar Power Plant, Foundiougne Toll Bridge and Dakar Arena. Added 31 organisations, 29 sources, 122 claims, 16 contracts, 63 participation records, 19 financing records, 30 events, 13 locations, 31 dates, 17 aliases, 25 organisation-country links, 4 organisation relations and 13 history rows; conflicting costs, capacities, dates, contractors, procurement and statuses are retained in separate claims and notes. Validate and duplicate checks: 0 errors, 0 warnings.
+- Country review: Senegal completed (21 projects) under `COUNTRY_ROADMAP.md`; next up Uganda.
+- App: banner 413 REAL PROJECTS; fetches `/data/releases/v0.9.27/...`
+- Docs/API: current release links and row counts updated to v0.9.27; sitemap updated.
+- Releases: v0.9.27 snapshot (413 projects, 665 organisations, 639 sources, 1,301 claims).
+
+## [v0.9.26] - 2026-12-23
+### Added
+- Data: 387 to 400 projects (+13) from the Rwanda review: Nyabarongo II Hydropower Project, Huye–Kibeho–Munini Road Upgrading Project, Kigali Urban Road Expansion Project, Sonatubes–Gahanga–Akagera Road Upgrading Project, China-aided 200 Borehole Project, Kayonza–Rusumo Road Rehabilitation and Widening Project, Base–Butaro–Kidaho Road Upgrading Project, Amahoro National Stadium Renovation and Expansion, Kigali Logistics Platform, Agahozo-Shalom 8.5 MW Solar Power Plant, Shema Power Lake Kivu Methane Gas Plant, Kigali Bulk Water Supply Project and Butaro Cancer Center of Excellence. Added 18 organisations, 25 sources, 59 claims, 13 contracts, 46 participation records, 8 financing records, 21 events, 13 locations, 30 dates, 12 aliases, 12 organisation-country links, 2 organisation relations and 13 history rows; conflicting costs, capacities, dates and statuses are retained in separate claims and notes. Validate and duplicate checks: 0 errors, 0 warnings after allowlisting reviewed distinct-road pairs.
+- Country review: Rwanda completed (21 projects) under `COUNTRY_ROADMAP.md`; next up Senegal.
+- App: banner 400 REAL PROJECTS; fetches `/data/releases/v0.9.26/...`
+- Docs/API: current release links and row counts updated to v0.9.26; sitemap updated.
+- Releases: v0.9.26 snapshot (400 projects, 634 organisations, 610 sources, 1,179 claims).
+
+## [v0.9.25] - 2026-12-23
+### Added
+- Data: 370 to 387 projects (+17) from the Nigeria review: Lagos–Calabar Coastal Highway, Abuja Light Rail Phase 1, Lagos Rail Mass Transit Red Line, Eastern Railway Rehabilitation and Reconstruction, Kaduna–Kano Railway Modernization, Ibadan–Kaduna Railway, Lagos–Calabar Coastal Railway, Mambilla Hydropower Project, Gurara II Hydropower Project, Kashimbila Hydropower Project, Kano Solar Project, Kainji Hydropower Rehabilitation, Nigeria LNG Train 7, Egina FPSO Development, Bonny Deep Sea Port, Nigeria Four Airport Terminal Expansion and Lagos–Ibadan Expressway Reconstruction. Added 27 organisations, 31 sources, 84 claims, 19 contracts, 28 participation records, 11 financing records, 27 events, 20 locations, 38 dates and 17 history rows; conflicting lengths, capacities, dates and statuses are retained in separate claims and notes. Validate and duplicate checks: 0 errors, 0 warnings after allowlisting reviewed similar project pairs.
+- Country review: Nigeria completed (26 projects) under `COUNTRY_ROADMAP.md`; next up Rwanda.
+- App: banner 387 REAL PROJECTS; fetches `/data/releases/v0.9.25/...`
+- Docs/API: current release links and row counts updated to v0.9.25; sitemap updated.
+- Releases: v0.9.25 snapshot (387 projects, 616 organisations, 585 sources, 1,120 claims).
+
+## [v0.9.24] - 2026-12-22
+### Added
+- Data: 344 to 370 projects (+26) from the Ethiopia review: Assela Wind Farm, Aysha II Wind Power Plant, Tekeze Hydropower Project, Gilgel Gibe II Hydropower Project, Genale Dawa III Hydropower Plant, Reppie Waste-to-Energy Plant, Addis Ababa–Adama Expressway, Qality Ring Road Interchange and Bulbula–Qilinto Road, Meskel Square–Bole International Airport Road Upgrade, Dire Dawa–Dewele Road, Modjo–Hawassa Highway Lot 4 (Arsi Negele–Hawassa), Addis Ababa Power Network Rehabilitation and Upgrading Project, Genale Dawa III–Yirga Alem–Wolayita Sodo–Hawassa Transmission Project, Addis Ababa River Bank Green Development Project, Adama, Jimma, Bahir Dar, Kombolcha, Mekelle, Semera, Debre Berhan, Dire Dawa, Bole Lemi II, Kilinto and Arerti industrial parks, and Arerti Ceramic Manufacturing Plant. Added 35 organisations, 33 sources, 135 claims, 27 contracts, 83 participation records, 21 financing records, 43 events, 33 locations, 54 dates, 46 aliases and 26 history rows; conflicting source values, dates and stages are retained in separate claims and notes. Validate and duplicate checks: 0 errors, 0 warnings after allowlisting distinct Ethiopian industrial parks and separate energy projects.
+- Country review: Ethiopia completed (36 projects) under `COUNTRY_ROADMAP.md`; next up Nigeria.
+- App: banner 370 REAL PROJECTS; fetches `/data/releases/v0.9.24/...`
+- Docs/API: current release links and row counts updated to v0.9.24; sitemap updated.
+- Releases: v0.9.24 snapshot (370 projects, 589 organisations, 554 sources, 1,036 claims).
+
 ## [v0.9.23] - 2026-12-21
 ### Added
 - Data: 334 to 344 projects (+10) with page-read verbatim claims: Mombasa Port Area Road Development Project (Dongo Kundu Bypass), Nairobi–Naivasha Standard Gauge Railway (SGR Phase 2A), Olkaria I Additional Unit 6 Geothermal Power Plant, Kipeto Wind Farm, Sosian Menengai 35MW Geothermal Power Plant, Quantum Menengai 35MW Geothermal Power Plant, Orpower 22 Menengai III 35MW Geothermal Power Plant, Kenya Defence Forces Residential Accommodation PPP, Galana-Kulalu (Nafaka) Food Security Project and Lamu Water Desalination Plant. Added 23 organisations, 10 sources, 76 claims, 7 contracts, 31 participation records, 8 financing records, 28 events, 10 locations, 18 dates, 9 aliases and 10 history rows; conflicting source values, dates and stages are retained in distinct claims and notes. Validate and duplicate checks: 0 errors, 0 warnings after allowlisting separate railway phases and geothermal plants plus the distinct Olkaria unit record.

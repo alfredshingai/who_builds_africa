@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>WHO BUILDS AFRICA? - Africa Contract Footprints</title>
-<meta name="description" content="Source-tracked map of foreign participation in African infrastructure - Zimbabwe, Kenya, Ethiopia (expands to all Africa).">
+<meta name="description" content="Source-tracked map of foreign participation in African infrastructure across 54 countries.">
 <link rel="canonical" href="https://whobuildsafrica.pages.dev/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="/favicon.ico">
@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#0b6b3a">
 <meta name="google-site-verification" content="PASTE_YOUR_GOOGLE_VERIFICATION_CODE_HERE">
 <meta property="og:title" content="WHO BUILDS AFRICA? - Africa Contract Footprints">
-<meta property="og:description" content="Neutral, source-tracked database of foreign participation in African infrastructure — 344 projects across 54 countries.">
+<meta property="og:description" content="Neutral, source-tracked database of foreign participation in African infrastructure — 452 projects across 54 countries.">
 <meta property="og:url" content="https://whobuildsafrica.pages.dev/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://whobuildsafrica.pages.dev/favicon.svg">
@@ -128,10 +128,10 @@ nav button[data-view].active{background:var(--accent);color:#fff;border-color:va
 <link rel="stylesheet" href="/assets/explorer.css">
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
+<a class="skip-link" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to content</a>
 <header class="app-header">
   <a class="app-brand" href="/"><img src="/favicon.svg" alt=""><span><span data-i18n="title">WHO BUILDS AFRICA?</span><small data-i18n="subtitle">Africa Contract Footprints</small></span></a>
-  <div class="header-actions"><span class="release-label">v0.9.23</span><select id="lang" class="pill" aria-label="Language"><option value="en">EN</option><option value="fr">FR</option><option value="pt">PT</option><option value="ar">AR</option></select></div>
+  <div class="header-actions"><span class="release-label">v0.9.30</span><select id="lang" class="pill" aria-label="Language"><option value="en">EN</option><option value="fr">FR</option><option value="pt">PT</option><option value="ar">AR</option></select></div>
   <nav aria-label="Main"><a href="/">Overview</a><button type="button" data-view="map" onclick="showView('map')" data-i18n="map">Map</button><button type="button" data-view="countries" onclick="showView('countries')" data-i18n="countries">Countries</button><button type="button" data-view="orgs" onclick="showView('orgs')" data-i18n="organizations">Organizations</button><button type="button" data-view="analytics" onclick="showView('analytics')">Analytics</button><button type="button" data-view="quality" onclick="showView('quality')" data-i18n="quality">Quality</button><a href="/#data">Data</a></nav>
 </header>
 <main id="main" tabindex="-1">
@@ -195,7 +195,7 @@ nav button[data-view].active{background:var(--accent);color:#fff;border-color:va
   </section>
   <section id="tableView" hidden>
     <h2>All filtered projects</h2>
-    <div style="overflow:auto" tabindex="0" aria-label="Filtered results table"><table id="tbl"><thead><tr><th>Project</th><th>Country</th><th>Sectors</th><th>Status</th><th>Precision</th><th>Roles</th></tr></thead><tbody></tbody></table></div>
+    <div style="overflow:auto" role="region" tabindex="0" aria-label="Filtered results table"><table id="tbl"><caption class="sr-only">Filtered project records</caption><thead><tr><th>Project</th><th>Country</th><th>Sectors</th><th>Status</th><th>Precision</th><th>Roles</th></tr></thead><tbody></tbody></table></div>
   </section>
 </div>
 <dialog id="projectDetail" aria-labelledby="projectTitle"></dialog>
@@ -206,7 +206,7 @@ nav button[data-view].active{background:var(--accent);color:#fff;border-color:va
 
 </main>
 <footer>
-  <span><a href="/#data">Downloads</a> · <a href="/data/releases/v0.9.23/data.json">JSON</a> · <a href="/data/releases/v0.9.23/projects.geojson">GeoJSON</a> · <a href="/data/releases/v0.9.23/projects.csv">CSV</a> · <a href="/data/releases/v0.9.23/organizations.csv">Organizations CSV</a> · <a href="/data/releases/v0.9.23/claims.csv">Claims CSV</a> · <a href="/data/releases/v0.9.23/sources.csv">Sources CSV</a> · <a href="/data/releases/v0.9.23/footprints.sqlite">SQLite</a> · <a href="/NOTICE.md">Licenses</a></span>
+  <span><a href="/#data">Downloads</a> · <a href="/data/releases/v0.9.30/data.json">JSON</a> · <a href="/data/releases/v0.9.30/projects.geojson">GeoJSON</a> · <a href="/data/releases/v0.9.30/projects.csv">CSV</a> · <a href="/data/releases/v0.9.30/organizations.csv">Organizations CSV</a> · <a href="/data/releases/v0.9.30/claims.csv">Claims CSV</a> · <a href="/data/releases/v0.9.30/sources.csv">Sources CSV</a> · <a href="/data/releases/v0.9.30/footprints.sqlite">SQLite</a> · <a href="/NOTICE.md">Licenses</a></span>
   <span><a href="https://github.com/alfredshingai/who_builds_africa">GitHub</a> · <a href="/data/releases/v0.1.0-synthetic/data.json">Synthetic demo (separate)</a> · <a href="/samples/synthetic/README.md">Synthetic samples</a></span>
   <span>Country boundaries © Natural Earth (public domain)</span>
   <span>Built with MapLibre GL JS (BSD-3) · No external tiles · Self-hostable</span>
@@ -232,11 +232,11 @@ const cname = iso => {
 }
 const els={q:document.getElementById('q'),country:document.getElementById('country'),sector:document.getElementById('sector'),role:document.getElementById('role'),status:document.getElementById('status'),origin:document.getElementById('origin'),precision:document.getElementById('precision'),list:document.getElementById('list'),counts:document.getElementById('counts'),detail:document.getElementById('projectDetail'),tbl:document.querySelector('#tbl tbody')}
 async function load(){
-  const r=await fetch('/data/releases/v0.9.23/data.json')
+  const r=await fetch('/data/releases/v0.9.30/data.json')
   if(!r.ok) throw new Error('HTTP '+r.status)
   DATA=await r.json()
   try{
-    const rc=await fetch('/data/releases/v0.9.23/countries.csv')
+    const rc=await fetch('/data/releases/v0.9.30/countries.csv')
     if(rc.ok){ DATA._cName={}; for(const line of rc.text ? (await rc.text()).trim().split('\n').slice(1) : []){ const c=line.split(','); if(c[0]&&c[1]) DATA._cName[c[0]]={name_en:c[1],name_fr:c[2],name_pt:c[3]} } }
   }catch(e){}
   // also build lookup
@@ -249,7 +249,7 @@ async function load(){
   for(const c of DATA.claims){(DATA._claimsByProject[c.project_id]??=[]).push(c)}
   DATA._eventsByProject={}
   for(const e of DATA.events){(DATA._eventsByProject[e.project_id]??=[]).push(e)}
-  initControls(); applyHash(true); setNavActive(currentView); render(); ensureMap()
+  initControls(); applyHash(true)
 }
 function buildCountryOptions(){
   const sel=$('country'); const cur=sel.value
@@ -344,7 +344,7 @@ function matches(p){
   return true
 }
 let visibleCount=50, lastFilterSig='';
-function showMore(){ visibleCount+=50; render() }
+function showMore(){ const first=visibleCount; visibleCount+=50; render(); $('list').querySelectorAll('[data-proj]')[first]?.focus() }
 function setHoveredProject(id){
   document.querySelectorAll('[data-proj]').forEach(el=>el.classList.toggle('hovered', el.dataset.proj===id));
   if(window._map && window._map.getSource && window._map.getSource('projects')){
@@ -360,7 +360,7 @@ function renderMapChips(){
     const v=$(fid).value; if(!v) continue;
     const disp = fid==='country' ? cname(v) : fid==='origin' ? cname(v)||v : v;
     const n = fid==='country' ? filtered.filter(p=>p.country_iso3===v).length : null;
-    chips.push(`<span class="chip ${fid==='country'?'country':''}">${labels[fid]}: <b>${disp}</b>${n!==null?` · ${n} project${n===1?'':'s'}`:''}<button type="button" aria-label="Clear ${labels[fid]} filter" onclick="clearFilter('${fid}')">✕</button></span>`);
+    chips.push(`<span class="chip ${fid==='country'?'country':''}">${labels[fid]}: <b>${escapeHtml(disp)}</b>${n!==null?` · ${n} project${n===1?'':'s'}`:''}<button type="button" aria-label="Clear ${labels[fid]} filter" onclick="clearFilter('${fid}')">✕</button></span>`);
   }
   const qv=$('q').value.trim();
   if(qv) chips.push(`<span class="chip">Search: <b>${escapeHtml(qv)}</b><button type="button" aria-label="Clear search" onclick="clearFilter('q')">✕</button></span>`);
@@ -410,14 +410,16 @@ function render(){
   });
   list.scrollTop=prevScroll;
   renderMapChips(); updateSelectedCountry();
-  // table
+  if(resultMode==='table') renderTable();
+  if(window._mapReady) updateMap()
+  updateCountriesCounts()
+}
+function renderTable(){
   els.tbl.innerHTML=filtered.map(p=>{
     const pars=DATA._parByProject[p.id]||[]
     const roles=pars.map(x=>x.role).join(', ')
-    return `<tr><td><a href="#" onclick="event.preventDefault();openProject('${p.id}')">${p.canonical_name}</a></td><td>${cname(p.country_iso3)}</td><td>${p.sectors}</td><td>${p.status}</td><td>${p.location_precision}</td><td>${roles}</td></tr>`
+    return `<tr><td><a href="#" onclick="event.preventDefault();openProject(${escapeHtml(JSON.stringify(p.id))})">${escapeHtml(p.canonical_name)}</a></td><td>${escapeHtml(cname(p.country_iso3))}</td><td>${escapeHtml(p.sectors)}</td><td>${escapeHtml(p.status)}</td><td>${escapeHtml(p.location_precision)}</td><td>${escapeHtml(roles)}</td></tr>`
   }).join('')
-  if(window._mapReady) updateMap()
-  updateCountriesCounts()
 }
 // --- URL state: shareable views, filters and projects (e.g. #view=map&country=KEN&project=wba_prj_x)
 let currentView='map', resultMode='map', openProjectId=null, returnFocus=null, mapUnavailable=false, mapStarting=false;
@@ -450,7 +452,7 @@ function buildFilteredCsv(){
   return [cols.join(',')].concat(filtered.map(p=>cols.map(c=>esc(p[c])).join(','))).join('\n')
 }
 function applyHash(initial){
-  if(!DATA) return
+  if(!DATA || location.hash==='#main') return
   const sp=new URLSearchParams(location.hash.slice(1));
   for(const fid of ['q','country','sector','role','status','origin','precision']) $(fid).value=sp.get(fid)||'';
   $('advancedFilters').open=['role','origin','precision'].some(id=>$(id).value);
@@ -484,46 +486,46 @@ function openProject(id,push=true){
   const contracts=DATA.contracts.filter(c=>c.project_id===id)
   const detail=document.getElementById('projectDetail')
   detail.innerHTML=`
-    <div class="detail-bar"><button type="button" class="pill" onclick="stepProject(-1)">‹ Prev</button><button type="button" class="pill" onclick="stepProject(1)">Next ›</button><button type="button" class="pill" onclick="zoomToProjectById('${p.id}')" ${mapUnavailable?'disabled':''}>Zoom to project</button><button type="button" class="pill" onclick="copyShareLink(this)">Copy link</button><button type="button" class="pill" onclick="closeProject()" aria-label="Close details">✕ Close</button></div>
+    <div class="detail-bar"><button type="button" class="pill" onclick="stepProject(-1)">‹ Prev</button><button type="button" class="pill" onclick="stepProject(1)">Next ›</button><button type="button" class="pill" onclick="zoomToProjectById(${escapeHtml(JSON.stringify(p.id))})" ${mapUnavailable?'disabled':''}>Zoom to project</button><button type="button" class="pill" onclick="copyShareLink(this)">Copy link</button><button type="button" class="pill" onclick="closeProject()" aria-label="Close details">✕ Close</button></div>
     <div class="detail-cols">
       <div>
         <p class="project-meta">${escapeHtml(cname(p.country_iso3))} · ${escapeHtml(p.sectors)}</p><h2 id="projectTitle">${escapeHtml(p.canonical_name)}</h2>
-        <p><small>${p.summary} - sectors: ${p.sectors||'-'} · status: ${p.status}</small></p>
+        <p><small>${escapeHtml(p.summary)} - sectors: ${escapeHtml(p.sectors||'-')} · status: ${escapeHtml(p.status)}</small></p>
         <table class="meta" aria-label="Project metadata">
-          <tr><td class="k">Country</td><td>${cname(p.country_iso3)} (${p.country_iso3})</td></tr>
-          <tr><td class="k">Sectors</td><td>${p.sectors||'-'}</td></tr>
-          <tr><td class="k">Status</td><td>${p.status}</td></tr>
-          <tr><td class="k">Precision</td><td><span class="badge ${p.location_precision}">${p.location_precision}</span></td></tr>
-          <tr><td class="k">Coordinates</td><td>${p.lat&&p.lon?`${p.lat}, ${p.lon}`:'not disclosed — country-level only'}</td></tr>
+          <tr><td class="k">Country</td><td>${escapeHtml(cname(p.country_iso3))} (${escapeHtml(p.country_iso3)})</td></tr>
+          <tr><td class="k">Sectors</td><td>${escapeHtml(p.sectors||'-')}</td></tr>
+          <tr><td class="k">Status</td><td>${escapeHtml(p.status)}</td></tr>
+          <tr><td class="k">Precision</td><td><span class="badge ${escapeHtml(p.location_precision)}">${escapeHtml(p.location_precision)}</span></td></tr>
+          <tr><td class="k">Coordinates</td><td>${p.lat&&p.lon?`${escapeHtml(p.lat)}, ${escapeHtml(p.lon)}`:'not disclosed — country-level only'}</td></tr>
         </table>
         <h3>Organizations &amp; roles</h3>
         <ul>${pars.map(x=>{
           const org=DATA._orgById[x.org_id]; const oc=DATA.organization_countries.filter(o=>o.org_id===x.org_id)
-          return `<li><b>${org?org.canonical_name:x.org_id}</b> - <code>${x.role}</code> ${oc.length?`(${oc.map(o=>o.relation+':'+o.country_iso3).join(', ')})`:''} ${x.share_percent?`· ${x.share_percent}%`:''}</li>`
+          return `<li><b>${escapeHtml(org?org.canonical_name:x.org_id)}</b> - <code>${escapeHtml(x.role)}</code> ${oc.length?`(${escapeHtml(oc.map(o=>o.relation+':'+o.country_iso3).join(', '))})`:''} ${x.share_percent?`· ${escapeHtml(x.share_percent)}%`:''}</li>`
         }).join('')||'<li><small>none</small></li>'}</ul>
         <h3>Contracts</h3>
-        <ul>${contracts.map(c=>`<li>${c.title} - ${c.contract_type} / ${c.status} · ${c.currency||'-'} ${c.value_original||'undisclosed'} <small>(${c.value_precision})</small> · via ${c.contracting_authority||'-'} → ${c.contractor||'-'}</li>`).join('')||'<li><small>no contract rows</small></li>'}</ul>
+        <ul>${contracts.map(c=>`<li>${escapeHtml(c.title)} - ${escapeHtml(c.contract_type)} / ${escapeHtml(c.status)} · ${escapeHtml(c.currency||'-')} ${escapeHtml(c.value_original||'undisclosed')} <small>(${escapeHtml(c.value_precision)})</small> · via ${escapeHtml(c.contracting_authority||'-')} → ${escapeHtml(c.contractor||'-')}</li>`).join('')||'<li><small>no contract rows</small></li>'}</ul>
         <h3>Timeline (events)</h3>
         <ol>${events.map(e=>{
           const d=DATA.dates.find(x=>x.id===e.date_id)
-          return `<li><code>${e.event_type}</code> - ${d?d.display_string:d?.edtf_string||e.date_id} ${e.notes?`· ${e.notes}`:''}</li>`
+          return `<li><code>${escapeHtml(e.event_type)}</code> - ${escapeHtml(d?d.display_string:d?.edtf_string||e.date_id)} ${e.notes?`· ${escapeHtml(e.notes)}`:''}</li>`
         }).join('')||'<li><small>no events</small></li>'}</ol>
       </div>
       <div>
         <h3>Evidence · ${claims.length} claims</h3><p><small>Each claim includes its original source and evidence strength.</small></p>
         ${claims.map(c=>{
           const src=DATA.sources.find(s=>s.id===c.source_id)
-          return `<div class="evidence"><b>${c.claim_type}</b> - <code>${c.evidence_strength}</code> <small>(${c.corroboration_status})</small><br>
-          <em>${c.claim_text}</em><br>
-          <blockquote>“${escapeHtml(c.verbatim_quote.replace(/^SYNTHETIC QUOTE: /,''))}”</blockquote>
-          <small>- ${src?src.publisher+', '+src.title: c.source_id} ${safeUrl(src?.url)?`<a href="${safeUrl(src.url)}" target="_blank" rel="noopener noreferrer">Original source ↗</a>`:''} ${safeUrl(src?.archive_url)?`· <a href="${safeUrl(src.archive_url)}" target="_blank" rel="noopener noreferrer">Archive ↗</a>`:''}</small></div>`
+          return `<div class="evidence"><b>${escapeHtml(c.claim_type)}</b> - <code>${escapeHtml(c.evidence_strength)}</code> <small>(${escapeHtml(c.corroboration_status)})</small><br>
+          <em>${escapeHtml(c.claim_text)}</em><br>
+          <blockquote>“${escapeHtml(String(c.verbatim_quote??'').replace(/^SYNTHETIC QUOTE: /,''))}”</blockquote>
+          <small>- ${escapeHtml(src?src.publisher+', '+src.title: c.source_id)} ${safeUrl(src?.url)?`<a href="${safeUrl(src.url)}" target="_blank" rel="noopener noreferrer">Original source ↗</a>`:''} ${safeUrl(src?.archive_url)?`· <a href="${safeUrl(src.archive_url)}" target="_blank" rel="noopener noreferrer">Archive ↗</a>`:''}</small></div>`
         }).join('')||'<div class="evidence"><small>no claims</small></div>'}
-        <p><small>Location: ${p.lat&&p.lon?`${p.lat}, ${p.lon} (${p.location_precision})`: p.geom_wkt||p.location_precision+' - no precise coords'} · ID: ${p.id}</small></p>
+        <p><small>Location: ${p.lat&&p.lon?`${escapeHtml(p.lat)}, ${escapeHtml(p.lon)} (${escapeHtml(p.location_precision)})`: escapeHtml(p.geom_wkt||p.location_precision+' - no precise coords')} · ID: ${escapeHtml(p.id)}</small></p>
         <button class="pill" onclick="closeProject()">Close</button>
       </div>
     </div>`
   document.querySelectorAll('[data-proj]').forEach(el=>el.classList.toggle('selected', el.dataset.proj===id));
-  const cardEl=document.querySelector(`[data-proj="${id}"]`);
+  const cardEl=Array.from(document.querySelectorAll('[data-proj]')).find(el=>el.dataset.proj===id);
   if(cardEl && !detail.open && resultMode!=='table' && currentView==='map') cardEl.scrollIntoView({block:'nearest'});
   if(!detail.open) detail.showModal();
   detail.scrollTop=0;
@@ -677,7 +679,7 @@ let hoveredCountry=null, hoveredPoint=null, hoveredDot=null, countryPopup=null, 
 async function addCountriesLayer(){
   try{
     const r=await fetch('/data/geo/africa_countries.geojson')
-    if(!r.ok) return
+    if(!r.ok) throw new Error('Country boundaries unavailable')
     const geo=await r.json()
     if(map.getSource('countries')) return
     for(const f of geo.features){
@@ -726,7 +728,7 @@ async function addCountriesLayer(){
       const n=filtered.filter(p=>p.country_iso3===iso).length
       map.getCanvas().style.cursor='pointer'
       if(!countryPopup) countryPopup=new maplibregl.Popup({closeButton:false,closeOnClick:false,offset:8})
-      countryPopup.setLngLat(e.lngLat).setHTML(`<b>${name}</b><br>${n} ${t('projects_suffix')||('project'+(n===1?'':'s'))}`).addTo(map)
+      countryPopup.setLngLat(e.lngLat).setHTML(`<b>${escapeHtml(name)}</b><br>${n} ${t('projects_suffix')||('project'+(n===1?'':'s'))}`).addTo(map)
     })
     map.on('mouseleave','countries-fill',()=>{
       if(hoveredCountry!==null){map.setFeatureState({source:'countries',id:hoveredCountry},{hover:false});hoveredCountry=null}
@@ -739,7 +741,7 @@ async function addCountriesLayer(){
       if(map.queryRenderedFeatures(e.point,{layers:['pts','country-dots'].filter(id=>map.getLayer(id))}).length) return
       selectCountryByIso(f.properties.iso3,true)
     })
-  }catch(err){ console.warn('countries hover layer failed:', err) }
+  }catch(err){ console.warn('countries hover layer failed:', err); showMapFallback() }
 }
 function updateCountriesCounts(){
   if(!window._map || !window._map.getSource('countries')) return
@@ -790,7 +792,7 @@ function updateCountryDots(){
         }
         const n=f.properties.count
         if(!countryPopup) countryPopup=new maplibregl.Popup({closeButton:false,closeOnClick:false,offset:8})
-        countryPopup.setLngLat(e.lngLat).setHTML(`<b>${f.properties.name}</b><br><small>${n} project${n===1?'':'s'} without mappable coordinates</small>`).addTo(map)
+        countryPopup.setLngLat(e.lngLat).setHTML(`<b>${escapeHtml(f.properties.name)}</b><br><small>${n} project${n===1?'':'s'} without mappable coordinates</small>`).addTo(map)
       })
       map.on('mouseleave','country-dots',()=>{
         map.getCanvas().style.cursor=''
@@ -805,8 +807,8 @@ function updateCountryDots(){
         if(typeof ids==='string'){try{ids=JSON.parse(ids)}catch{ids=[]}}
         const ps=ids.map(id=>DATA.projects.find(p=>p.id===id)).filter(Boolean)
         if(ps.length===1){ if(countryPopup) countryPopup.remove(); if(countryClickPopup) countryClickPopup.remove(); openProject(ps[0].id); return }
-        const html=`<b>${f.properties.name}</b><br><small>${ps.length} projects without mappable coordinates</small><br>`+
-          ps.slice(0,8).map(p=>`<a href="#" onclick="event.preventDefault();openProject('${p.id}');if(countryClickPopup)countryClickPopup.remove()">${p.canonical_name}</a>`).join('<br>')+
+        const html=`<b>${escapeHtml(f.properties.name)}</b><br><small>${ps.length} projects without mappable coordinates</small><br>`+
+          ps.slice(0,8).map(p=>`<a href="#" onclick="event.preventDefault();openProject(${escapeHtml(JSON.stringify(p.id))});if(countryClickPopup)countryClickPopup.remove()">${escapeHtml(p.canonical_name)}</a>`).join('<br>')+
           (ps.length>8?`<br><small>+${ps.length-8} more</small>`:'')
         if(countryPopup) countryPopup.remove()
         if(countryClickPopup) countryClickPopup.remove()
@@ -860,7 +862,7 @@ function registerPointEvents(){
       document.querySelectorAll('[data-proj]').forEach(el=>el.classList.toggle('hovered', el.dataset.proj===fid));
     }
     const p=f.properties
-    const html=`<b>${p.name}</b><br><small>${p.country} · ${p.status}</small>${p.sectors?`<br><small>${p.sectors}</small>`:''}`
+    const html=`<b>${escapeHtml(p.name)}</b><br><small>${escapeHtml(p.country)} · ${escapeHtml(p.status)}</small>${p.sectors?`<br><small>${escapeHtml(p.sectors)}</small>`:''}`
     if(!countryPopup) countryPopup=new maplibregl.Popup({closeButton:false,closeOnClick:false,offset:8})
     countryPopup.setLngLat(e.lngLat).setHTML(html).addTo(map)
   })
@@ -890,6 +892,7 @@ function setResultMode(mode,sync=true){
     b.setAttribute('aria-pressed',String(b.dataset.mode===resultMode));
     if(b.dataset.mode==='map') b.disabled=mapUnavailable;
   });
+  if(DATA && resultMode==='table') renderTable();
   if(currentView==='map'&&resultMode==='map') ensureMap();
   if(window._map&&resultMode==='map') setTimeout(()=>window._map?.resize(),100);
   if(sync) writeHash(true);
@@ -937,16 +940,16 @@ function renderCountries(){
     });
     const status={}; list.forEach(p=> status[p.status]=(status[p.status]||0)+1);
     return `<div class="card" data-country-profile="${escapeHtml(cname(iso))} ${escapeHtml(iso)}">
-      <h3 style="margin:4px 0">${cname(iso)} - ${list.length} ${t('projects_suffix')||'projects'}</h3>
-      <small>Sectors: ${Object.entries(sectors).map(([k,v])=>k+` (${v})`).join(', ')||'-'}</small><br>
-      <small>Status: ${Object.entries(status).map(([k,v])=>k+` (${v})`).join(', ')}</small><br>
-      <small>Foreign origins (participation count): ${Object.entries(origins).map(([k,v])=>k+` (${v})`).join(', ')||'-'}</small><br>
-      <div style="margin-top:6px">${list.map(p=>`<a href="#" onclick="event.preventDefault();showView('map');setTimeout(()=>openProject('${p.id}'),150)">${p.canonical_name}</a>`).join(' · ')}</div>
-      <div style="margin-top:6px"><button class="pill" onclick="$('country').value='${iso}';showView('map');render();setTimeout(()=>zoomToCountry('${iso}'),160)">Filter map to ${cname(iso)}</button></div>
+      <h2 class="directory-title">${escapeHtml(cname(iso))} - ${list.length} ${t('projects_suffix')||'projects'}</h2>
+      <small>Sectors: ${escapeHtml(Object.entries(sectors).map(([k,v])=>k+` (${v})`).join(', '))||'-'}</small><br>
+      <small>Status: ${escapeHtml(Object.entries(status).map(([k,v])=>k+` (${v})`).join(', '))}</small><br>
+      <small>Organization-origin relations across projects: ${escapeHtml(Object.entries(origins).map(([k,v])=>k+` (${v})`).join(', '))||'-'}</small><br>
+      <div style="margin-top:6px">${list.map(p=>`<a href="#" onclick="event.preventDefault();showView('map');setTimeout(()=>openProject(${escapeHtml(JSON.stringify(p.id))}),150)">${escapeHtml(p.canonical_name)}</a>`).join(' · ')}</div>
+      <div style="margin-top:6px"><button class="pill" onclick="$('country').value=${escapeHtml(JSON.stringify(iso))};showView('map');render();setTimeout(()=>zoomToCountry(${escapeHtml(JSON.stringify(iso))}),160)">Filter map to ${escapeHtml(cname(iso))}</button></div>
     </div>`;
   }).join('');
-  document.getElementById('countriesView').innerHTML = `<h2>Country profiles</h2><div class="directory-search"><label for="countrySearch">Find a country</label><input type="search" id="countrySearch" placeholder="Country name or code"></div><div class="country-grid">${html}</div><div class="card"><small>Counts are descriptive - see <a href="/DATA_METHODOLOGY.md">Limitations</a>: reporting bias, language bias, survivors. Do not infer causality from map counts.</small></div>`;
-  $('countrySearch').oninput=e=>{const q=e.target.value.toLowerCase().trim();document.querySelectorAll('.country-grid .card').forEach(el=>el.hidden=!el.dataset.countryProfile.toLowerCase().includes(q))};
+  document.getElementById('countriesView').innerHTML = `<h1>Country profiles</h1><div class="directory-search"><label for="countrySearch">Find a country</label><input type="search" id="countrySearch" placeholder="Country name or code"><p id="countryMatches" role="status">${Object.keys(byCountry).length} countries</p></div><div class="country-grid">${html}</div><div class="card"><small>Counts are descriptive - see <a href="/DATA_METHODOLOGY.md">Limitations</a>: reporting bias, language bias, survivors. Do not infer causality from map counts.</small></div>`;
+  $('countrySearch').oninput=e=>{const q=e.target.value.toLowerCase().trim();const cards=[...document.querySelectorAll('.country-grid .card')];cards.forEach(el=>el.hidden=!el.dataset.countryProfile.toLowerCase().includes(q));$('countryMatches').textContent=cards.filter(el=>!el.hidden).length+' countries found'};
 }
 function renderOrgs(){
   const byOrg={};
@@ -956,16 +959,16 @@ function renderOrgs(){
     const k=par.org_id;
     if(!byOrg[k]) byOrg[k]={org, pars:[], countries:new Set()};
     byOrg[k].pars.push(par);
-    const proj=DATA.projects.find(p=>p.id===par.project_id);
+    const proj=DATA._projById[par.project_id];
     if(proj) byOrg[k].countries.add(proj.country_iso3);
   }
   const rows=Object.values(byOrg).sort((a,b)=> b.pars.length - a.pars.length).map(v=>{
     const roles={}; v.pars.forEach(p=> roles[p.role]=(roles[p.role]||0)+1);
     const oc=DATA.organization_countries.filter(x=>x.org_id===v.org.id).map(x=>x.relation+':'+x.country_iso3).join(', ');
-    return `<tr><td><b>${v.org.canonical_name}</b><br><small>${v.org.org_type} · ${oc||'origin not disclosed'}</small></td><td>${v.pars.length}</td><td>${[...v.countries].join(', ')}</td><td>${Object.entries(roles).map(([k,c])=>k+` (${c})`).join(', ')}</td><td>${v.pars.map(p=>`<a href="#" onclick="event.preventDefault();showView('map');setTimeout(()=>openProject('${p.project_id}'),150)" title="${p.project_id}">${DATA._projById[p.project_id]?.canonical_name||p.project_id}</a>`).join(' · ')}</td></tr>`;
+    return `<tr><td><b>${escapeHtml(v.org.canonical_name)}</b><br><small>${escapeHtml(v.org.org_type)} · ${escapeHtml(oc||'origin not disclosed')}</small></td><td>${v.pars.length}</td><td>${escapeHtml([...v.countries].join(', '))}</td><td>${escapeHtml(Object.entries(roles).map(([k,c])=>k+` (${c})`).join(', '))}</td><td>${v.pars.map(p=>`<a href="#" onclick="event.preventDefault();showView('map');setTimeout(()=>openProject(${escapeHtml(JSON.stringify(p.project_id))}),150)" title="${escapeHtml(p.project_id)}">${escapeHtml(DATA._projById[p.project_id]?.canonical_name||p.project_id)}</a>`).join(' · ')}</td></tr>`;
   }).join('');
-  document.getElementById('orgsView').innerHTML = `<h2>Organizations - ${Object.keys(byOrg).length} active</h2><div class="directory-search"><label for="orgSearch">Find an organization</label><input type="search" id="orgSearch" placeholder="Organization name"></div><p><small>One org = multiple names/aliases, JVs, subsidiaries - see <code>organization_aliases.csv</code> and <code>organization_relations.csv</code>. Foreign = incorporation/headquarters/parent/ultimate_owner/financing distinguished.</small></p><div style="overflow:auto"><table><thead><tr><th>Organization</th><th>Participations</th><th>Countries</th><th>Roles</th><th>Projects</th></tr></thead><tbody>${rows}</tbody></table></div><p><small>Sorted by participations - CRBC/CCCC/Sinohydro appear in multiple countries.</small></p>`;
-  $('orgSearch').oninput=e=>{const q=e.target.value.toLowerCase().trim();document.querySelectorAll('#orgsView tbody tr').forEach(el=>el.hidden=!el.cells[0].textContent.toLowerCase().includes(q))};
+  document.getElementById('orgsView').innerHTML = `<h1>Organizations - ${Object.keys(byOrg).length} active</h1><div class="directory-search"><label for="orgSearch">Find an organization</label><input type="search" id="orgSearch" placeholder="Organization name"><p id="orgMatches" role="status">${Object.keys(byOrg).length} organizations</p></div><p><small>One organization can have multiple names/aliases, JVs, subsidiaries - see <code>organization_aliases.csv</code> and <code>organization_relations.csv</code>. Foreign = incorporation/headquarters/parent/ultimate_owner/financing distinguished.</small></p><div style="overflow:auto" role="region" aria-label="Organization records" tabindex="0"><table><caption class="sr-only">Organizations and participation records</caption><thead><tr><th>Organization</th><th>Participations</th><th>Countries</th><th>Roles</th><th>Projects</th></tr></thead><tbody>${rows}</tbody></table></div><p><small>Sorted by participations - CRBC/CCCC/Sinohydro appear in multiple countries.</small></p>`;
+  $('orgSearch').oninput=e=>{const q=e.target.value.toLowerCase().trim();const rows=[...document.querySelectorAll('#orgsView tbody tr')];rows.forEach(el=>el.hidden=!el.cells[0].textContent.toLowerCase().includes(q));$('orgMatches').textContent=rows.filter(el=>!el.hidden).length+' organizations found'};
 }
 function renderQuality(){
   const total=DATA.projects.length;
@@ -976,25 +979,27 @@ function renderQuality(){
   const withFin=DATA.financing_records.length;
   const claimsByStrength={}; DATA.claims.forEach(c=> claimsByStrength[c.evidence_strength]=(claimsByStrength[c.evidence_strength]||0)+1);
   const bySector={}; DATA.projects.forEach(p=> p.sectors.split('|').forEach(s=> { if(s) bySector[s]=(bySector[s]||0)+1 }));
-  document.getElementById('qualityView').innerHTML = `<h2>Quality & limitations</h2><p><small>Last verified: ${DATA.dates.find(d=>d.id==='wba_date_01HREAL013')?.display_string||'2026-09-11'} - see <code>change_history.csv</code> for audit trail. <a href=https://github.com/alfredshingai/who_builds_africa/commits/main>Changelog</a></small></p>
+  document.getElementById('qualityView').innerHTML = `<h1>Quality &amp; limitations</h1><p><small>Dataset release: v0.9.30 - see <code>change_history.csv</code> for audit trail. <a href=https://github.com/alfredshingai/who_builds_africa/commits/main>Changelog</a></small></p>
     <div class="card"><b>Coverage</b>: ${total} projects, ${DATA.organizations.length} orgs, ${DATA.contracts.length} contracts, ${DATA.claims.length} claims, ${DATA.sources.length} sources</div>
     <div class="card"><b>Geography</b>: exact ${exact}, corridor ${corridor}, approx/city ${approx} - <em>never fake coords</em>, hollow centroid for country-only</div>
     <div class="card"><b>Values</b>: ${undisclosedVal}/${DATA.contracts.length} contracts undisclosed · ${withFin} financing records (Exim Bank, bonds) - do not conflate contract value vs loan vs estimate</div>
-    <div class="card"><b>Evidence</b>: ${Object.entries(claimsByStrength).map(([k,v])=>k+` (${v})`).join(', ')} - <em>see evidence cards per project</em></div>
-    <div class="card"><b>Sectors</b>: ${Object.entries(bySector).map(([k,v])=>k+` (${v})`).join(', ')}</div>
+    <div class="card"><b>Evidence</b>: ${escapeHtml(Object.entries(claimsByStrength).map(([k,v])=>k+` (${v})`).join(', '))} - <em>see evidence cards per project</em></div>
+    <div class="card"><b>Sectors</b>: ${escapeHtml(Object.entries(bySector).map(([k,v])=>k+` (${v})`).join(', '))}</div>
     <div class="card" style="background:#fffbe6;border-color:#fde68a"><b>Analytical warnings</b> (DATA_METHODOLOGY.md): reporting bias (English/Chinese sources over-represented), survivorship (cancelled/abandoned under-reported), disclosure bias (values missing ≠ zero), changing definitions over time. Counts are descriptive only - no causal claims from map.</div>
-    <div class="card"><b>API & downloads</b>: <a href="/data/releases/v0.9.23/data.json">data.json</a> · <a href="/data/releases/v0.9.23/projects.geojson">GeoJSON</a> · <a href="/data/releases/v0.9.23/projects.csv">CSV</a> · <a href="/data/releases/v0.9.23/footprints.sqlite">SQLite</a> - stable IDs <code>wba_prj_*</code> etc., versioned releases, CITATION.cff</div>`;
+    <div class="card"><b>API & downloads</b>: <a href="/data/releases/v0.9.30/data.json">data.json</a> · <a href="/data/releases/v0.9.30/projects.geojson">GeoJSON</a> · <a href="/data/releases/v0.9.30/projects.csv">CSV</a> · <a href="/data/releases/v0.9.30/footprints.sqlite">SQLite</a> - stable IDs <code>wba_prj_*</code> etc., versioned releases, CITATION.cff</div>`;
 }
 async function loadLocale(lang){ try{ const r=await fetch(`/app/locales/${lang}.json`); if(!r.ok) return; const tr=await r.json(); window.__tr=tr; document.querySelectorAll('[data-i18n]').forEach(el=>{ const k=el.getAttribute('data-i18n'); if(tr[k]) el.textContent=tr[k]; }); const q=$('q'); if(q && tr.search_placeholder) q.placeholder=tr.search_placeholder; }catch(e){} }
 $('lang').addEventListener('change', e=>{ LANG=e.target.value; loadLocale(e.target.value); localStorage.setItem('wba_lang', e.target.value); document.documentElement.lang=e.target.value; if(e.target.value==='ar') document.documentElement.dir='rtl'; else document.documentElement.dir='ltr'; if(typeof DATA!=='undefined'&&DATA){ buildCountryOptions(); render(); refreshLabelTexts(); if(currentView!=='map') showView(currentView) } });
 (function(){ const saved=localStorage.getItem('wba_lang'); if(saved){ LANG=saved; $('lang').value=saved; loadLocale(saved); document.documentElement.lang=saved; if(saved==='ar') document.documentElement.dir='rtl'; } })();
+let analyticsCharts=[];
 function renderAnalytics(){
+  analyticsCharts.forEach(c=>c.destroy()); analyticsCharts=[];
   const byCountry={}; DATA.projects.forEach(p=> byCountry[p.country_iso3]=(byCountry[p.country_iso3]||0)+1);
   const bySector={}; DATA.projects.forEach(p=> p.sectors.split('|').forEach(s=>{ if(s) bySector[s]=(bySector[s]||0)+1 }));
   const byStatus={}; DATA.projects.forEach(p=> byStatus[p.status]=(byStatus[p.status]||0)+1);
   const byOrigin={}; DATA.organization_countries.forEach(oc=> byOrigin[oc.country_iso3]=(byOrigin[oc.country_iso3]||0)+1);
   const byYear={}; DATA.events.forEach(e=>{ const d=DATA.dates.find(x=>x.id===e.date_id); if(d&&d.earliest) { const y=d.earliest.slice(0,4); if(y!=='') byYear[y]=(byYear[y]||0)+1 } });
-  const vals=DATA.contracts.filter(c=>c.value_original && c.value_precision!=='undisclosed' && c.currency==='USD').map(c=> parseFloat(c.value_original)).filter(v=>!isNaN(v));
+  const vals=DATA.contracts.filter(c=>c.value_original && c.value_precision!=='undisclosed' && c.currency==='USD').map(c=> parseFloat(c.value_original)).filter(v=>Number.isFinite(v)&&v>=0);
   const byRole={}; DATA.participation_records.forEach(r=> byRole[r.role]=(byRole[r.role]||0)+1);
   // Insights
   const topCountry=Object.entries(byCountry).sort((a,b)=>b[1]-a[1])[0];
@@ -1003,38 +1008,53 @@ function renderAnalytics(){
   const disclosedPct=Math.round(vals.length/DATA.contracts.length*100);
   const totalUSD=vals.reduce((a,b)=>a+b,0);
   const avgUSD=vals.length? Math.round(totalUSD/vals.length/1e6):0;
-  const html=`<h2>Analytics - what the data can and cannot tell you</h2>
+  const html=`<h1>Analytics</h1>
     <div class="card"><b>How to read:</b> All charts are <em>descriptive counts of documented records</em>, not measures of influence, debt, or economic impact. Charts show the <b>full dataset</b> and do not follow Map filters. Use filters on the Map to interrogate - click a country or sector to cross-check.</div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px">
-      <div class="card" style="background:#ecfdf5;border-color:#6ee7b7"><b>Takeaway 1 - Geography</b><br>Most documented projects are in <b>${cname(topCountry[0])} (${topCountry[1]}/${DATA.projects.length})</b>. This reflects research focus (ZWE/KEN/ETH first, 54 countries covered) and disclosure bias - not that other countries have less building. <a href="#" onclick="event.preventDefault();showView('countries')">See Country profiles</a> for per-country breakdown.</div>
-      <div class="card" style="background:#eff6ff;border-color:#93c5fd"><b>Takeaway 2 - Sectors</b><br>Top sector is <b>${topSector[0].replace('_',' ')} (${topSector[1]})</b> - hydropower/dams + railways/ports dominate the documented set. <small>Energy and transport are most disclosed; housing/water/telecom may be under-reported.</small></div>
-      <div class="card" style="background:#fef3c7;border-color:#fcd34d"><b>Takeaway 3 - Who participates</b><br>Top foreign origin by participations is <b>${topOrigin[0]} (${topOrigin[1]})</b> - largely China via Exim Bank + SOEs (Sinohydro, CRBC, CCECC) - but with real diversity: Korea, Japan, France, Turkey, Italy, Portugal, South Africa, Denmark. <a href="#" onclick="event.preventDefault();showView('orgs')">See Organizations</a> (who is in >1 country).</div>
+      <div class="card" style="background:#ecfdf5;border-color:#6ee7b7"><b>Takeaway 1 - Geography</b><br>The largest documented project count is in <b>${escapeHtml(cname(topCountry[0]))} (${topCountry[1]}/${DATA.projects.length})</b>. This reflects research focus and disclosure bias - not that other countries have less building. <a href="#" onclick="event.preventDefault();showView('countries')">See Country profiles</a> for per-country breakdown.</div>
+      <div class="card" style="background:#eff6ff;border-color:#93c5fd"><b>Takeaway 2 - Sectors</b><br>Top sector is <b>${escapeHtml(topSector[0].replace('_',' '))} (${topSector[1]})</b>. <small>This is documented coverage, not market share.</small></div>
+      <div class="card" style="background:#fef3c7;border-color:#fcd34d"><b>Takeaway 3 - Who participates</b><br>Most recorded organization-origin relations: <b>${escapeHtml(topOrigin[0])} (${topOrigin[1]})</b>. These are origin-relation records, not project or participation totals. <a href="#" onclick="event.preventDefault();showView('orgs')">See Organizations</a> (who is in >1 country).</div>
       <div class="card" style="background:#fce7f3;border-color:#f9a8d4"><b>Takeaway 4 - Money is partial</b><br>Only <b>${vals.length}/${DATA.contracts.length} (${disclosedPct}%)</b> contracts have a disclosed USD value. Average disclosed is <b>~$${avgUSD}m</b>, but <b>do not sum</b> - currencies differ, some are loans not contract values, many undisclosed. See <code>value_precision</code>.</div>
     </div>
     <div class="chart-grid">
-      <div class="card"><h4 style="margin:4px 0">Projects by country</h4><canvas id="chartCountry"></canvas><small>Click to filter - reflects curation coverage, not market share.</small></div>
-      <div class="card"><h4 style="margin:4px 0">Projects by sector</h4><canvas id="chartSector"></canvas><small>Click a bar to filter. Controlled vocab - propose new via Issue.</small></div>
-      <div class="card"><h4 style="margin:4px 0">Status</h4><canvas id="chartStatus"></canvas><small>Click to filter. Historical events preserved - not just current status. Many commissioned vs construction_started.</small></div>
-      <div class="card"><h4 style="margin:4px 0">Foreign origin (participations)</h4><canvas id="chartOrigin"></canvas><small>Click a bar to filter. Counts participations, not projects - one project can have multiple origins. Distinguishes headquarters/financing.</small></div>
-      <div class="card"><h4 style="margin:4px 0">Events by year</h4><canvas id="chartYear"></canvas><small>Contract awards vs commissioning - shows when evidence is dated, 2012-2024 peak in this set.</small></div>
-      <div class="card"><h4 style="margin:4px 0">Roles</h4><canvas id="chartRole"></canvas><small>Contractor vs financier vs supplier - "builds" is never just one role.</small></div>
+      <div class="card"><h2 class="directory-title">Projects by country</h2><canvas id="chartCountry"></canvas><small>Click to filter - reflects curation coverage, not market share.</small></div>
+      <div class="card"><h2 class="directory-title">Projects by sector</h2><canvas id="chartSector"></canvas><small>Click a bar to filter. Controlled vocab - propose new via Issue.</small></div>
+      <div class="card"><h2 class="directory-title">Status</h2><canvas id="chartStatus"></canvas><small>Click to filter. Historical events preserved - not just current status. Many commissioned vs construction_started.</small></div>
+      <div class="card"><h2 class="directory-title">Organization origin relations</h2><canvas id="chartOrigin"></canvas><small>Click a bar to filter. Counts organization-country relations, not projects or participations; an organization may have multiple relations.</small></div>
+      <div class="card"><h2 class="directory-title">Events by year</h2><canvas id="chartYear"></canvas><small>Contract awards vs commissioning - grouped by earliest recorded year.</small></div>
+      <div class="card"><h2 class="directory-title">Roles</h2><canvas id="chartRole"></canvas><small>Contractor vs financier vs supplier - "builds" is never just one role.</small></div>
     </div>
     <div class="chart-grid">
-      <div class="card"><h4 style="margin:4px 0">Contract values - USD disclosed only (n=${vals.length})</h4><canvas id="chartValue"></canvas><small>Bins $0-50m, 50-200m, 200-500m, 500m-1bn, 1-5bn. Undisclosed ${DATA.contracts.length-vals.length} excluded. Do not aggregate across currencies.</small></div>
-      <div class="card"><h4 style="margin:4px 0">What we cannot say from this</h4><ul style="margin:6px 0;padding-left:18px"><li>Causality or debt sustainability - need loan terms + fiscal data</li><li>Completeness - under-reported pre-2000, non-English, cancelled projects</li><li>Precision - corridor/approx vs exact coords (see Legend)</li></ul><small>Read <a href="/DATA_METHODOLOGY.md">Methodology</a> and <a href="/docs/API.md">API</a> for versioned downloads.</small></div>
+      <div class="card"><h2 class="directory-title">Contract values - USD disclosed only (n=${vals.length})</h2><canvas id="chartValue"></canvas><small>Bins $0-50m, 50-200m, 200-500m, 500m-1bn, 1-5bn, 5bn+. Other contracts (${DATA.contracts.length-vals.length}) excluded. Do not aggregate across currencies.</small></div>
+      <div class="card"><h2 class="directory-title">What we cannot say from this</h2><ul style="margin:6px 0;padding-left:18px"><li>Causality or debt sustainability - need loan terms + fiscal data</li><li>Completeness - under-reported pre-2000, non-English, cancelled projects</li><li>Precision - corridor/approx vs exact coords (see Legend)</li></ul><small>Read <a href="/DATA_METHODOLOGY.md">Methodology</a> and <a href="/docs/API.md">API</a> for versioned downloads.</small></div>
     </div>
-    <div class="card"><small>Projects: ${DATA.projects.length} | Contracts: ${DATA.contracts.length} | Participations: ${DATA.participation_records.length} | Sources: ${DATA.sources.length} | Values disclosed USD: ${vals.length}/${DATA.contracts.length} | Financing records: ${DATA.financing_records.length} | Avg disclosed: $${avgUSD}m | Top: ${topCountry[0]}/${topSector[0]}/${topOrigin[0]}</small></div>`;
+    <div class="card"><small>Projects: ${DATA.projects.length} | Contracts: ${DATA.contracts.length} | Participations: ${DATA.participation_records.length} | Sources: ${DATA.sources.length} | Values disclosed USD: ${vals.length}/${DATA.contracts.length} | Financing records: ${DATA.financing_records.length} | Avg disclosed: $${avgUSD}m | Top: ${escapeHtml(topCountry[0])}/${escapeHtml(topSector[0])}/${escapeHtml(topOrigin[0])}</small></div>`;
   document.getElementById('analyticsView').innerHTML=html;
-  const mk=(id, type, labels, data, label, onPick, displayLabels)=>{ const ctx=document.getElementById(id); if(!ctx) return; if(!window.Chart){const list=document.createElement('ul'); labels.forEach((l,i)=>{const li=document.createElement('li');li.textContent=(displayLabels||labels)[i]+': '+data[i];list.append(li)});ctx.replaceWith(list);return;} new Chart(ctx,{type, data:{labels: displayLabels||labels, datasets:[{label, data, backgroundColor:['#0b6b3a','#1d4ed8','#b45309','#6b7280','#dc2626','#7c3aed','#059669','#ea580c','#0ea5e9','#84cc16']}]}, options:{responsive:true, plugins:{legend:{display:type==='doughnut'}}, onClick:(e,els)=>{ if(onPick&&els.length){ onPick(labels[els[0].index]) } }}}); };
+  const mk=(id,type,labels,data,label,onPick,displayLabels)=>{
+    const ctx=$(id); if(!ctx) return;
+    const details=document.createElement('details');
+    details.className='chart-data';
+    const summary=document.createElement('summary'); summary.textContent='View data'+(onPick?' and filter projects':''); details.append(summary);
+    const list=document.createElement('ul');
+    labels.forEach((l,i)=>{
+      const li=document.createElement('li'), text=(displayLabels||labels)[i]+': '+data[i];
+      if(onPick){const btn=document.createElement('button');btn.type='button';btn.className='pill';btn.textContent=text;btn.onclick=()=>{onPick(l);writeHash(false)};li.append(btn)}
+      else li.textContent=text;
+      list.append(li)
+    });
+    details.append(list);ctx.after(details);ctx.setAttribute('aria-hidden','true');
+    if(!window.Chart){ctx.hidden=true;details.open=true;return}
+    analyticsCharts.push(new Chart(ctx,{type,data:{labels:displayLabels||labels,datasets:[{label,data,backgroundColor:['#0b6b3a','#1d4ed8','#b45309','#6b7280','#dc2626','#7c3aed','#059669','#ea580c','#0ea5e9','#84cc16']}]},options:{responsive:true,animation:false,plugins:{legend:{display:type==='doughnut'}},onClick:(e,els)=>{if(onPick&&els.length){onPick(labels[els[0].index]);writeHash(false)}}}}));
+  };
   mk('chartCountry','bar',Object.keys(byCountry),Object.values(byCountry),'Projects by country', iso=>{$('country').value=iso;showView('map');render();setTimeout(()=>zoomToCountry(iso),160)},Object.keys(byCountry).map(cname));
   mk('chartSector','bar',Object.keys(bySector),Object.values(bySector),'Projects by sector', s=>{$('sector').value=s;showView('map');render()});
   mk('chartStatus','doughnut',Object.keys(byStatus),Object.values(byStatus),'Status', s=>{$('status').value=s;showView('map');render()});
-  mk('chartOrigin','bar',Object.keys(byOrigin).slice(0,10),Object.values(byOrigin).slice(0,10),'Participations by foreign origin (top 10)', o=>{$('origin').value=o;showView('map');render()});
+  const origins=Object.entries(byOrigin).sort((a,b)=>b[1]-a[1]).slice(0,10); mk('chartOrigin','bar',origins.map(x=>x[0]),origins.map(x=>x[1]),'Organization origin relations (top 10)', o=>{$('origin').value=o;showView('map');render()});
   const ys=Object.keys(byYear).sort(); mk('chartYear','bar',ys,ys.map(y=>byYear[y]),'Events by year');
   mk('chartRole','bar',Object.keys(byRole),Object.values(byRole),'Roles', r=>{$('role').value=r;showView('map');render()});
-  if(vals.length){ const bins=[0,50e6,200e6,500e6,1e9,5e9]; const counts=bins.slice(0,-1).map((b,i)=> vals.filter(v=> v>=b && v<bins[i+1]).length); const labels=bins.slice(0,-1).map((b,i)=> `${(b/1e6).toFixed(0)}-${(bins[i+1]/1e6).toFixed(0)}m`); mk('chartValue','bar',labels,counts,'Contract values (USD disclosed)'); }
+  if(vals.length){ const bins=[0,50e6,200e6,500e6,1e9,5e9,Infinity]; const counts=bins.slice(0,-1).map((b,i)=> vals.filter(v=> v>=b && v<bins[i+1]).length); const labels=bins.slice(0,-1).map((b,i)=> Number.isFinite(bins[i+1])?`${(b/1e6).toFixed(0)}-${(bins[i+1]/1e6).toFixed(0)}m`:'5bn+'); mk('chartValue','bar',labels,counts,'Contract values (USD disclosed)'); }
 }
-load().catch(e=>{$('list').innerHTML=`<div class="card" style="border-color:#fecaca;background:#fef2f2">Failed to load the project database: ${escapeHtml(e.message)} — check your connection and reload. Release: <code>v0.9.23</code> (<a href="/data/releases/v0.9.23/projects.csv">projects.csv</a>)</div>`})
+load().catch(e=>{$('list').innerHTML=`<div class="card" style="border-color:#fecaca;background:#fef2f2">Failed to load the project database: ${escapeHtml(e.message)} — check your connection and reload. Release: <code>v0.9.30</code> (<a href="/data/releases/v0.9.30/projects.csv">projects.csv</a>)</div>`})
 </script>
 </body>
 </html>

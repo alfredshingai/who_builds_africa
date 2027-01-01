@@ -1,0 +1,13 @@
+id,from_org,to_org,relation,start_date,end_date
+wba_rel_01HREAL001,wba_org_01HREAL1708,wba_org_01HREAL1707,parent,,
+wba_rel_01HREAL002,wba_org_01HREAL226,wba_org_01HREAL1699,parent,,
+wba_rel_01HREAL003,wba_org_01HREAL134,wba_org_01HREAL1715,parent,,
+wba_rel_01HREAL004,wba_org_01HREAL1724,wba_org_01HREAL1723,parent,,
+wba_rel_01HREAL005,wba_org_01HREAL161,wba_org_01HREAL1740,consortium_member,,
+wba_rel_01HREAL006,wba_org_01HREAL058,wba_org_01HREAL1740,consortium_member,,
+wba_rel_01HREAL007,wba_org_01HREAL1751,wba_org_01HREAL1752,parent,,
+wba_rel_01HREAL008,wba_org_01HREAL349,wba_org_01HREAL1777,parent,,
+wba_rel_01HREAL009,wba_org_01HREAL1780,wba_org_01HREAL1779,consortium_member,,
+wba_rel_01HREAL010,wba_org_01HREAL292,wba_org_01HREAL1779,consortium_member,,
+wba_rel_01HREAL011,wba_org_01HREAL1781,wba_org_01HREAL1779,consortium_member,,
+wba_rel_01HREAL012,wba_org_01HREAL251,wba_org_01HREAL1779,consortium_member,,

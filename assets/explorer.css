@@ -125,3 +125,12 @@ header.app-header nav a[aria-current="page"] { background: var(--soft); color: v
   header.app-header { gap: 7px; }
   .header-actions { margin-inline-start: 0; }
 }
+
+/* Directory and chart interaction remain available without canvas or a mouse. */
+#mapOverlay .chip { white-space: normal; min-width: 0; }
+.directory-title { font-size: 17px; line-height: 1.4; margin: 0 0 8px; }
+.directory-search p { margin: 6px 0; color: var(--muted); font-size: 13px; }
+.chart-data { margin-block: 12px; }
+.chart-data summary { cursor: pointer; min-height: 44px; padding-block: 10px; font-weight: 650; color: var(--accent); }
+.chart-data ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.chart-data .pill { min-height: 44px; overflow-wrap: anywhere; white-space: normal; }

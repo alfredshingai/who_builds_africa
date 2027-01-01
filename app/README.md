@@ -17,7 +17,7 @@ python3 -m http.server 8000
 
 Homepage source: `scripts/site_templates/home.html` (regenerate with
 `python scripts/build_site.py`). Shared visual tokens and page styles:
-`assets/design-system.css`, `assets/home.css`, `assets/explorer.css`.
+`assets/design-system.css`, `assets/home.css`, `assets/explorer.css`, `assets/editorial.css`.
 The explorer's markup, data and MapLibre integration remain in `app/index.html`.
 
 Map, List and Table use the same project filters. List and Table remain usable if
@@ -30,8 +30,11 @@ Translations continue to load from `app/locales/`.
 
 Run `node --test tests/frontend.test.cjs` from the root for the dependency-free
 static and data-backed JavaScript regression checks. Run the browser checks in
-`tests/frontend-browser.cjs` after installing Playwright in a separate test
-environment (see comments in the file). The production site has no npm runtime
+`tests/frontend-browser.cjs` after installing Playwright, axe-core, MapLibre GL and Chart.js in a separate
+test environment. The dedicated branch CI runs Chromium, Firefox and WebKit
+against the real release and saves screenshots, accessibility findings and logs.
+Critical axe findings fail the browser check; other findings are review evidence,
+not a declaration of accessibility conformance. The production site has no npm runtime
 or build requirement for this interface.
 
 Changes on a design branch are for review; the upstream main deployment and

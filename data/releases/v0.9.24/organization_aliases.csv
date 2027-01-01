@@ -1,0 +1,82 @@
+id,org_id,alias,lang,is_transliteration
+wba_als_01HREAL001,wba_org_01HREAL001,Sinohydro,en,false
+wba_als_01HREAL002,wba_org_01HREAL007,CRBC,en,false
+wba_als_01HREAL003,wba_org_01HREAL014,CREC,en,false
+wba_als_01HREAL004,wba_org_01HREAL020,Salini Impregilo,en,false
+wba_als_01HREAL005,wba_org_01HREAL022,SCG,en,false
+wba_als_01HREAL006,wba_org_01HREAL025,Daewoo E&C,en,false
+wba_als_01HREAL007,wba_org_01HREAL037,CGGC,en,false
+wba_als_01HREAL008,wba_org_01HREAL039,Toyo,en,false
+wba_als_01HREAL009,wba_org_01HREAL047,Arab Contractors,en,false
+wba_als_01HREAL010,wba_org_01HREAL057,Odebrecht,en,false
+wba_als_01HREAL012,wba_org_01HREAL054,Yapi Merkezi Insaat,en,false
+wba_als_01HREAL013,wba_org_01HREAL099,TPE,en,false
+wba_als_01HREAL014,wba_org_01HREAL103,Impregilo,en,false
+wba_als_01HREAL015,wba_org_01HREAL099,CMC,en,false
+wba_als_01HREAL019,wba_org_01HREAL037,China Gezhouba Group Company Limited,en,false
+wba_als_01HREAL020,wba_org_01HREAL088,CSCEC,en,false
+wba_als_01HREAL021,wba_org_01HREAL097,AFD,en,false
+wba_als_01HREAL022,wba_org_01HREAL326,SGTM,en,false
+wba_als_01HREAL023,wba_org_01HREAL071,China Jiangxi International,en,false
+wba_als_01HREAL024,wba_org_01HREAL005,China Jiangsu International,en,false
+wba_als_01HREAL025,wba_org_01HREAL469,Government of São Tomé and Príncipe,en,false
+wba_als_01HREAL026,wba_org_01HREAL442,Government of Guinea,en,false
+wba_als_01HREAL029,wba_org_01HREAL025,Daewoo,en,false
+wba_als_01HREAL030,wba_org_01HREAL203,Mitsubishi Hitachi,en,false
+wba_als_01HREAL031,wba_org_01HREAL548,CEEC Guangxi,en,false
+wba_als_01HREAL032,wba_org_01HREAL549,AFAP,en,false
+wba_als_01HREAL033,wba_org_01HREAL612,KenGen,en,false
+wba_als_01HREAL034,wba_org_01HREAL618,DFC,en,false
+wba_als_01HREAL035,wba_org_01HREAL619,ATI,en,false
+wba_als_01HREAL036,wba_org_01HREAL621,KPLC,en,false
+wba_als_01HREAL037,wba_org_01HREAL622,GDC,en,false
+wba_als_01HREAL038,wba_org_01HREAL626,Orpower 22 Ltd,en,false
+wba_als_01HREAL039,wba_org_01HREAL626,Orpower22,en,false
+wba_als_01HREAL040,wba_org_01HREAL629,CREG,en,false
+wba_als_01HREAL041,wba_org_01HREAL630,ADC,en,false
+wba_als_01HREAL043,wba_org_01HREAL008,CCCC,en,false
+wba_als_01HREAL044,wba_org_01HREAL008,"China Communications Construction Co., Ltd.",en,false
+wba_als_01HREAL045,wba_org_01HREAL019,CCECC,en,false
+wba_als_01HREAL048,wba_org_01HREAL042,CGCOC,en,false
+wba_als_01HREAL049,wba_org_01HREAL042,China Geo-engineering Construction Overseas Company Group,en,false
+wba_als_01HREAL050,wba_org_01HREAL146,Salini Costruttori,en,false
+wba_als_01HREAL051,wba_org_01HREAL146,Salini Impregilo S.p.A.,en,false
+wba_als_01HREAL052,wba_org_01HREAL215,CNEEC,en,false
+wba_als_01HREAL053,wba_org_01HREAL215,China National Electric Engineering Company,en,false
+wba_als_01HREAL054,wba_org_01HREAL288,CFHEC,en,false
+wba_als_01HREAL055,wba_org_01HREAL288,China First Highway Engineering Group,en,false
+wba_als_01HREAL056,wba_org_01HREAL463,CRSG,en,false
+wba_als_01HREAL057,wba_org_01HREAL463,China Railway Seventh Group Co. Ltd,en,false
+wba_als_01HREAL058,wba_org_01HREAL024,MOFCOM,en,false
+wba_als_01HREAL059,wba_org_01HREAL024,China’s Ministry of Commerce,en,false
+wba_als_01HREAL060,wba_org_01HREAL021,EEP,en,false
+wba_als_01HREAL061,wba_org_01HREAL030,IPDC,en,false
+wba_als_01HREAL062,wba_org_01HREAL634,EEPCo,en,false
+wba_als_01HREAL064,wba_org_01HREAL634,Ethiopian Electric Power Corporation,en,false
+wba_als_01HREAL066,wba_org_01HREAL635,EEU,en,false
+wba_als_01HREAL067,wba_org_01HREAL636,ERA,en,false
+wba_als_01HREAL068,wba_org_01HREAL636,Ethiopia Roads Authority,en,false
+wba_als_01HREAL069,wba_org_01HREAL637,AACRA,en,false
+wba_als_01HREAL070,wba_org_01HREAL637,Addis Ababa Roads Authority,en,false
+wba_als_01HREAL071,wba_org_01HREAL637,Addis Ababa City Road Authority,en,false
+wba_als_01HREAL072,wba_org_01HREAL638,ETRE,en,false
+wba_als_01HREAL073,wba_org_01HREAL638,Ethiopian Toll Roads Enterprises,en,false
+wba_als_01HREAL074,wba_org_01HREAL639,CEEC,en,false
+wba_als_01HREAL075,wba_org_01HREAL639,"China Energy Engineering Group Co., Ltd.",en,false
+wba_als_01HREAL076,wba_org_01HREAL641,Sinohydro Bureau 1,en,false
+wba_als_01HREAL077,wba_org_01HREAL642,Sinohydro Bureau 4,en,false
+wba_als_01HREAL078,wba_org_01HREAL643,PowerChina Hubei Bureau,en,false
+wba_als_01HREAL079,wba_org_01HREAL643,PowerChina Hubei,en,false
+wba_als_01HREAL080,wba_org_01HREAL645,MWH,en,false
+wba_als_01HREAL081,wba_org_01HREAL646,Energoprojekt,en,false
+wba_als_01HREAL082,wba_org_01HREAL647,ELC Elettroconsult,en,false
+wba_als_01HREAL083,wba_org_01HREAL647,ELC-Electroconsult,en,false
+wba_als_01HREAL084,wba_org_01HREAL650,CIL,en,false
+wba_als_01HREAL085,wba_org_01HREAL650,Cambridge Industries Limited,en,false
+wba_als_01HREAL086,wba_org_01HREAL663,CUCDRI,en,false
+wba_als_01HREAL087,wba_org_01HREAL665,CCCC Industrial Investment Holding Co.,en,false
+wba_als_01HREAL088,wba_org_01HREAL666,China Tiesiju,en,false
+wba_als_01HREAL089,wba_org_01HREAL667,CGC Overseas,en,false
+wba_als_01HREAL090,wba_org_01HREAL655,Siemens Gamesa,en,false
+wba_als_01HREAL091,wba_org_01HREAL657,Dongfang Electric,en,false
+wba_als_01HREAL092,wba_org_01HREAL662,Sinosure,en,false

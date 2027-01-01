@@ -96,3 +96,21 @@ test('URL deep link restores filters and evidence; absent filters reset; unavail
   assert.equal(f.run("safeUrl('javascript:alert(1)')"),'');
   assert.equal(f.run("safeUrl('https://example.com/?a=1&b=2')"),'https://example.com/?a=1&amp;b=2');
 });
+
+test('record markup escapes nontrusted text and skip-to-content preserves state',()=>{
+  const f=fixture();
+  f.run("DATA.projects[0].canonical_name='<img src=x onerror=alert(1)>';DATA.projects[0].summary='<script>test</script>';setResultMode('table',false);render();openProject(DATA.projects[0].id)");
+  assert.match(f.el('#tbl tbody').innerHTML,/&lt;img/);
+  assert.match(f.el('projectDetail').innerHTML,/&lt;script&gt;test&lt;\/script&gt;/);
+  assert.doesNotMatch(f.el('projectDetail').innerHTML,/<script>/);
+  f.el('country').value='NGA'; f.location.hash='#main'; f.run('applyHash(false)');
+  assert.equal(f.el('country').value,'NGA');
+});
+test('blog pages use shared design tokens and generated release matches explorer',()=>{
+  for(const f of ['scripts/site_templates/blog_index.html','scripts/site_templates/post.html','blog/index.html']){
+    const markup=read(f);assert.match(markup,/href="\/assets\/editorial.css"/);assert.match(markup,/id="main"/);
+  }
+  const version=release.split('/')[3];
+  assert.equal(home.includes('/data/releases/'+version+'/data.json'),true);
+  assert.ok(app.includes('>'+version+'</span>'));
+});

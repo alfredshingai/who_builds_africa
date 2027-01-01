@@ -1,0 +1,856 @@
+[
+  {
+    "id": "wba_als_01HREAL001",
+    "org_id": "wba_org_01HREAL001",
+    "alias": "Sinohydro",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL002",
+    "org_id": "wba_org_01HREAL007",
+    "alias": "CRBC",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL003",
+    "org_id": "wba_org_01HREAL014",
+    "alias": "CREC",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL004",
+    "org_id": "wba_org_01HREAL020",
+    "alias": "Salini Impregilo",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL005",
+    "org_id": "wba_org_01HREAL022",
+    "alias": "SCG",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL006",
+    "org_id": "wba_org_01HREAL025",
+    "alias": "Daewoo E&C",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL007",
+    "org_id": "wba_org_01HREAL037",
+    "alias": "CGGC",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL008",
+    "org_id": "wba_org_01HREAL039",
+    "alias": "Toyo",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL009",
+    "org_id": "wba_org_01HREAL047",
+    "alias": "Arab Contractors",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL010",
+    "org_id": "wba_org_01HREAL057",
+    "alias": "Odebrecht",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL012",
+    "org_id": "wba_org_01HREAL054",
+    "alias": "Yapi Merkezi Insaat",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL013",
+    "org_id": "wba_org_01HREAL099",
+    "alias": "TPE",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL014",
+    "org_id": "wba_org_01HREAL103",
+    "alias": "Impregilo",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL015",
+    "org_id": "wba_org_01HREAL099",
+    "alias": "CMC",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL019",
+    "org_id": "wba_org_01HREAL037",
+    "alias": "China Gezhouba Group Company Limited",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL020",
+    "org_id": "wba_org_01HREAL088",
+    "alias": "CSCEC",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL021",
+    "org_id": "wba_org_01HREAL097",
+    "alias": "AFD",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL022",
+    "org_id": "wba_org_01HREAL326",
+    "alias": "SGTM",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL023",
+    "org_id": "wba_org_01HREAL071",
+    "alias": "China Jiangxi International",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL024",
+    "org_id": "wba_org_01HREAL005",
+    "alias": "China Jiangsu International",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL025",
+    "org_id": "wba_org_01HREAL469",
+    "alias": "Government of S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL026",
+    "org_id": "wba_org_01HREAL442",
+    "alias": "Government of Guinea",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL029",
+    "org_id": "wba_org_01HREAL025",
+    "alias": "Daewoo",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL030",
+    "org_id": "wba_org_01HREAL203",
+    "alias": "Mitsubishi Hitachi",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL031",
+    "org_id": "wba_org_01HREAL548",
+    "alias": "CEEC Guangxi",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL032",
+    "org_id": "wba_org_01HREAL549",
+    "alias": "AFAP",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL033",
+    "org_id": "wba_org_01HREAL612",
+    "alias": "KenGen",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL034",
+    "org_id": "wba_org_01HREAL618",
+    "alias": "DFC",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL035",
+    "org_id": "wba_org_01HREAL619",
+    "alias": "ATI",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL036",
+    "org_id": "wba_org_01HREAL621",
+    "alias": "KPLC",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL037",
+    "org_id": "wba_org_01HREAL622",
+    "alias": "GDC",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL038",
+    "org_id": "wba_org_01HREAL626",
+    "alias": "Orpower 22 Ltd",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL039",
+    "org_id": "wba_org_01HREAL626",
+    "alias": "Orpower22",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL040",
+    "org_id": "wba_org_01HREAL629",
+    "alias": "CREG",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL041",
+    "org_id": "wba_org_01HREAL630",
+    "alias": "ADC",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL043",
+    "org_id": "wba_org_01HREAL008",
+    "alias": "CCCC",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL044",
+    "org_id": "wba_org_01HREAL008",
+    "alias": "China Communications Construction Co., Ltd.",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL045",
+    "org_id": "wba_org_01HREAL019",
+    "alias": "CCECC",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL048",
+    "org_id": "wba_org_01HREAL042",
+    "alias": "CGCOC",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL049",
+    "org_id": "wba_org_01HREAL042",
+    "alias": "China Geo-engineering Construction Overseas Company Group",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL050",
+    "org_id": "wba_org_01HREAL146",
+    "alias": "Salini Costruttori",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL051",
+    "org_id": "wba_org_01HREAL146",
+    "alias": "Salini Impregilo S.p.A.",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL052",
+    "org_id": "wba_org_01HREAL215",
+    "alias": "CNEEC",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL053",
+    "org_id": "wba_org_01HREAL215",
+    "alias": "China National Electric Engineering Company",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL054",
+    "org_id": "wba_org_01HREAL288",
+    "alias": "CFHEC",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL055",
+    "org_id": "wba_org_01HREAL288",
+    "alias": "China First Highway Engineering Group",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL056",
+    "org_id": "wba_org_01HREAL463",
+    "alias": "CRSG",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL057",
+    "org_id": "wba_org_01HREAL463",
+    "alias": "China Railway Seventh Group Co. Ltd",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL058",
+    "org_id": "wba_org_01HREAL024",
+    "alias": "MOFCOM",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL059",
+    "org_id": "wba_org_01HREAL024",
+    "alias": "China\u2019s Ministry of Commerce",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL060",
+    "org_id": "wba_org_01HREAL021",
+    "alias": "EEP",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL061",
+    "org_id": "wba_org_01HREAL030",
+    "alias": "IPDC",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL062",
+    "org_id": "wba_org_01HREAL634",
+    "alias": "EEPCo",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL064",
+    "org_id": "wba_org_01HREAL634",
+    "alias": "Ethiopian Electric Power Corporation",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL066",
+    "org_id": "wba_org_01HREAL635",
+    "alias": "EEU",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL067",
+    "org_id": "wba_org_01HREAL636",
+    "alias": "ERA",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL068",
+    "org_id": "wba_org_01HREAL636",
+    "alias": "Ethiopia Roads Authority",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL069",
+    "org_id": "wba_org_01HREAL637",
+    "alias": "AACRA",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL070",
+    "org_id": "wba_org_01HREAL637",
+    "alias": "Addis Ababa Roads Authority",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL071",
+    "org_id": "wba_org_01HREAL637",
+    "alias": "Addis Ababa City Road Authority",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL072",
+    "org_id": "wba_org_01HREAL638",
+    "alias": "ETRE",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL073",
+    "org_id": "wba_org_01HREAL638",
+    "alias": "Ethiopian Toll Roads Enterprises",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL074",
+    "org_id": "wba_org_01HREAL639",
+    "alias": "CEEC",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL075",
+    "org_id": "wba_org_01HREAL639",
+    "alias": "China Energy Engineering Group Co., Ltd.",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL076",
+    "org_id": "wba_org_01HREAL641",
+    "alias": "Sinohydro Bureau 1",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL077",
+    "org_id": "wba_org_01HREAL642",
+    "alias": "Sinohydro Bureau 4",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL078",
+    "org_id": "wba_org_01HREAL643",
+    "alias": "PowerChina Hubei Bureau",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL079",
+    "org_id": "wba_org_01HREAL643",
+    "alias": "PowerChina Hubei",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL080",
+    "org_id": "wba_org_01HREAL645",
+    "alias": "MWH",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL081",
+    "org_id": "wba_org_01HREAL646",
+    "alias": "Energoprojekt",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL082",
+    "org_id": "wba_org_01HREAL647",
+    "alias": "ELC Elettroconsult",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL083",
+    "org_id": "wba_org_01HREAL647",
+    "alias": "ELC-Electroconsult",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL084",
+    "org_id": "wba_org_01HREAL650",
+    "alias": "CIL",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL085",
+    "org_id": "wba_org_01HREAL650",
+    "alias": "Cambridge Industries Limited",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL086",
+    "org_id": "wba_org_01HREAL663",
+    "alias": "CUCDRI",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL087",
+    "org_id": "wba_org_01HREAL665",
+    "alias": "CCCC Industrial Investment Holding Co.",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL088",
+    "org_id": "wba_org_01HREAL666",
+    "alias": "China Tiesiju",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL089",
+    "org_id": "wba_org_01HREAL667",
+    "alias": "CGC Overseas",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL090",
+    "org_id": "wba_org_01HREAL655",
+    "alias": "Siemens Gamesa",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL091",
+    "org_id": "wba_org_01HREAL657",
+    "alias": "Dongfang Electric",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL092",
+    "org_id": "wba_org_01HREAL662",
+    "alias": "Sinosure",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL093",
+    "org_id": "wba_org_01HREAL1696",
+    "alias": "Rwanda Energy Group Limited",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL094",
+    "org_id": "wba_org_01HREAL1699",
+    "alias": "KWL",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL095",
+    "org_id": "wba_org_01HREAL1700",
+    "alias": "WASAC",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL096",
+    "org_id": "wba_org_01HREAL1701",
+    "alias": "NPD",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL097",
+    "org_id": "wba_org_01HREAL1703",
+    "alias": "Real Contractors Ltd",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL098",
+    "org_id": "wba_org_01HREAL1704",
+    "alias": "Gasabo 3D",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL099",
+    "org_id": "wba_org_01HREAL1705",
+    "alias": "Gigawatt Global Rwanda",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL100",
+    "org_id": "wba_org_01HREAL1707",
+    "alias": "SPLK",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL101",
+    "org_id": "wba_org_01HREAL1709",
+    "alias": "Dana-Farber/Brigham & Women's Cancer Center",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL102",
+    "org_id": "wba_org_01HREAL1711",
+    "alias": "EAIF",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL103",
+    "org_id": "wba_org_01HREAL1712",
+    "alias": "PIDG TAF",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL104",
+    "org_id": "wba_org_01HREAL1713",
+    "alias": "India Exim Bank",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL105",
+    "org_id": "wba_org_01HREAL1714",
+    "alias": "PAD",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL106",
+    "org_id": "wba_org_01HREAL1715",
+    "alias": "DP World Dakar",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL107",
+    "org_id": "wba_org_01HREAL1716",
+    "alias": "DM",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL108",
+    "org_id": "wba_org_01HREAL1717",
+    "alias": "CETUD",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL109",
+    "org_id": "wba_org_01HREAL1718",
+    "alias": "SONES",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL110",
+    "org_id": "wba_org_01HREAL1719",
+    "alias": "Senelec",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL111",
+    "org_id": "wba_org_01HREAL1720",
+    "alias": "MPG",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL112",
+    "org_id": "wba_org_01HREAL1721",
+    "alias": "Malicounda Power",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL113",
+    "org_id": "wba_org_01HREAL1725",
+    "alias": "RGS",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL114",
+    "org_id": "wba_org_01HREAL1726",
+    "alias": "Sicilsaldo/Micoperi/Enereco group",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL115",
+    "org_id": "wba_org_01HREAL1727",
+    "alias": "Petrosen",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL116",
+    "org_id": "wba_org_01HREAL1734",
+    "alias": "China Great Wall Industry Group",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL117",
+    "org_id": "wba_org_01HREAL1735",
+    "alias": "CHICO",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL118",
+    "org_id": "wba_org_01HREAL1736",
+    "alias": "Turk Eximbank",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL119",
+    "org_id": "wba_org_01HREAL1740",
+    "alias": "SAMVA",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL120",
+    "org_id": "wba_org_01HREAL1742",
+    "alias": "SADE",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL121",
+    "org_id": "wba_org_01HREAL1743",
+    "alias": "CCCC First Highway",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL122",
+    "org_id": "wba_org_01HREAL1745",
+    "alias": "Uganda National Oil Company",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL123",
+    "org_id": "wba_org_01HREAL1747",
+    "alias": "Uganda Electricity Generation Company Ltd",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL124",
+    "org_id": "wba_org_01HREAL1748",
+    "alias": "National Water and Sewerage Corporation",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL125",
+    "org_id": "wba_org_01HREAL1749",
+    "alias": "Uganda Civil Aviation Authority",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL126",
+    "org_id": "wba_org_01HREAL1750",
+    "alias": "Uganda Electricity Transmission Company Ltd",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL127",
+    "org_id": "wba_org_01HREAL1751",
+    "alias": "Xsabo Group",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL128",
+    "org_id": "wba_org_01HREAL1752",
+    "alias": "MSS Xsabo Power Ltd",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL129",
+    "org_id": "wba_org_01HREAL1753",
+    "alias": "RIC Energy Group",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL130",
+    "org_id": "wba_org_01HREAL1757",
+    "alias": "SAMCO",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL131",
+    "org_id": "wba_org_01HREAL1759",
+    "alias": "Kolin Construction",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL132",
+    "org_id": "wba_org_01HREAL1760",
+    "alias": "ILF Consulting Engineers",
+    "lang": "en",
+    "is_transliteration": "false"
+  },
+  {
+    "id": "wba_als_01HREAL133",
+    "org_id": "wba_org_01HREAL1761",
+    "alias": "Sogea-Satom/Suez International JV",
+    "lang": "en",
+    "is_transliteration": "false"
+  }
+]

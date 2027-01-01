@@ -1,0 +1,21 @@
+/* Blog index and articles share the public site navigation and visual system. */
+nav.main a[aria-current="page"] { background: var(--soft); color: var(--accent); }
+.editorial { padding-block: clamp(28px,5vw,64px); }
+.editorial h1 { font-size: clamp(32px,5vw,54px); line-height: 1.12; letter-spacing: -.035em; }
+.editorial .lede { max-width: 62ch; color: var(--muted); margin: 0 0 28px; }
+.editorial .card h2 { font-size: 20px; line-height: 1.35; letter-spacing: -.02em; }
+.editorial .tag { display: inline-block; border: 1px solid var(--line); border-radius: 6px; background: var(--soft); padding: 2px 8px; font-size: 12px; color: var(--accent-dark); margin: 4px 4px 0 0; }
+article.post { max-width: 760px; margin: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: clamp(18px,4vw,40px); }
+.post .byline { font-size: 14px; color: var(--muted); }
+.post .rule, .post-body hr { border: 0; border-top: 1px solid var(--line); margin: 24px 0; }
+.post-body { font-size: 17px; line-height: 1.8; overflow-wrap: anywhere; }
+.post-body h2 { font-size: 26px; margin-block: 1.4em .5em; }
+.post-body h3 { font-size: 20px; }
+.post-body blockquote { border-inline-start: 3px solid var(--accent); margin-inline: 0; padding-inline-start: 18px; color: var(--muted); }
+.post-body img { max-width: 100%; height: auto; }
+.post-body code { font-size: .9em; background: var(--soft); padding: 2px 4px; border-radius: 4px; }
+.post-body pre { overflow: auto; padding: 16px; border-radius: 10px; background: var(--ink); color: white; }
+.post-body pre code { background: none; padding: 0; }
+.post-nav, .footer-in { display: flex; flex-wrap: wrap; gap: 16px; }
+.post-nav { margin-top: 30px; border-top: 1px solid var(--line); padding-top: 18px; }
+@media (max-width: 800px) { article.post { margin-inline: 16px; } }

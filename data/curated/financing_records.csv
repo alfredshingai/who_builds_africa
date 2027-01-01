@@ -91,3 +91,116 @@ wba_fin_01HREAL092,wba_prj_01HREAL376,wba_org_01HREAL408,loan,,,,EIB co-financin
 wba_fin_01HREAL093,wba_prj_01HREAL377,wba_org_01HREAL618,loan,,,,External debt financing for Kipeto Wind Farm; amount undisclosed.
 wba_fin_01HREAL094,wba_prj_01HREAL377,wba_org_01HREAL619,other,,,,Liquidity facility to support project execution; amount undisclosed.
 wba_fin_01HREAL095,wba_prj_01HREAL377,wba_org_01HREAL620,loan,,,,Nature-based loan for biodiversity conservation; amount undisclosed.
+wba_fin_01HREAL096,wba_prj_01HREAL384,wba_org_01HREAL654,other,165000000,EUR,,Mix of grants and concessional loans from Denmark through Impact Fund Denmark; split not disclosed.
+wba_fin_01HREAL097,wba_prj_01HREAL386,wba_org_01HREAL656,other,350000000,USD,,Reported $350 million government-funded project cost.
+wba_fin_01HREAL098,wba_prj_01HREAL387,wba_org_01HREAL408,loan,50000000,EUR,,Loan signature 31 October 2005.
+wba_fin_01HREAL099,wba_prj_01HREAL387,wba_org_01HREAL408,loan,220000000,EUR,,Reported Italian government contribution / assistance loan; POWER reports EUR 220m from Italy and OECD lists ITA EUR 220m.
+wba_fin_01HREAL100,wba_prj_01HREAL387,wba_org_01HREAL656,other,223700000,EUR,,OECD logical-framework matrix lists EthGov EUR 223.7 million as resources.
+wba_fin_01HREAL101,wba_prj_01HREAL388,wba_org_01HREAL003,loan,295927735.98,USD,,"Buyer's credit loan signed 27 October 2010; maturity 12 years with a 3-year grace period; later rescheduled. African Energy reports 85% China Exim financing, while the loan amount is about 66% of the $451m cost; both figures are retained."
+wba_fin_01HREAL102,wba_prj_01HREAL388,wba_org_01HREAL656,other,67800000,USD,,African Energy reports the remaining 15% ($67.8m) was covered by the Ethiopian government.
+wba_fin_01HREAL103,wba_prj_01HREAL389,wba_org_01HREAL656,other,2600000000,ETB,,"ENAreports total investment of ETB 2.6 billion, fully financed by government."
+wba_fin_01HREAL104,wba_prj_01HREAL390,wba_org_01HREAL003,loan,,,57,Loan share reported by ETRE; absolute amount not stated.
+wba_fin_01HREAL105,wba_prj_01HREAL390,wba_org_01HREAL656,grant,,,43,Government grant share reported by ETRE; absolute amount not stated.
+wba_fin_01HREAL106,wba_prj_01HREAL391,wba_org_01HREAL003,loan,102736147.53,USD,50,"Buyer's credit loan signed 4 October 2016, about 50% of the commercial contract; Sinosure credit insurance; loan on-lent to AACRA."
+wba_fin_01HREAL107,wba_prj_01HREAL391,wba_org_01HREAL637,other,,,,The remainder of the commercial contract was expected to be financed directly from the Addis Ababa city administration budget.
+wba_fin_01HREAL108,wba_prj_01HREAL392,wba_org_01HREAL003,loan,411000000,CNY,,Government concessional loan signed 9 March 2011; AidData gives the USD equivalent as about $60 million.
+wba_fin_01HREAL109,wba_prj_01HREAL393,wba_org_01HREAL003,loan,187000000,USD,85,Preferential buyer's credit signed 4 May 2014; financed 85% of the EPC contract.
+wba_fin_01HREAL110,wba_prj_01HREAL393,wba_org_01HREAL636,other,32479509.829,USD,15,ERA directly funded the remaining 15% of the EPC contract.
+wba_fin_01HREAL111,wba_prj_01HREAL394,wba_org_01HREAL003,loan,171080321.74,USD,,Preferential buyer's credit signed 12 May 2017; on-lent to ERA.
+wba_fin_01HREAL112,wba_prj_01HREAL394,wba_org_01HREAL656,other,,,,Government reportedly continued financing implementation after China Eximbank suspended disbursements in August 2021.
+wba_fin_01HREAL113,wba_prj_01HREAL395,wba_org_01HREAL003,loan,1445000000,CNY,,Government concessional loan signed 28 July 2016; on-lent to EEPCo.
+wba_fin_01HREAL114,wba_prj_01HREAL395,wba_org_01HREAL452,loan,62000000,USD,,Additional World Bank loan in support of the project.
+wba_fin_01HREAL115,wba_prj_01HREAL396,wba_org_01HREAL003,loan,249323075.34,USD,,Preferential buyer's credit signed 27 December 2016; on-lent to EEPCo; $195m earmarked for line and $54m for substations.
+wba_fin_01HREAL116,wba_prj_01HREAL397,wba_org_01HREAL024,grant,3697262819,ETB,,"Grant agreement signed 24 April 2019, approximately RMB 468,073,472; 58% disbursed as of April 2024."
+wba_fin_01HREAL1117,wba_prj_01HREAL1410,wba_org_01HREAL1669,loan,747000000,USD,,"Deutsche Bank-led syndicated loan for Phase 1 Section 1 (Victoria Island–Eleko Village 47+47km); ICIEC partial risk insurance; other lenders include FAB, Afrexim, ADEX, EBID, Nexent and Zenith."
+wba_fin_01HREAL1118,wba_prj_01HREAL1411,wba_org_01HREAL003,export_credit,500000000,USD,,"Preferential buyer’s credit signed 7 November 2012; 20-year maturity, 7-year grace, 2.5% interest; final maturity 21 September 2032; 100% disbursed as of 31 December 2020."
+wba_fin_01HREAL1119,wba_prj_01HREAL1411,wba_org_01HREAL1693,other,314000000,USD,,Federal Government counterpart contribution for Phase 1 of Abuja Light Rail.
+wba_fin_01HREAL1120,wba_prj_01HREAL1414,wba_org_01HREAL1673,loan,973474971.38,USD,,Loan signed October 2023; 15-year maturity; 6-month EURIBOR + 2.7%; Sinosure credit insurance; roughly 80% of the $1.2217bn CCECC contract; first disbursement EUR 245m ($254.7m) in December 2024.
+wba_fin_01HREAL1121,wba_prj_01HREAL1417,wba_org_01HREAL003,export_credit,4920000000,USD,,Planned 85% share from China Exim and other Chinese lenders in the $5.79bn project; not evidenced as finalized.
+wba_fin_01HREAL1122,wba_prj_01HREAL1417,wba_org_01HREAL1693,other,868870000,USD,,Planned 15% Federal Government counterpart contribution for the $5.79bn project.
+wba_fin_01HREAL1123,wba_prj_01HREAL1418,wba_org_01HREAL003,export_credit,1000000000,USD,,Pledged loan approved by FEC in May 2019; Senate and House borrowing approvals in 2021; AidData found no finalized loan agreement as of June 2022.
+wba_fin_01HREAL1124,wba_prj_01HREAL1425,wba_org_01HREAL003,export_credit,500000000,USD,,"Preferential buyer’s credit signed 10 July 2013 for the four airport terminals; 20-year maturity, 7-year grace, 2.5% interest; final maturity 21 September 2034; 91.06% disbursed as of 31 December 2020."
+wba_fin_01HREAL1125,wba_prj_01HREAL1425,wba_org_01HREAL003,export_credit,208905161.50,USD,,"Incremental Project PBC signed 27 December 2019; 20-year maturity, 7-year grace, 2.75% interest; final maturity 21 September 2033; undisbursed as of 31 December 2020."
+wba_fin_01HREAL1126,wba_prj_01HREAL1425,wba_org_01HREAL003,export_credit,183621056.89,USD,,"Ancillary Project PBC signed 27 December 2019; 20-year maturity, 7-year grace, 2.75% interest; final maturity 21 September 2033; undisbursed as of 31 December 2020."
+wba_fin_01HREAL1127,wba_prj_01HREAL1425,wba_org_01HREAL1693,other,100000000,USD,,Nigerian government counterpart funding for the four airport terminal project.
+wba_fin_01HREAL1128,wba_prj_01HREAL1438,wba_org_01HREAL038,loan,18950000,USD,,AfDB 2024 results brief reports USD 18.95m. Metito 2017 reports combined EAIF/AfDB USD 40.6m without a split; separate project-page UAC figures are not converted.
+wba_fin_01HREAL1129,wba_prj_01HREAL1438,wba_org_01HREAL1711,loan,,USD,,"Mandated lead arranger; EAIF and AfDB together reported as USD 40.6m senior and junior debt, split not disclosed."
+wba_fin_01HREAL1130,wba_prj_01HREAL1438,wba_org_01HREAL1712,grant,6250000,USD,,PIDG Technical Assistance Facility grant.
+wba_fin_01HREAL1131,wba_prj_01HREAL1438,wba_org_01HREAL226,equity,,USD,,Metito equity finance for balance of USD 60.8m project financing; amount not separately stated.
+wba_fin_01HREAL1132,wba_prj_01HREAL1429,wba_org_01HREAL003,loan,488000000,CNY,,"China Eximbank government concessional loan; 20-year maturity, 7-year grace, 2% interest; USD equivalent USD 80,100,339 in AidData."
+wba_fin_01HREAL1133,wba_prj_01HREAL1427,wba_org_01HREAL003,loan,214000000,USD,,Construction Review reports USD 214m China Exim concessional loan; not corroborated by REG source.
+wba_fin_01HREAL1134,wba_prj_01HREAL1428,wba_org_01HREAL003,loan,,,,China Exim concessional loan; amount not stated in embassy source.
+wba_fin_01HREAL1135,wba_prj_01HREAL1433,wba_org_01HREAL1713,loan,66600000,USD,,MININFRA reports USD 66.60m concessional loan agreement between Governments of Rwanda and India; lender is presumed Export-Import Bank of India.
+wba_fin_01HREAL1136,wba_prj_01HREAL1441,wba_org_01HREAL038,loan,47500000,EUR,,AfDB loan agreed with DP World in March 2010 for a project whose total cost was about EUR 210m.
+wba_fin_01HREAL1137,wba_prj_01HREAL1442,wba_org_01HREAL452,loan,280900000,EUR,,"IDA financing obtained by Senegal in 2017, about US$300m equivalent, for BRT infrastructure."
+wba_fin_01HREAL1138,wba_prj_01HREAL1442,wba_org_01HREAL408,loan,80000000,EUR,,EIB financing obtained by Senegal in 2017 for BRT infrastructure.
+wba_fin_01HREAL1139,wba_prj_01HREAL1443,wba_org_01HREAL003,export_credit,619961775.90,USD,,2021 preferential buyer’s credit; expected to finance about 85% of a US$738m commercial contract per AidData.
+wba_fin_01HREAL1140,wba_prj_01HREAL1446,wba_org_01HREAL1724,equity,375000000,EUR,,Ministry states the EUR 375m investment is fully financed by Aksa Enerji as 51% owner; exact debt/equity mix not disclosed.
+wba_fin_01HREAL1141,wba_prj_01HREAL1448,wba_org_01HREAL038,loan,,EUR,,Senior lender; individual amount not stated in the reviewed sources. EUR 154m plant.
+wba_fin_01HREAL1142,wba_prj_01HREAL1448,wba_org_01HREAL334,loan,,EUR,,Senior lender; individual amount not stated in the reviewed sources.
+wba_fin_01HREAL1143,wba_prj_01HREAL1448,wba_org_01HREAL507,loan,,EUR,,Senior lender; individual amount not stated in the reviewed sources.
+wba_fin_01HREAL1144,wba_prj_01HREAL1448,wba_org_01HREAL338,loan,,EUR,,Senior lender; individual amount not stated in the reviewed sources.
+wba_fin_01HREAL1145,wba_prj_01HREAL1448,wba_org_01HREAL1744,loan,75000000,EUR,,Bridge financing arranged by Orabank Sénégal before senior debt closed.
+wba_fin_01HREAL1146,wba_prj_01HREAL1449,wba_org_01HREAL452,loan,,USD,,KMS 3 multilateral financier; project cost reported at US$495m; individual allocation not stated.
+wba_fin_01HREAL1147,wba_prj_01HREAL1449,wba_org_01HREAL038,loan,,USD,,KMS 3 multilateral financier; individual allocation not stated.
+wba_fin_01HREAL1148,wba_prj_01HREAL1449,wba_org_01HREAL505,loan,,USD,,KMS 3 multilateral financier; individual allocation not stated.
+wba_fin_01HREAL1149,wba_prj_01HREAL1449,wba_org_01HREAL408,loan,,USD,,KMS 3 multilateral financier; individual allocation not stated.
+wba_fin_01HREAL1150,wba_prj_01HREAL1449,wba_org_01HREAL097,loan,,USD,,KMS 3 multilateral financier; individual allocation not stated.
+wba_fin_01HREAL1151,wba_prj_01HREAL1451,wba_org_01HREAL003,loan,70604333,USD,,China Eximbank loan agreement signed in 2016 for the Foundiougne Toll Bridge Construction Project.
+wba_fin_01HREAL1152,wba_prj_01HREAL1452,wba_org_01HREAL1736,export_credit,134000000,EUR,,Turk Eximbank loan of EUR 134m (USD 142.2m) on 14 April 2017 for CICAD facilities including Dakar Arena; USD figure is the reported equivalent.
+wba_fin_01HREAL1153,wba_prj_01HREAL1447,wba_org_01HREAL1739,loan,,EUR,,Phase 1 financier; amount and terms not stated in the reviewed Senegal sources.
+wba_fin_01HREAL1154,wba_prj_01HREAL1447,wba_org_01HREAL1737,loan,388300000,EUR,,Senegal reports mobilising EUR 388.3m for the project on behalf of OMVG member states; underlying lender breakdown not itemised.
+wba_fin_01HREAL1155,wba_prj_01HREAL1454,wba_org_01HREAL038,loan,19100000,USD,,AfDB senior loan of up to USD19.1m over 15 years with a 34-month grace period; project financed 75:25 debt-equity.
+wba_fin_01HREAL1156,wba_prj_01HREAL1455,wba_org_01HREAL003,export_credit,,USD,,Concessional loan from the Export-Import Bank of China; Phase 1 cost USD200m and total programme cost is reported as USD325m (two phases) or USD586m (three phases).
+wba_fin_01HREAL1157,wba_prj_01HREAL1459,wba_org_01HREAL097,loan,,EUR,,AFD was the majority international funder of the EUR82.2m Katosi project; individual amount not stated.
+wba_fin_01HREAL1158,wba_prj_01HREAL1459,wba_org_01HREAL478,grant,,EUR,,EU Africa Infrastructure Trust Fund (EU-ITF) funder; individual amount not stated.
+wba_fin_01HREAL1159,wba_prj_01HREAL1459,wba_org_01HREAL408,loan,,EUR,,European Investment Bank funder; individual amount not stated.
+wba_fin_01HREAL1160,wba_prj_01HREAL1459,wba_org_01HREAL1762,loan,,EUR,,KfW funder; individual amount not stated.
+wba_fin_01HREAL1161,wba_prj_01HREAL1463,wba_org_01HREAL1762,loan,,EUR,,KfW concessional loan; financing cancelled. Uganda Times reports cancellation on 22 February 2022; UEGCL 2025 annual report confirms KfW and AFD cancelled financing.
+wba_fin_01HREAL1162,wba_prj_01HREAL1463,wba_org_01HREAL097,loan,,EUR,,AFD concessional loan; UEGCL 2025 annual report says AFD cancelled financing. Uganda Times instead names the African Development Fund (ADF); conflict retained in claims.
+wba_fin_01HREAL1163,wba_prj_01HREAL1464,wba_org_01HREAL478,grant,20000000,EUR,,EU investment grant approved 5 June 2025.
+wba_fin_01HREAL1164,wba_prj_01HREAL1464,wba_org_01HREAL408,loan,65000000,EUR,,EIB lead financial institution co-financing.
+wba_fin_01HREAL1165,wba_prj_01HREAL1464,wba_org_01HREAL097,loan,,EUR,,UEGCL Strategic Plan lists AFD as a project partner; the EC fiche reports EUR85m other co-financing without allocating it by institution.
+wba_fin_01HREAL1166,wba_prj_01HREAL1462,wba_org_01HREAL038,loan,200000000,USD,,Government reported securing USD200m AfDB loan financing as part financing; Reuters says AfDB was reviewing the project contract.
+wba_fin_01HREAL1167,wba_prj_01HREAL1470,wba_org_01HREAL1773,loan,36000000,USD,,EBRD senior loan within the $114m Kom Ombo package.
+wba_fin_01HREAL1168,wba_prj_01HREAL1470,wba_org_01HREAL334,loan,18000000,USD,,OPEC Fund senior loan within the $114m Kom Ombo package.
+wba_fin_01HREAL1169,wba_prj_01HREAL1470,wba_org_01HREAL038,loan,17800000,USD,,AfDB senior loan within the $114m Kom Ombo package.
+wba_fin_01HREAL1170,wba_prj_01HREAL1470,wba_org_01HREAL1774,loan,23800000,USD,,Green Climate Fund senior loan within the $114m Kom Ombo package.
+wba_fin_01HREAL1171,wba_prj_01HREAL1470,wba_org_01HREAL1775,loan,18000000,USD,,Arab Bank senior loan within the $114m Kom Ombo package.
+wba_fin_01HREAL1172,wba_prj_01HREAL1470,wba_org_01HREAL1773,loan,14000000,USD,,EBRD equity bridge loan alongside the senior package.
+wba_fin_01HREAL1173,wba_prj_01HREAL1470,wba_org_01HREAL1776,loan,33500000,USD,,APICORP equity bridge loan alongside the senior package.
+wba_fin_01HREAL1174,wba_prj_01HREAL1471,wba_org_01HREAL426,loan,100000000,USD,,IFC own-account debt within up to $165m total project debt.
+wba_fin_01HREAL1175,wba_prj_01HREAL1471,wba_org_01HREAL511,loan,,USD,,FMO parallel lender; individual amount not stated.
+wba_fin_01HREAL1176,wba_prj_01HREAL1471,wba_org_01HREAL040,loan,,USD,,JICA parallel lender; individual amount not stated.
+wba_fin_01HREAL1177,wba_prj_01HREAL1474,ERC project financing,loan,2300000000,USD,,IFC estimates total project cost of $3.6bn with $2.3bn debt and $1.3bn equity; lender breakdown not stated.
+wba_fin_01HREAL1178,wba_prj_01HREAL1477,wba_org_01HREAL408,loan,,,,European Investment Bank co-financier; individual amount not stated.
+wba_fin_01HREAL1179,wba_prj_01HREAL1477,wba_org_01HREAL1762,loan,,,,KfW co-financier; individual amount not stated.
+wba_fin_01HREAL1180,wba_prj_01HREAL1477,wba_org_01HREAL097,loan,,,,Agence Française de Développement co-financier; individual amount not stated.
+wba_fin_01HREAL1181,wba_prj_01HREAL1477,wba_org_01HREAL1789,grant,,,,European Commission co-financier; instrument and amount not itemised.
+wba_fin_01HREAL1182,wba_prj_01HREAL1476,wba_org_01HREAL1797,other,5000000000,EGP,,SIS reports total investments of EGP5bn; financing instrument not specified.
+wba_fin_01HREAL1183,wba_prj_01HREAL1468,Egyptian public investment certificates,other,8500000000,USD,,BBC reports the Egyptian public financed the $8.5bn canal through investment certificates in eight days.
+wba_fin_01HREAL1184,wba_prj_01HREAL1480,wba_org_01HREAL1773,loan,,,,EBRD provided the main long-term debt; individual amount not stated.
+wba_fin_01HREAL1185,wba_prj_01HREAL1480,wba_org_01HREAL1804,loan,,,,Clean Technology Fund co-financed the Khalladi debt; individual amount not stated.
+wba_fin_01HREAL1186,wba_prj_01HREAL1480,wba_org_01HREAL1805,loan,,,,BMCE Bank of Africa co-financed the Khalladi debt; individual amount not stated.
+wba_fin_01HREAL1187,wba_prj_01HREAL1481,Consortium of three Moroccan banks,loan,,,,Tarfaya debt was provided by a consortium of three Moroccan banks; lender names and amount not stated.
+wba_fin_01HREAL1188,wba_prj_01HREAL1482,wba_org_01HREAL1762,loan,200000000,EUR,,"KfW provided EUR 200m of subsidised loans for two wind farms, including Jbel Lahdid."
+wba_fin_01HREAL1189,wba_prj_01HREAL1482,wba_org_01HREAL408,loan,200000000,EUR,,"EIB provided a EUR 200m loan for the two wind farms, including Jbel Lahdid."
+wba_fin_01HREAL1190,wba_prj_01HREAL1482,wba_org_01HREAL478,grant,15000000,EUR,,"European Union provided a EUR 15m grant for the two wind farms, including Jbel Lahdid."
+wba_fin_01HREAL1191,wba_prj_01HREAL1483,wba_org_01HREAL1809,loan,,,,JBIC is a Taza wind farm financier; individual amount not stated.
+wba_fin_01HREAL1192,wba_prj_01HREAL1483,wba_org_01HREAL1810,guarantee,,,,NEXI is a Taza wind farm financing provider; individual amount not stated.
+wba_fin_01HREAL1193,wba_prj_01HREAL1483,wba_org_01HREAL1811,loan,,,,SMBC is a Taza wind farm financier; individual amount not stated.
+wba_fin_01HREAL1194,wba_prj_01HREAL1483,wba_org_01HREAL1812,loan,,,,MUFG Bank is a Taza wind farm financier; individual amount not stated.
+wba_fin_01HREAL1195,wba_prj_01HREAL1483,wba_org_01HREAL1805,loan,,,,Bank of Africa is a Taza wind farm financier; individual amount not stated.
+wba_fin_01HREAL1196,wba_prj_01HREAL1485,wba_org_01HREAL1818,loan,,EUR,,ICO channels FIEM financing; individual amount not stated.
+wba_fin_01HREAL1197,wba_prj_01HREAL1485,wba_org_01HREAL1819,loan,,EUR,,Société Générale is a Casablanca desalination lender with Cesce cover; individual amount not stated.
+wba_fin_01HREAL1198,wba_prj_01HREAL1485,wba_org_01HREAL1824,guarantee,,EUR,,Cesce provides cover for Société Générale through its Green Investment Policy; amount not stated.
+wba_fin_01HREAL1199,wba_prj_01HREAL1485,wba_org_01HREAL1820,loan,,EUR,,Attijariwafa Bank is a Casablanca desalination lender; individual amount not stated.
+wba_fin_01HREAL1200,wba_prj_01HREAL1485,wba_org_01HREAL1821,loan,,EUR,,Banque Centrale Populaire is a Casablanca desalination lender; individual amount not stated.
+wba_fin_01HREAL1201,wba_prj_01HREAL1485,wba_org_01HREAL1805,loan,,EUR,,Bank of Africa is a Casablanca desalination lender; individual amount not stated.
+wba_fin_01HREAL1202,wba_prj_01HREAL1485,wba_org_01HREAL1822,loan,,EUR,,Caixa is a Casablanca desalination lender; individual amount not stated.
+wba_fin_01HREAL1203,wba_prj_01HREAL1485,wba_org_01HREAL1823,loan,,EUR,,COFIDES is a Casablanca desalination lender; individual amount not stated.
+wba_fin_01HREAL1204,wba_prj_01HREAL1488,wba_org_01HREAL003,export_credit,299880000,USD,,China Eximbank preferential buyer's credit for the 318 MW Jerada coal plant.
+wba_fin_01HREAL1205,wba_prj_01HREAL1489,wba_org_01HREAL1842,grant,43200000,USD,,"GEF reports a $43.2m grant alongside AfDB, ICO and ONEE funding; GEF also cites about $43m."
+wba_fin_01HREAL1206,wba_prj_01HREAL1489,wba_org_01HREAL038,loan,,,,AfDB is reported as a financier; instrument and amount not itemised.
+wba_fin_01HREAL1207,wba_prj_01HREAL1489,wba_org_01HREAL1818,loan,,,,ICO is reported as a financier; instrument and amount not itemised.
+wba_fin_01HREAL1208,wba_prj_01HREAL1489,wba_org_01HREAL452,loan,,,,World Bank partnership reported via GEF; instrument and amount not itemised.
